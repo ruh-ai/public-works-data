@@ -1,0 +1,1647 @@
+wikidata_id,name,kind,state,population,website,groups
+Q104994,Los Angeles County,county,CA,10014009,https://lacounty.gov,pilot_CA
+Q60,New York City,city,NY,8804190,https://www.nyc.gov/main,big100k
+Q65,Los Angeles,city,CA,3898747,https://lacity.gov/,big100k;pilot_CA
+Q108143,San Diego County,county,CA,3298634,https://www.sandiegocounty.gov/,pilot_CA
+Q5925,Orange County,county,CA,3186989,https://ocgov.com/,pilot_CA
+Q1297,Chicago,city,IL,2746388,https://www.choosechicago.com/,big100k
+Q108111,Riverside County,county,CA,2418185,https://rivco.gov/,pilot_CA
+Q18424,Queens,city,NY,2405464,http://www.queensbp.org/,big100k
+Q16555,Houston,city,TX,2304580,https://www.houstontx.gov/,big100k
+Q108861,King County,county,WA,2269675,https://kingcounty.gov,pilot_WA
+Q108053,San Bernardino County,county,CA,2181654,https://main.sbcounty.gov/,pilot_CA
+Q110739,Santa Clara County,county,CA,1936259,https://www.santaclaracounty.gov/,pilot_CA
+Q11299,Manhattan,city,NY,1694251,http://manhattanbp.nyc.gov/html/home/home.shtml,big100k
+Q107146,Alameda County,county,CA,1682353,https://www.acgov.org/,pilot_CA
+Q16556,Phoenix,city,AZ,1608139,https://www.phoenix.gov,big100k
+Q1345,Philadelphia,city,PA,1603797,https://phila.gov/,big100k
+Q108131,Sacramento County,county,CA,1585055,https://www.saccounty.gov/,pilot_CA
+Q18426,The Bronx,city,NY,1472654,http://bronxboropres.nyc.gov/,big100k
+Q975,San Antonio,city,TX,1434625,https://www.sa.gov/,big100k
+Q16552,San Diego,city,CA,1386932,https://www.sandiego.gov/,big100k;pilot_CA
+Q16557,Dallas,city,TX,1304379,https://dallascityhall.com,big100k
+Q108058,Contra Costa County,county,CA,1165927,https://www.contracosta.ca.gov/,pilot_CA
+Q16553,San Jose,city,CA,1013240,https://www.sanjoseca.gov/,big100k;pilot_CA
+Q271915,Fresno County,county,CA,1008654,https://www.fresnocountyca.gov/,pilot_CA
+Q16565,Charlotte,city,NC,964784,https://www.charlottenc.gov/,big100k
+Q16559,Austin,city,TX,961855,https://austintexas.gov,big100k
+Q16568,Q16568,city,FL,949611,https://www.jacksonville.gov/,big100k
+Q156459,Pierce County,county,WA,921130,https://piercecountywa.gov,pilot_WA
+Q16558,Fort Worth,city,TX,918915,https://www.fortworthtexas.gov/,big100k
+Q108047,Kern County,county,CA,909235,https://www.kerncounty.com/,pilot_CA
+Q16567,Columbus,city,OH,905748,https://www.columbus.gov/,big100k
+Q6346,Indianapolis,city,IN,887642,https://www.indy.gov,big100k
+Q62,San Francisco,city,CA,873965,https://www.sf.gov/,big100k;pilot_CA
+Q13188841,San Francisco County,county,CA,873965,http://sf.gov/,pilot_CA
+Q108127,Ventura County,county,CA,843843,https://venturacounty.gov/,pilot_CA
+Q110403,Snohomish County,county,WA,827957,https://snohomishcountywa.gov,pilot_WA
+Q450374,Multnomah County,county,OR,815428,http://www.co.multnomah.or.us,pilot_OR
+Q1583289,Hempstead,town,NY,793409,https://hempsteadny.gov/,big100k
+Q108499,San Joaquin County,county,CA,779233,https://sjgov.org,pilot_CA
+Q108101,San Mateo County,county,CA,764442,https://smcgov.org,pilot_CA
+Q5083,Seattle,city,WA,737015,https://seattle.gov,big100k;pilot_WA
+Q16554,Denver,city,CO,715522,https://www.denvergov.org,big100k
+Q61,"Washington, D.C.",city,,689545,https://dc.gov/,big100k
+Q23197,Nashville,city,TN,689447,https://www.nashville.gov/,big100k
+Q34863,Oklahoma City,city,OK,681054,https://www.okc.gov/,big100k
+Q16562,El Paso,city,TX,678815,https://www.elpasotexas.gov/,big100k
+Q100,Boston,city,MA,675647,https://www.boston.gov/,big100k
+Q6106,Portland,city,OR,652503,https://www.portland.gov/,big100k;pilot_OR
+Q23768,Las Vegas,city,NV,641903,https://www.lasvegasnevada.gov,big100k
+Q12439,Detroit,city,MI,639111,https://detroitmi.gov,big100k
+Q16563,Memphis,city,TN,633104,https://www.memphistn.gov/,big100k
+Q484538,Washington County,county,OR,600372,https://www.washingtoncountyor.gov,pilot_OR
+Q5092,Baltimore,city,MD,585708,https://www.baltimorecity.gov/,big100k
+Q37836,Milwaukee,city,WI,577222,https://city.milwaukee.gov/,big100k
+Q34804,Albuquerque,city,NM,564559,https://www.cabq.gov/,big100k
+Q108503,Stanislaus County,county,CA,552878,https://www.stancounty.com/,pilot_CA
+Q18575,Tucson,city,AZ,542629,http://www.tucsonaz.gov/,big100k
+Q43301,Fresno,city,CA,542107,https://www.fresno.gov/,big100k;pilot_CA
+Q485276,Spokane County,county,WA,539339,http://www.spokanecounty.org,pilot_WA
+Q18013,Sacramento,city,CA,524943,https://www.cityofsacramento.gov/,big100k;pilot_CA
+Q41819,Kansas City,city,MO,508090,https://www.kcmo.gov/,big100k
+Q41087,Raleigh,city,NC,506306,https://raleighnc.gov/,big100k
+Q49261,Mesa,city,AZ,504258,https://www.mesaaz.gov/,big100k
+Q156287,Clark County,county,WA,503311,http://www.clark.wa.gov,pilot_WA
+Q23556,Atlanta,city,GA,498715,https://discoveratlanta.com/,big100k
+Q18432,Staten Island,city,NY,495747,https://www.statenislandusa.com/,big100k
+Q109820,Ada County,county,ID,494967,http://www.adaweb.net,pilot_ID
+Q108067,Sonoma County,county,CA,488863,https://sonomacounty.gov/,pilot_CA
+Q43199,Omaha,city,NE,486051,https://www.cityofomaha.org/,big100k
+Q550032,Brookhaven,town,NY,485773,https://www.brookhavenny.gov/,big100k
+Q49258,Colorado Springs,city,CO,478961,https://coloradosprings.gov/,big100k
+Q109686,Tulare County,county,CA,473117,https://tularecounty.ca.gov/,pilot_CA
+Q16739,Long Beach,city,CA,466742,https://www.longbeach.gov/,big100k;pilot_CA
+Q49259,Virginia Beach,city,VA,459470,https://virginiabeach.gov/,big100k
+Q108083,Solano County,county,CA,453491,https://www.solanocounty.gov/,pilot_CA
+Q108106,Santa Barbara County,county,CA,448229,http://countyofsb.org,pilot_CA
+Q8652,Miami,city,FL,442241,http://miami.gov/,big100k
+Q17042,Oakland,city,CA,440646,https://www.oaklandca.gov/,big100k;pilot_CA
+Q108072,Monterey County,county,CA,439035,https://www.countyofmonterey.gov/,pilot_CA
+Q36091,Minneapolis,city,MN,429954,https://www.minneapolismn.gov/,big100k
+Q484404,Clackamas County,county,OR,421401,http://www.clackamas.us,pilot_OR
+Q44989,Tulsa,city,OK,413066,https://www.cityoftulsa.org/,big100k
+Q156353,Placer County,county,CA,404739,http://www.placer.ca.gov/,pilot_CA
+Q49256,Bakersfield,city,CA,403455,https://www.visitbakersfield.com/,big100k;pilot_CA
+Q49266,Wichita,city,KS,397532,https://www.wichita.gov/,big100k
+Q17943,Arlington,city,TX,394266,http://www.arlingtontx.gov/,big100k
+Q49246,Aurora,city,CO,386261,https://www.auroragov.org,big100k
+Q49255,Tampa,city,FL,384959,https://www.tampa.gov/,big100k
+Q34404,New Orleans,city,LA,383997,https://nola.gov/,big100k
+Q495409,Lane County,county,OR,382971,https://www.lanecounty.org/,pilot_OR
+Q37320,Cleveland,city,OH,372624,https://www.clevelandohio.gov/,big100k
+Q18094,Honolulu,city,HI,350964,https://www.gohawaii.com/islands/oahu/regions/honolulu,big100k
+Q49247,Anaheim,city,CA,346824,https://www.anaheim.net/,big100k;pilot_CA
+Q484408,Marion County,county,OR,345920,http://www.co.marion.or.us,pilot_OR
+Q1751219,Islip,town,NY,339938,http://www.townofislip-ny.gov/,big100k
+Q49233,Orlando,city,FL,334854,https://www.orlando.gov/,big100k
+Q49241,Lexington,city,KY,322570,https://www.lexingtonky.gov/,big100k
+Q49240,Stockton,city,CA,320804,https://www.stocktonca.gov/,big100k;pilot_CA
+Q49242,Corpus Christi,city,TX,317863,http://www.cctexas.com/,big100k
+Q49267,Henderson,city,NV,317610,https://www.cityofhenderson.com,big100k
+Q49243,Riverside,city,CA,314998,https://www.riversideca.gov/,big100k;pilot_CA
+Q25395,Newark,city,NJ,311549,https://www.newarknj.gov/,big100k
+Q28848,Saint Paul,city,MN,311527,https://www.stpaul.gov/,big100k
+Q49244,Santa Ana,city,CA,310227,https://www.santa-ana.org/,big100k;pilot_CA
+Q43196,Cincinnati,city,OH,309317,https://www.visitcincy.com/,big100k
+Q49238,Greensboro,city,NC,308667,https://greensboro-nc.gov,big100k
+Q49219,Irvine,city,CA,307670,https://cityofirvine.org/,big100k;pilot_CA
+Q49229,Durham,city,NC,305561,https://www.durhamnc.gov/,big100k
+Q1342,Pittsburgh,city,PA,302971,https://pittsburghpa.gov/,big100k
+Q38022,St. Louis,city,MO,301578,https://greaterstlinc.com/,big100k
+Q129361,Oyster Bay,town,NY,301332,http://www.oysterbaytown.com/,big100k
+Q113773,Thurston County,county,WA,294793,https://thurstoncountywa.gov,pilot_WA
+Q26339,Jersey City,city,NJ,292449,https://www.jerseycitynj.gov/,big100k
+Q39450,Anchorage,city,AK,291247,https://www.muni.org,big100k
+Q28260,Lincoln,city,NE,291082,https://www.lincoln.ne.gov/Home,big100k
+Q51689,Plano,city,TX,285494,http://www.plano.gov,big100k
+Q49014,San Luis Obispo County,county,CA,282424,https://www.slocounty.ca.gov/,pilot_CA
+Q109690,Merced County,county,CA,281202,https://www.countyofmerced.com/,pilot_CA
+Q40435,Buffalo,city,NY,278349,https://www.buffalony.gov/,big100k
+Q49272,Chandler,city,AZ,275987,http://www.chandleraz.gov,big100k
+Q484159,Kitsap County,county,WA,275611,https://kitsap.gov,pilot_WA
+Q49270,Chula Vista,city,CA,275487,https://www.chulavistaca.gov/,big100k;pilot_CA
+Q49239,Toledo,city,OH,270871,https://toledo.oh.gov/,big100k
+Q108122,Santa Cruz County,county,CA,270861,https://santacruzcountyca.gov,pilot_CA
+Q43788,Madison,city,WI,269840,https://www.visitmadison.com/,big100k
+Q51684,Gilbert,town,AZ,267918,http://www.gilbertaz.gov,big100k
+Q49225,Reno,city,NV,264165,https://www.reno.gov/,big100k
+Q49268,Fort Wayne,city,IN,263886,https://www.cityoffortwayne.org,big100k
+Q143782,North Las Vegas,city,NV,262527,https://www.cityofnorthlasvegas.com,big100k
+Q108117,Marin County,county,CA,262321,http://www.co.marin.ca.us/,pilot_CA
+Q49236,St. Petersburg,city,FL,258308,https://www.stpete.org/,big100k
+Q49227,Winston-Salem,city,NC,257271,http://www.cityofws.org/,big100k
+Q49273,Lubbock,city,TX,257141,http://www.ci.lubbock.tx.us/,big100k
+Q156629,Yakima County,county,WA,256728,http://www.yakimacounty.us,pilot_WA
+Q51690,Irving,city,TX,256684,https://www.irvingtexas.com/,big100k
+Q16868,Laredo,city,TX,255205,https://visitlaredo.com/about-laredo/,big100k
+Q49222,Chesapeake,city,VA,249422,https://www.cityofchesapeake.net/,big100k
+Q51682,Glendale,city,AZ,248325,https://www.glendaleaz.com/,big100k
+Q43668,Louisville,city,KY,246161,https://louisvilleky.gov/,big100k
+Q49274,Garland,city,TX,246018,https://www.garlandtx.gov/,big100k
+Q49221,Scottsdale,city,AZ,241361,https://www.scottsdaleaz.gov/,big100k
+Q49231,Norfolk,city,VA,238005,https://www.norfolk.gov/,big100k
+Q2723817,North Hempstead,town,NY,237639,http://www.northhempstead.com/,big100k
+Q35775,Boise,city,ID,235684,http://www.cityofboise.org/,big100k;pilot_ID
+Q486078,Canyon County,county,ID,231105,http://www.canyonco.org,pilot_ID
+Q49220,Fremont,city,CA,230504,http://www.ci.fremont.ca.us,big100k;pilot_CA
+Q187805,Spokane,city,WA,228989,http://www.spokanecity.org/,big100k;pilot_WA
+Q491132,Santa Clarita,city,CA,228673,http://www.santa-clarita.com,big100k;pilot_CA
+Q28218,Baton Rouge,city,LA,227470,https://www.brla.gov/,big100k
+Q156623,Whatcom County,county,WA,226847,https://www.co.whatcom.wa.us/,pilot_WA
+Q43421,Richmond,city,VA,226610,https://www.rva.gov/,big100k
+Q450159,Jackson County,county,OR,223259,https://jacksoncountyor.gov/,pilot_OR
+Q49276,Hialeah,city,FL,223109,http://www.hialeahfl.gov,big100k
+Q486168,San Bernardino,city,CA,222101,https://www.sanbernardino.gov/,big100k;pilot_CA
+Q199797,Tacoma,city,WA,219346,https://www.cityoftacoma.org/,big100k;pilot_WA
+Q204561,Modesto,city,CA,218464,http://www.modestogov.com/,big100k;pilot_CA
+Q23337,Salt Lake City,city,UT,218428,https://www.slc.gov/,big100k
+Q1750870,Babylon,town,NY,218223,http://www.townofbabylon.com/,big100k
+Q109709,Yolo County,county,CA,216403,https://www.yolocounty.gov/,pilot_CA
+Q79860,Huntsville,city,AL,215006,https://www.huntsvilleal.gov/,big100k
+Q39709,Des Moines,city,IA,214133,https://www.catchdesmoines.com/,big100k
+Q156181,Butte County,county,CA,211632,https://www.buttecounty.net/,pilot_CA
+Q128114,Yonkers,city,NY,211569,http://www.yonkersny.gov,big100k
+Q49218,Rochester,city,NY,211328,https://www.cityofrochester.gov/,big100k
+Q331104,Fayetteville,city,NC,209120,http://www.ci.fayetteville.nc.us,big100k
+Q494720,Moreno Valley,city,CA,208634,http://www.moval.org,big100k;pilot_CA
+Q491128,Fontana,city,CA,208393,https://www.fontanaca.gov/,big100k;pilot_CA
+Q239870,Columbus,city,GA,206922,https://www.columbusga.org,big100k
+Q156216,Benton County,county,WA,206873,https://www.co.benton.wa.us/,pilot_WA
+Q49179,Worcester,city,MA,206518,https://www.worcesterma.gov/,big100k
+Q667749,Port St. Lucie,city,FL,204851,https://www.cityofpsl.com/,big100k
+Q999123,Huntington,town,NY,204127,http://huntingtonny.gov,big100k
+Q33405,Little Rock,city,AR,202591,https://littlerock.gov/,big100k
+Q181962,Augusta,city,GA,202081,https://www.augustaga.gov,big100k
+Q209338,Oxnard,city,CA,202063,https://oxnard.gov,big100k;pilot_CA
+Q79867,Birmingham,city,AL,200733,https://www.birminghamal.gov/,big100k
+Q29364,Montgomery,city,AL,200603,https://www.montgomeryal.gov/,big100k
+Q128269,Frisco,city,TX,200509,https://www.friscotexas.gov/,big100k
+Q51691,Amarillo,city,TX,200393,https://www.amarillo.gov,big100k
+Q184587,Grand Rapids,city,MI,198917,https://grandrapidsmi.gov,big100k
+Q5917,Huntington Beach,city,CA,198711,https://www.huntingtonbeachca.gov,big100k;pilot_CA
+Q484420,Deschutes County,county,OR,198253,https://www.deschutes.org/,pilot_OR
+Q500481,Overland Park,city,KS,197238,https://www.opkansas.org,big100k
+Q485716,Glendale,city,CA,196543,https://www.glendaleca.gov/,big100k;pilot_CA
+Q37043,Tallahassee,city,FL,196169,http://www.talgov.com/,big100k
+Q51694,Grand Prairie,city,TX,196100,http://www.gptx.org/,big100k
+Q51697,McKinney,city,TX,195308,https://www.mckinneytexas.org/,big100k
+Q462789,Cape Coral,city,FL,194016,http://www.capecoral.net,big100k
+Q131335,Sioux Falls,city,SD,192517,https://www.siouxfalls.gov,big100k
+Q108093,El Dorado County,county,CA,191185,https://www.eldoradocounty.ca.gov/,pilot_CA
+Q51686,Peoria,city,AZ,190985,http://www.peoriaaz.gov,big100k
+Q18383,Providence,city,RI,190934,https://www.providenceri.gov/,big100k
+Q234053,Vancouver,city,WA,190915,https://www.cityofvancouver.us/,big100k;pilot_WA
+Q185582,Knoxville,city,TN,190740,https://www.knoxvilletn.gov/,big100k
+Q163132,Akron,city,OH,190469,https://www.visitakron-summit.org/,big100k
+Q80517,Shreveport,city,LA,187593,https://www.shreveportla.gov,big100k
+Q79875,Mobile,city,AL,187041,https://cityofmobile.org,big100k
+Q51693,Brownsville,city,TX,186738,http://www.cob.us/,big100k
+Q335017,Newport News,city,VA,186247,https://www.nnva.gov,big100k
+Q852665,Cary,city,NC,183582,https://www.carync.gov/,big100k
+Q165972,Fort Lauderdale,city,FL,182760,https://www.fortlauderdale.gov,big100k
+Q156350,Shasta County,county,CA,182155,https://www.shastacounty.gov/,pilot_CA
+Q186702,Chattanooga,city,TN,181099,https://www.chattanooga.gov,big100k
+Q51685,Tempe,city,AZ,180587,https://www.tempe.gov/,big100k
+Q22595,Aurora,city,IL,180542,https://www.aurora-il.org,big100k
+Q169952,Imperial County,county,CA,179702,https://imperialcounty.org/,pilot_CA
+Q212991,Santa Rosa,city,CA,178127,https://www.srcity.org/,big100k;pilot_CA
+Q171224,Eugene,city,OR,176654,https://www.eugene-or.gov/,big100k;pilot_OR
+Q671314,Elk Grove,city,CA,176124,http://www.elkgrovecity.org/,big100k;pilot_CA
+Q43919,Salem,city,OR,175535,https://www.cityofsalem.net/,big100k;pilot_OR
+Q488134,"Ontario, California",city,CA,175265,https://www.ontarioca.gov/,big100k;pilot_CA
+Q495365,Rancho Cucamonga,city,CA,174453,http://www.CityofRC.us,big100k;pilot_CA
+Q488924,Oceanside,city,CA,174068,https://www.ci.oceanside.ca.us/,big100k;pilot_CA
+Q494711,Lancaster,city,CA,173516,https://www.cityoflancasterca.org/,big100k;pilot_CA
+Q50054,Garden Grove,city,CA,171949,https://ggcity.org,big100k;pilot_CA
+Q494460,Kootenai County,county,ID,171362,http://kcgov.us,pilot_ID
+Q370972,Pembroke Pines,city,FL,171178,http://www.ppines.com,big100k
+Q490732,Fort Collins,city,CO,169810,https://www.fcgov.com/,big100k
+Q488940,Palmdale,city,CA,169450,http://www.cityofpalmdale.org,big100k;pilot_CA
+Q135615,Springfield,city,MO,169176,https://www.springfieldmo.gov/,big100k
+Q328941,Clarksville,city,TN,166722,http://www.cityofclarksville.com,big100k
+Q488125,Salinas,city,CA,163542,https://www.salinas.gov/,big100k;pilot_CA
+Q491114,Hayward,city,CA,162954,https://www.hayward-ca.gov/,big100k;pilot_CA
+Q138391,Paterson,city,NJ,159732,https://www.patersonnj.gov/,big100k
+Q88,Alexandria,city,VA,159467,https://www.alexandriava.gov/,big100k
+Q219656,Macon,city,GA,157346,https://www.maconbibb.us,big100k
+Q494707,Corona,city,CA,157136,http://www.ci.corona.ca.us,big100k;pilot_CA
+Q486472,Kansas City,city,KS,156607,https://www.wycokck.org/,big100k
+Q109661,Madera County,county,CA,156255,https://www.maderacounty.com/,pilot_CA
+Q462804,Lakewood,city,CO,155984,https://www.lakewood.org,big100k
+Q49158,Springfield,city,MA,155929,https://www.springfield-ma.gov,big100k
+Q208459,Sunnyvale,city,CA,155805,https://sunnyvale.ca.gov/,big100k;pilot_CA
+Q28198,Jackson,city,MS,153701,http://www.jacksonms.gov,big100k
+Q128228,Killeen,city,TX,153095,http://www.ci.killeen.tx.us/,big100k
+Q234453,Hollywood,city,FL,153067,http://www.hollywoodfl.org,big100k
+Q501766,Murfreesboro,city,TN,152769,https://www.murfreesborotn.gov/,big100k
+Q156358,Kings County,county,CA,152486,https://www.countyofkings.com/,pilot_CA
+Q51695,Pasadena,city,TX,151950,https://www.pasadenatx.gov/,big100k
+Q214164,Bellevue,city,WA,151854,https://bellevuewa.gov,big100k;pilot_WA
+Q486868,Pomona,city,CA,151713,https://www.pomonaca.gov/,big100k;pilot_CA
+Q372454,Escondido,city,CA,151038,http://www.escondido.org,big100k;pilot_CA
+Q40345,Joliet,city,IL,150362,https://www.joliet.gov/,big100k
+Q47716,Charleston,city,SC,150227,https://www.charleston-sc.gov/,big100k
+Q51696,Mesquite,city,TX,150108,https://www.cityofmesquite.com,big100k
+Q243007,Naperville,city,IL,149540,https://www.naperville.il.us/,big100k
+Q2633533,Ramapo,town,NY,148919,http://www.ramapo.org/,big100k
+Q233892,Rockford,city,IL,148655,https://rockfordil.gov/,big100k
+Q49174,Bridgeport,city,CT,148654,http://www.bridgeportct.gov/,big100k
+Q128069,Syracuse,city,NY,148620,https://www.syr.gov/,big100k
+Q83813,Savannah,city,GA,147780,https://visitsavannah.com/,big100k
+Q491340,Roseville,city,CA,147773,http://www.roseville.ca.us,big100k;pilot_CA
+Q489197,Torrance,city,CA,147067,https://www.torranceca.gov/,big100k;pilot_CA
+Q494723,Fullerton,city,CA,143617,https://www.cityoffullerton.com/,big100k;pilot_CA
+Q51687,Surprise,city,AZ,143148,http://www.surpriseaz.gov/,big100k
+Q51698,McAllen,city,TX,142210,http://www.mcallen.net/,big100k
+Q579761,Thornton,city,CO,141867,http://www.cityofthornton.net/,big100k
+Q495373,Visalia,city,CA,141384,https://www.visalia.city/,big100k;pilot_CA
+Q593022,Olathe,city,KS,141290,https://www.olatheks.org,big100k
+Q487999,Gainesville,city,FL,141085,https://www.gainesvillefl.gov/,big100k
+Q491350,Orange,city,CA,139911,https://www.cityoforange.org,big100k;pilot_CA
+Q128306,Denton,city,TX,139869,https://www.cityofdenton.com/,big100k
+Q499401,Warren,city,MI,139387,https://cityofwarren.org,big100k
+Q485176,Pasadena,city,CA,138699,https://www.cityofpasadena.net/,big100k;pilot_CA
+Q128244,Waco,city,TX,138486,http://www.waco-texas.com/,big100k
+Q108137,Napa County,county,CA,138019,https://www.napacounty.gov/,pilot_CA
+Q486439,Cedar Rapids,city,IA,137710,https://www.cedar-rapids.org,big100k
+Q34739,Dayton,city,OH,137644,https://daytonohio.gov/,big100k
+Q52465,West Valley City,city,UT,137491,https://www.wvc-ut.gov/,big100k
+Q138311,Elizabeth,city,NJ,137298,https://www.elizabethnj.org/,big100k
+Q342043,Hampton,city,VA,137148,http://www.hampton.gov/,big100k
+Q38453,Columbia,city,SC,136632,https://columbiasc.gov/,big100k
+Q844008,Kent,city,WA,136588,https://kentwa.gov,big100k;pilot_WA
+Q109651,Humboldt County,county,CA,136463,https://humboldtgov.org/,pilot_CA
+Q49169,Stamford,city,CT,135470,https://www.stamfordct.gov/,big100k
+Q495353,Victorville,city,CA,134810,http://ci.victorville.ca.us,big100k;pilot_CA
+Q745168,Miramar,city,FL,134721,https://www.miramarfl.gov/,big100k
+Q505557,Coral Springs,city,FL,134394,http://www.coralsprings.org/,big100k
+Q927243,Sterling Heights,city,MI,134346,https://www.sterlingheights.gov/,big100k
+Q49145,New Haven,city,CT,134023,https://www.newhavenct.gov/,big100k
+Q128261,Carrollton,city,TX,133434,http://www.cityofcarrollton.com/,big100k
+Q128321,Midland,city,TX,132524,http://www.midlandtexas.gov,big100k
+Q1752800,Allegheny,city,PA,129896,,big100k
+Q470592,Amherst,town,NY,129595,https://www.amherst.ny.us/,big100k
+Q113892,Skagit County,county,WA,129523,https://skagitcounty.net,pilot_WA
+Q506015,Linn County,county,OR,128610,http://www.co.linn.or.us,pilot_OR
+Q40347,Norman,city,OK,128026,https://www.normanok.gov/,big100k
+Q159260,Santa Clara,city,CA,127647,http://www.santaclaraca.gov/,big100k;pilot_CA
+Q203263,Athens,city,GA,127315,https://www.accgov.com/,big100k
+Q208447,Thousand Oaks,city,CA,126966,https://www.toaks.org/,big100k;pilot_CA
+Q659400,Wilmington,city,NC,126809,http://www.wilmingtonnc.gov/,big100k
+Q41057,Topeka,city,KS,126587,http://www.topeka.org/,big100k
+Q323414,Simi Valley,city,CA,126356,https://www.simivalley.org/,big100k;pilot_CA
+Q59670,Columbia,city,MO,126254,https://www.como.gov/,big100k
+Q208445,Vallejo,city,CA,126090,https://www.cityofvallejo.net/,big100k;pilot_CA
+Q34109,Fargo,city,ND,125990,http://ci.fargo.nd.us,big100k
+Q142811,Allentown,city,PA,125845,https://www.allentownpa.gov,big100k
+Q982550,Pearland,city,TX,125828,https://www.pearlandtx.gov/,big100k
+Q490441,Concord,city,CA,125410,https://www.cityofconcord.org/,big100k;pilot_CA
+Q128295,Abilene,city,TX,125182,http://www.abilenetx.com/,big100k
+Q590849,Arvada,city,CO,124402,http://arvada.org,big100k
+Q484678,Berkeley,city,CA,124321,https://berkeleyca.gov/,big100k;pilot_CA
+Q486380,Bonneville County,county,ID,123964,https://www.bonnevillecountyidaho.gov/,pilot_ID
+Q485172,Ann Arbor,city,MI,123851,https://www.a2gov.org/,big100k
+Q24603,Independence,city,MO,123011,https://www.independencemo.gov/,big100k
+Q486479,Rochester,city,MN,121395,https://rochestermn.gov,big100k
+Q128891,Lafayette,city,LA,121374,https://www.lafayettetravel.com/,big100k
+Q33486,Hartford,city,CT,121054,http://www.hartford.gov,big100k
+Q631194,High Point,city,NC,120571,https://www.highpointnc.gov/,big100k
+Q695511,College Station,city,TX,120511,http://www.cstx.gov/,big100k
+Q303794,Clovis,city,CA,120124,http://www.ci.clovis.ca.us,big100k;pilot_CA
+Q323432,Fairfield,city,CA,119881,http://www.fairfield.ca.gov,big100k;pilot_CA
+Q816809,Palm Bay,city,FL,119760,https://www.palmbayflorida.org/,big100k
+Q128375,Richardson,city,TX,119469,https://www.cor.net,big100k
+Q128334,Round Rock,city,TX,119468,http://www.roundrocktexas.gov/,big100k
+Q49111,Cambridge,city,MA,118403,https://www.cambridgema.gov/,big100k
+Q1085274,Meridian,city,ID,117635,https://meridiancity.org,big100k;pilot_ID
+Q163749,West Palm Beach,city,FL,117415,https://www.wpb.org/,big100k
+Q486459,Evansville,city,IN,117298,http://www.evansvillegov.org,big100k
+Q244146,Clearwater,city,FL,117292,http://www.myclearwater.com,big100k
+Q166304,Billings,city,MT,117116,https://www.billingsmt.gov/,big100k
+Q52466,West Jordan,city,UT,116812,https://www.westjordan.utah.gov/,big100k
+Q495377,Richmond,city,CA,116448,https://www.ci.richmond.ca.us/,big100k;pilot_CA
+Q948129,Westminster,city,CO,116317,http://www.ci.westminster.co.us/,big100k
+Q1594054,Smithtown,town,NY,116296,http://www.smithtowninfo.com/,big100k
+Q48370,Manchester,city,NH,115644,http://www.manchesternh.gov/,big100k
+Q49162,Lowell,city,MA,115554,https://www.lowellma.gov/,big100k
+Q495357,Antioch,city,CA,115291,https://www.antiochca.gov/,big100k;pilot_CA
+Q128282,Beaumont,city,TX,115282,https://www.beaumonttexas.gov,big100k
+Q847538,North Charleston,city,SC,114852,http://www.northcharleston.org,big100k
+Q499887,Elgin,city,IL,114797,https://www.cityofelgin.org/,big100k
+Q491099,Carlsbad,city,CA,114746,http://www.carlsbadca.gov,big100k;pilot_CA
+Q1030184,Concord,city,NC,114598,http://www.concordnc.gov/,big100k
+Q23443,Provo,city,UT,114527,https://www.provo.org/,big100k
+Q128361,Odessa,city,TX,114428,http://www.odessa-tx.gov/,big100k
+Q49178,Waterbury,city,CT,114403,https://www.waterburyct.org,big100k
+Q28515,Springfield,city,IL,114394,https://springfield.il.us,big100k
+Q982639,League City,city,TX,114392,http://www.leaguecity.com/,big100k
+Q488946,Downey,city,CA,114355,http://www.downeyca.org/,big100k;pilot_CA
+Q81844,Gresham,city,OR,114247,http://www.greshamoregon.gov,big100k;pilot_OR
+Q835810,Broken Arrow,city,OK,113540,https://www.brokenarrowok.gov/,big100k
+Q233129,Peoria,city,IL,113150,http://www.peoriagov.org/,big100k
+Q28237,Lansing,city,MI,112644,http://www.lansingmi.gov/,big100k
+Q639452,Lakeland,city,FL,112641,http://www.lakelandgov.net,big100k
+Q671458,Pompano Beach,city,FL,112046,https://www.pompanobeachfl.gov/,big100k
+Q499196,Costa Mesa,city,CA,111918,https://www.costamesaca.gov/,big100k;pilot_CA
+Q675576,Pueblo,city,CO,111876,https://www.pueblo.us/,big100k
+Q26495,Lewisville,city,TX,111822,http://www.cityoflewisville.com/,big100k
+Q721455,Miami Gardens,city,FL,111640,https://www.miamigardens-fl.gov/,big100k
+Q33264,Las Cruces,city,NM,111385,https://www.lascruces.gov,big100k
+Q484395,Douglas County,county,OR,111201,https://www.douglascountyor.gov/,pilot_OR
+Q93340,Sugar Land,city,TX,111026,https://www.sugarlandtx.gov/,big100k
+Q838787,Murrieta,city,CA,110949,https://www.murrietaca.gov,big100k;pilot_CA
+Q490434,Ventura,city,CA,110763,https://www.cityofventura.ca.gov,big100k;pilot_CA
+Q156276,Cowlitz County,county,WA,110730,https://www.co.cowlitz.wa.us/,pilot_WA
+Q392599,Everett,city,WA,110629,https://everettwa.gov,big100k;pilot_WA
+Q838785,Temecula,city,CA,110003,http://www.cityoftemecula.org,big100k;pilot_CA
+Q430464,Dearborn,city,MI,109976,https://dearborn.gov/,big100k
+Q643953,Santa Maria,city,CA,109707,http://www.ci.santa-maria.ca.us,big100k;pilot_CA
+Q494728,West Covina,city,CA,109501,http://www.westcovina.org,big100k;pilot_CA
+Q595550,El Monte,city,CA,109450,http://www.ci.el-monte.ca.us,big100k;pilot_CA
+Q94274,Greeley,city,CO,108795,http://greeleygov.com/,big100k
+Q52472,St. George,city,UT,108713,https://www.sgcity.org/,big100k
+Q211629,Sparks,city,NV,108445,https://www.cityofsparks.us/,big100k
+Q387322,Centennial,city,CO,108418,https://www.centennialco.gov/Home,big100k
+Q192517,Boulder,city,CO,108250,https://bouldercolorado.gov/,big100k
+Q914884,Sandy Springs,city,GA,108080,http://www.sandyspringsga.org,big100k
+Q621549,Inglewood,city,CA,107762,https://www.cityofinglewood.org/,big100k;pilot_CA
+Q484346,Yamhill County,county,OR,107722,http://www.co.yamhill.or.us,pilot_OR
+Q7567323,South Fulton,city,GA,107436,https://cityofsouthfultonga.gov/,big100k
+Q47430,Green Bay,city,WI,107395,http://www.ci.green-bay.wi.us,big100k
+Q39561,Burbank,city,CA,107337,https://www.burbankca.gov/,big100k;pilot_CA
+Q679952,Renton,city,WA,106785,http://www.rentonwa.gov/,big100k;pilot_WA
+Q81824,Hillsboro,city,OR,106447,https://www.hillsboro-oregon.gov/,big100k;pilot_OR
+Q369947,El Cajon,city,CA,106215,http://www.ci.el-cajon.ca.us/,big100k;pilot_CA
+Q499169,Tyler,city,TX,105995,https://www.cityoftyler.org,big100k
+Q985438,Davie,town,FL,105691,http://www.davie-fl.gov,big100k
+Q169943,San Mateo,city,CA,105661,https://www.cityofsanmateo.org/,big100k;pilot_CA
+Q49193,Brockton,city,MA,105643,http://www.ci.brockton.ma.us/,big100k
+Q537853,Carmel,city,IN,105634,https://www.carmel.in.gov/,big100k
+Q3736036,Jurupa Valley,city,CA,105053,https://www.jurupavalley.org/,big100k;pilot_CA
+Q370925,Daly City,city,CA,104901,http://www.dalycity.org,big100k;pilot_CA
+Q2284046,Fishers,city,IN,104812,https://fishersin.gov/,big100k
+Q33147,Allen,city,TX,104627,http://www.cityofallen.org,big100k
+Q33555,Rio Rancho,city,NM,104046,https://www.rrnm.gov/,big100k
+Q289661,Rialto,city,CA,104026,http://www.rialtoca.gov,big100k;pilot_CA
+Q486877,South Bend,city,IN,103453,http://www.southbendin.gov/,big100k
+Q988065,Spokane Valley,city,WA,102976,https://www.spokanevalley.org/,big100k;pilot_WA
+Q494715,Norwalk,city,CA,102773,http://www.norwalk.org,big100k;pilot_CA
+Q3476276,Menifee,city,CA,102527,http://www.cityofmenifee.us,big100k;pilot_CA
+Q850823,Vacaville,city,CA,102386,http://www.cityofvacaville.com,big100k;pilot_CA
+Q128349,Wichita Falls,city,TX,102316,http://www.wichitafallstx.gov/,big100k
+Q109681,Nevada County,county,CA,102241,https://www.nevadacountyca.gov/,pilot_CA
+Q26887,Davenport,city,IA,101724,http://www.cityofdavenportiowa.com,big100k
+Q49143,Quincy,city,MA,101636,https://discoverquincy.com/,big100k
+Q432152,Chico,city,CA,101475,https://chico.ca.us/,big100k;pilot_CA
+Q49188,Lynn,city,MA,101253,http://www.ci.lynn.ma.us/,big100k
+Q959502,Lee's Summit,city,MO,101108,http://www.lees-summit.mo.us/,big100k
+Q49147,New Bedford,city,MA,101079,https://www.newbedford-ma.gov/,big100k
+Q821112,Federal Way,city,WA,101030,https://federalwaywa.gov,big100k;pilot_WA
+Q978246,Edinburg,city,TX,100243,https://cityofedinburg.com/,big100k
+Q622633,Nampa,city,ID,100200,https://www.cityofnampa.us/,big100k;pilot_ID
+Q501796,Roanoke,city,VA,100011,https://roanokeva.gov,big100k
+Q773516,Hesperia,city,CA,99818,http://www.cityofhesperia.us,pilot_CA
+Q156377,Sutter County,county,CA,99633,https://www.sutter.gov/,pilot_CA
+Q671288,Bend,city,OR,99178,http://www.ci.bend.or.us/,pilot_OR
+Q281681,Grant County,county,WA,99123,http://www.co.grant.wa.us,pilot_WA
+Q924241,Vista,city,CA,98381,https://www.cityofvista.com/,pilot_CA
+Q81856,Beaverton,city,OR,97494,http://www.beavertonoregon.gov/,pilot_OR
+Q499203,Yakima,city,WA,96968,http://www.ci.yakima.wa.us/,pilot_WA
+Q118716,Franklin County,county,WA,96749,http://www.co.franklin.wa.us,pilot_WA
+Q487119,Compton,city,CA,95740,http://www.comptoncity.org/,pilot_CA
+Q494690,Carson,city,CA,95558,https://ci.carson.ca.us/,pilot_CA
+Q484330,Benton County,county,OR,95184,http://www.co.benton.or.us,pilot_OR
+Q506411,San Marcos,city,CA,94833,http://www.ci.san-marcos.ca.us,pilot_CA
+Q506428,Mission Viejo,city,CA,93653,https://cityofmissionviejo.org,pilot_CA
+Q495361,Redding,city,CA,93611,https://www.cityofredding.org/,pilot_CA
+Q47164,Santa Monica,city,CA,93076,https://www.santamonica.gov/,pilot_CA
+Q953409,Tracy,city,CA,93000,http://www.ci.tracy.ca.us,pilot_CA
+Q838772,South Gate,city,CA,92726,http://www.cityofsouthgate.org,pilot_CA
+Q936768,Kirkland,city,WA,92175,http://www.kirklandwa.gov/,pilot_WA
+Q108087,Mendocino County,county,CA,91601,https://www.mendocinocounty.org/,pilot_CA
+Q430267,Bellingham,city,WA,91482,https://cob.org/,pilot_WA
+Q506395,Chino,city,CA,91403,http://www.cityofchino.org,pilot_CA
+Q851034,San Leandro,city,CA,91008,http://www.sanleandro.org/,pilot_CA
+Q838759,Westminster,city,CA,90911,http://www.westminster-ca.gov,pilot_CA
+Q491339,Twin Falls County,county,ID,90046,http://www.twinfallscounty.org,pilot_ID
+Q948188,Hemet,city,CA,89833,http://www.cityofhemet.org,pilot_CA
+Q838789,Indio,city,CA,89137,http://www.indio.org,pilot_CA
+Q159288,Santa Barbara,city,CA,88665,https://santabarbaraca.gov/,pilot_CA
+Q484391,Josephine County,county,OR,88090,http://www.co.josephine.or.us,pilot_OR
+Q688596,Hawthorne,city,CA,88083,https://www.cityofhawthorne.org,pilot_CA
+Q138901,Livermore,city,CA,87955,http://www.cityoflivermore.net,pilot_CA
+Q658402,Citrus Heights,city,CA,87583,http://www.citrusheights.net,pilot_CA
+Q495393,Polk County,county,OR,87433,http://www.co.polk.or.us,pilot_OR
+Q838791,Whittier,city,CA,87306,http://www.cityofwhittier.org,pilot_CA
+Q661595,Auburn,city,WA,87256,https://www.auburnwa.gov/,pilot_WA
+Q113017,Bannock County,county,ID,87018,http://www.bannockcounty.us,pilot_ID
+Q493243,Island County,county,WA,86857,https://islandcountywa.gov,pilot_WA
+Q499189,Merced,city,CA,86333,https://www.cityofmerced.gov/,pilot_CA
+Q752671,Lake Forest,city,CA,85858,http://www.city-lakeforest.com,pilot_CA
+Q836663,Medford,city,OR,85824,http://www.ci.medford.or.us,pilot_OR
+Q268873,Newport Beach,city,CA,85239,https://www.newportbeachca.gov/,pilot_CA
+Q605472,San Ramon,city,CA,84605,https://www.sanramon.ca.gov/,pilot_CA
+Q505549,Redwood City,city,CA,84292,https://www.redwoodcity.org/,pilot_CA
+Q838762,Buena Park,city,CA,84034,http://www.buenapark.com,pilot_CA
+Q844033,Kennewick,city,WA,83921,https://www.go2kennewick.com/,pilot_WA
+Q986109,Manteca,city,CA,83498,http://www.ci.manteca.ca.us,pilot_CA
+Q752681,Alhambra,city,CA,82868,http://www.cityofalhambra.org,pilot_CA
+Q838757,Lakewood,city,CA,82496,http://www.lakewoodcity.org,pilot_CA
+Q486860,Mountain View,city,CA,82376,http://www.mountainview.gov,pilot_CA
+Q483950,Lewis County,county,WA,82149,http://www.co.lewis.wa.us,pilot_WA
+Q196014,Yuba County,county,CA,81575,https://www.yuba.gov/,pilot_CA
+Q984155,Folsom,city,CA,80454,http://www.folsom.ca.us,pilot_CA
+Q917513,Tustin,city,CA,80276,http://www.tustinca.org,pilot_CA
+Q927510,Milpitas,city,CA,80273,https://www.milpitas.gov/,pilot_CA
+Q495344,Umatilla County,county,OR,80075,https://www.co.umatilla.or.us/,pilot_OR
+Q747444,Pleasanton,city,CA,79871,http://www.ci.pleasanton.ca.us,pilot_CA
+Q986928,Rancho Cordova,city,CA,79332,https://www.cityofranchocordova.org/,pilot_CA
+Q60537,Napa,city,CA,79246,http://www.cityofnapa.org,pilot_CA
+Q815979,Bellflower,city,CA,79190,http://www.bellflower.org/,pilot_CA
+Q493236,Chelan County,county,WA,79074,http://www.co.chelan.wa.us,pilot_WA
+Q747466,Upland,city,CA,79040,http://www.ci.upland.ca.us,pilot_CA
+Q983609,Perris,city,CA,78700,http://www.cityofperris.org,pilot_CA
+Q852721,Chino Hills,city,CA,78411,http://www.chinohills.org,pilot_CA
+Q490744,Alameda,city,CA,78280,https://alamedaca.gov,pilot_CA
+Q156306,Clallam County,county,WA,77155,http://www.clallam.net,pilot_WA
+Q844016,Pasco,city,WA,77108,http://www.pasco-wa.gov/,pilot_WA
+Q281248,Pittsburg,city,CA,76416,https://www.pittsburgca.gov/,pilot_CA
+Q621372,Apple Valley,town,CA,75791,http://www.applevalley.org,pilot_CA
+Q493222,Grays Harbor County,county,WA,75636,http://www.co.grays-harbor.wa.us,pilot_WA
+Q223718,Redmond,city,WA,73256,https://redmond.gov,pilot_WA
+Q753830,Redlands,city,CA,73168,http://www.ci.redlands.ca.us,pilot_CA
+Q1011205,Turlock,city,CA,72740,https://www.cityofturlock.org/,pilot_CA
+Q837109,Dublin,city,CA,72589,https://www.dublin.ca.gov/,pilot_CA
+Q804878,Baldwin Park,city,CA,72176,http://www.baldwinpark.com,pilot_CA
+Q984599,Rocklin,city,CA,71601,http://www.ci.rocklin.ca.us,pilot_CA
+Q840678,Redondo Beach,city,CA,71576,https://www.redondo.org,pilot_CA
+Q846040,Camarillo,city,CA,70741,https://www.ci.camarillo.ca.us/,pilot_CA
+Q970001,Marysville,city,WA,70714,http://www.marysvillewa.gov/,pilot_WA
+Q948102,Lake Elsinore,city,CA,70265,http://www.lake-elsinore.org,pilot_CA
+Q846402,Union City,city,CA,70143,https://www.unioncity.org/,pilot_CA
+Q493261,Walnut Creek,city,CA,70127,https://www.walnut-creek.org/,pilot_CA
+Q169948,Yuba City,city,CA,70117,https://www.yubacity.net/,pilot_CA
+Q3046621,Eastvale,city,CA,69757,https://www.eastvaleca.gov/,pilot_CA
+Q484388,Klamath County,county,OR,69413,http://www.co.klamath.or.us,pilot_OR
+Q616562,Tulare,city,CA,68875,https://www.tulare.ca.gov/,pilot_CA
+Q47265,Palo Alto,city,CA,68572,https://www.paloalto.gov/,pilot_CA
+Q493518,Yorba Linda,city,CA,68336,https://www.yorbalindaca.gov/,pilot_CA
+Q156361,Lake County,county,CA,68163,https://www.lakecountyca.gov/,pilot_CA
+Q988209,Sammamish,city,WA,67455,http://www.ci.sammamish.wa.us/,pilot_WA
+Q849619,Lynwood,city,CA,67265,http://www.lynwood.ca.us,pilot_CA
+Q668546,Davis,city,CA,66850,http://cityofdavis.org/,pilot_CA
+Q852647,Lodi,city,CA,66348,http://www.lodi.gov/,pilot_CA
+Q851000,Madera,city,CA,66224,https://www.madera.gov/,pilot_CA
+Q927122,South San Francisco,city,CA,66105,http://www.ssf.net,pilot_CA
+Q109705,Tehama County,county,CA,65829,https://www.tehama.gov/,pilot_CA
+Q111904,Mason County,county,WA,65726,https://masoncountywa.gov,pilot_WA
+Q484426,Coos County,county,OR,64929,http://www.co.coos.or.us,pilot_OR
+Q496360,Idaho Falls,city,ID,64818,https://www.idahofallsidaho.gov/,pilot_ID
+Q948086,Laguna Niguel,city,CA,64355,http://ci.laguna-niguel.ca.us,pilot_CA
+Q675070,San Clemente,city,CA,64293,http://ci.san-clemente.ca.us,pilot_CA
+Q846426,Brentwood,city,CA,64292,https://www.brentwoodca.gov/,pilot_CA
+Q109656,San Benito County,county,CA,64209,https://www.sanbenitocountyca.gov/,pilot_CA
+Q983791,Lakewood,city,WA,63612,http://www.cityoflakewood.us/,pilot_WA
+Q948071,La Habra,city,CA,63097,http://www.ci.la-habra.ca.us,pilot_CA
+Q159232,Santa Cruz,city,CA,62956,https://www.santacruzca.gov/,pilot_CA
+Q664503,Montebello,city,CA,62640,https://www.cityofmontebello.com/,pilot_CA
+Q927173,Porterville,city,CA,62623,http://www.ci.porterville.ca.us,pilot_CA
+Q485305,Walla Walla County,county,WA,62584,http://www.co.walla-walla.wa.us,pilot_WA
+Q828706,Pico Rivera,city,CA,62088,http://www.ci.pico-rivera.ca.us,pilot_CA
+Q532711,Encinitas,city,CA,62007,https://www.encinitasca.gov/,pilot_CA
+Q40268,Springfield,city,OR,61851,http://www.ci.springfield.or.us/,pilot_OR
+Q631915,San Rafael,city,CA,61271,http://www.cityofsanrafael.org,pilot_CA
+Q850929,La Mesa,city,CA,61121,http://www.cityoflamesa.com,pilot_CA
+Q927213,Monterey Park,city,CA,61096,http://ci.monterey-park.ca.us,pilot_CA
+Q837129,Woodland,city,CA,61032,http://www.cityofwoodland.org/,pilot_CA
+Q846409,Gardena,city,CA,61027,https://cityofgardena.org,pilot_CA
+Q693638,Richland,city,WA,60560,http://www.ci.richland.wa.us/,pilot_WA
+Q189471,Cupertino,city,CA,60381,https://www.cupertino.gov/Your-City/Explore-Cupertino,pilot_CA
+Q923799,Santee,city,CA,60037,http://www.ci.santee.ca.us,pilot_CA
+Q849592,Caldwell,city,ID,59996,http://www.cityofcaldwell.com/,pilot_ID
+Q748474,Corvallis,city,OR,59922,http://www.corvallisoregon.gov/,pilot_OR
+Q720087,Petaluma,city,CA,59776,https://cityofpetaluma.org/,pilot_CA
+Q837097,Gilroy,city,CA,59520,http://www.ci.gilroy.ca.us,pilot_CA
+Q983657,Shoreline,city,WA,58608,https://www.shorelinewa.gov/,pilot_WA
+Q375185,Hanford,city,CA,57990,https://www.cityofhanfordca.com/,pilot_CA
+Q838769,Fountain Valley,city,CA,57047,https://www.fountainvalley.org/,pilot_CA
+Q693577,Highland,city,CA,56999,https://highlandca.gov/,pilot_CA
+Q534536,Arcadia,city,CA,56681,https://www.visitarcadiacalifornia.com/,pilot_CA
+Q516817,Albany,city,OR,56472,http://www.cityofalbany.net/,pilot_OR
+Q320729,Pocatello,city,ID,56320,http://www.pocatello.us,pilot_ID
+Q430316,National City,city,CA,56173,http://www.nationalcityca.gov,pilot_CA
+Q156346,Tuolumne County,county,CA,55620,https://tuolumnecounty.ca.gov/,pilot_CA
+Q42735,Olympia,city,WA,55605,https://olympiawa.gov,pilot_WA
+Q768449,Diamond Bar,city,CA,55072,http://www.ci.diamond-bar.ca.us,pilot_CA
+Q851027,Huntington Park,city,CA,54883,http://www.huntingtonpark.org,pilot_CA
+Q499681,Coeur d'Alene,city,ID,54628,http://www.cdaid.org/,pilot_ID
+Q598567,Yucaipa,city,CA,54542,http://www.yucaipa.org,pilot_CA
+Q1444136,Tigard,city,OR,54539,http://www.tigard-or.gov/,pilot_OR
+Q577450,Hacienda Heights,city,CA,54191,,pilot_CA
+Q983600,West Sacramento,city,CA,53915,http://www.cityofwestsacramento.org,pilot_CA
+Q846606,Colton,city,CA,53909,http://www.ci.colton.ca.us,pilot_CA
+Q985265,San Jacinto,city,CA,53898,https://www.sanjacintoca.gov,pilot_CA
+Q927134,Paramount,city,CA,53733,http://www.paramountcity.com,pilot_CA
+Q970086,Lacey,city,WA,53526,https://cityoflacey.org/,pilot_WA
+Q851004,Novato,city,CA,53225,http://www.ci.novato.ca.us,pilot_CA
+Q813431,Beaumont,city,CA,53036,http://www.ci.beaumont.ca.us,pilot_CA
+Q491456,Madison County,county,ID,52913,https://www.co.madison.id.us/,pilot_ID
+Q913543,Watsonville,city,CA,52590,http://www.ci.watsonville.ca.us/,pilot_CA
+Q484385,Columbia County,county,OR,52589,http://www.co.columbia.or.us,pilot_OR
+Q851041,Glendora,city,CA,52558,http://www.ci.glendora.ca.us,pilot_CA
+Q948231,Aliso Viejo,city,CA,52176,https://avcity.org/,pilot_CA
+Q984825,Burien,city,WA,52066,https://burienwa.gov,pilot_WA
+Q864130,Placentia,city,CA,51824,http://www.placentia.org,pilot_CA
+Q548384,Twin Falls,city,ID,51807,http://www.tfid.org/,pilot_ID
+Q578518,Cathedral City,city,CA,51493,http://www.cathedralcity.gov,pilot_CA
+Q775868,Delano,city,CA,51428,http://www.cityofdelano.org,pilot_CA
+Q838782,Covina,city,CA,51268,http://www.ci.covina.ca.us,pilot_CA
+Q910851,Rosemead,city,CA,51185,http://www.cityofrosemead.org,pilot_CA
+Q399976,Palm Desert,city,CA,51163,https://www.palmdesert.gov/,pilot_CA
+Q302852,Lincoln County,county,OR,50395,https://www.co.lincoln.or.us/,pilot_OR
+Q685224,Cypress,city,CA,50151,http://www.ci.cypress.ca.us,pilot_CA
+Q794396,Azusa,city,CA,50000,http://www.ci.azusa.ca.us,pilot_CA
+Q966492,Lincoln,city,CA,49757,http://www.ci.lincoln.ca.us,pilot_CA
+Q575316,Cerritos,city,CA,49578,http://www.ci.cerritos.ca.us,pilot_CA
+Q594171,Ceres,city,CA,49302,http://www.ci.ceres.ca.us/,pilot_CA
+Q540727,Poway,city,CA,48841,http://www.poway.org,pilot_CA
+Q303046,Bothell,city,WA,48161,https://bothellwa.gov,pilot_WA
+Q517569,La Mirada,city,CA,48008,http://www.cityoflamirada.org,pilot_CA
+Q488548,Bingham County,county,ID,47992,http://www.co.bingham.id.us,pilot_ID
+Q484153,Whitman County,county,WA,47973,http://www.whitmancounty.org,pilot_WA
+Q985344,Rancho Santa Margarita,city,CA,47949,http://www.cityofrsm.org,pilot_CA
+Q850812,Newark,city,CA,47529,http://www.ci.newark.ca.us,pilot_CA
+Q302612,Brea,city,CA,47325,http://www.ci.brea.ca.us,pilot_CA
+Q483932,Bonner County,county,ID,47110,http://www.co.bonner.id.us,pilot_ID
+Q49012,San Luis Obispo,city,CA,47063,https://www.slocity.org/,pilot_CA
+Q483954,Stevens County,county,WA,46445,http://www.co.stevens.wa.us,pilot_WA
+Q590932,Los Banos,city,CA,45532,http://www.losbanos.org,pilot_CA
+Q609084,Morgan Hill,city,CA,45483,https://www.morganhill.ca.gov/,pilot_CA
+Q271613,Calaveras County,county,CA,45292,https://www.calaverasgov.us/,pilot_CA
+Q488004,Palm Springs,city,CA,44575,https://www.palmspringsca.gov/,pilot_CA
+Q852704,Lompoc,city,CA,44444,http://www.cityoflompoc.com,pilot_CA
+Q986835,Rohnert Park,city,CA,44390,http://www.rpcity.org,pilot_CA
+Q111540,Kittitas County,county,WA,44337,http://www.co.kittitas.wa.us,pilot_WA
+Q495369,El Centro,city,CA,44322,http://www.cityofelcentro.org,pilot_CA
+Q156374,Siskiyou County,county,CA,44076,https://www.siskiyoucounty.gov/,pilot_CA
+Q988721,Q988721,city,CA,43959,https://www.campbellca.gov/,pilot_CA
+Q667738,San Bruno,city,CA,43908,http://sanbruno.ca.gov,pilot_CA
+Q846586,Danville,town,CA,43582,https://www.danville.ca.gov/,pilot_CA
+Q695417,Bremerton,city,WA,43505,https://bremertonwa.gov,pilot_WA
+Q950912,Oakley,city,CA,43357,https://www.ci.oakley.ca.us/,pilot_CA
+Q179336,Puyallup,city,WA,42973,http://www.cityofpuyallup.org/,pilot_WA
+Q156220,Douglas County,county,WA,42938,http://www.douglascountywa.net,pilot_WA
+Q1055845,Edmonds,city,WA,42853,https://www.edmondswa.gov/,pilot_WA
+Q180226,Rancho Palos Verdes,city,CA,42287,https://www.rpvca.gov,pilot_CA
+Q483958,Okanogan County,county,WA,42104,http://okanogancounty.org,pilot_WA
+Q494569,Nez Perce County,county,ID,42090,http://www.co.nezperce.id.us,pilot_ID
+Q948219,Coachella,city,CA,41941,http://www.coachella.org,pilot_CA
+Q936919,Hollister,city,CA,41678,https://hollister.ca.gov,pilot_CA
+Q484371,Clatsop County,county,OR,41072,http://www.co.clatsop.or.us,pilot_OR
+Q493378,Culver City,city,CA,40779,https://www.culvercity.org,pilot_CA
+Q983805,Lake Oswego,city,OR,40731,https://www.ci.oswego.or.us/,pilot_OR
+Q156177,Amador County,county,CA,40474,https://www.amadorcounty.gov/,pilot_CA
+Q40251,Issaquah,city,WA,40051,https://issaquahwa.gov/,pilot_WA
+Q953437,San Gabriel,city,CA,39568,http://www.sangabrielcity.com,pilot_CA
+Q284840,Latah County,county,ID,39517,http://www.latah.id.us,pilot_ID
+Q815720,Bell Gardens,city,CA,39501,http://www.bellgardens.org,pilot_CA
+Q818311,Rexburg,city,ID,39409,https://www.rexburg.org/,pilot_ID
+Q1762871,Keizer,city,OR,39376,http://www.keizer.org/,pilot_OR
+Q143405,Grants Pass,city,OR,39189,http://www.grantspassoregon.gov/,pilot_OR
+Q925925,Pacifica,city,CA,38640,http://www.cityofpacifica.org,pilot_CA
+Q753034,Calexico,city,CA,38633,https://www.calexico.ca.gov,pilot_CA
+Q852607,Lynnwood,city,WA,38568,http://www.lynnwoodwa.gov/,pilot_WA
+Q737345,Post Falls,city,ID,38485,http://www.postfallsidaho.org/,pilot_ID
+Q475724,La Puente,city,CA,38062,http://www.lapuente.org,pilot_CA
+Q354110,Adelanto,city,CA,38046,http://www.ci.adelanto.ca.us,pilot_CA
+Q983849,Stanton,city,CA,37962,http://www.ci.stanton.ca.us,pilot_CA
+Q926988,Monrovia,city,CA,37931,http://www.ci.monrovia.ca.us,pilot_CA
+Q853691,Montclair,city,CA,37865,https://www.cityofmontclair.org/,pilot_CA
+Q983801,Longview,city,WA,37818,https://www.mylongview.com/,pilot_WA
+Q849596,Oregon City,city,OR,37572,http://www.orcity.org/,pilot_OR
+Q983614,La Quinta,city,CA,37558,http://www.la-quinta.org/,pilot_CA
+Q506439,Martinez,city,CA,37287,http://www.cityofmartinez.org,pilot_CA
+Q506398,Claremont,city,CA,37266,http://www.ci.claremont.ca.us,pilot_CA
+Q648835,Wildomar,city,CA,36875,http://www.cityofwildomar.org,pilot_CA
+Q864144,Temple City,city,CA,36494,http://www.ci.temple-city.ca.us,pilot_CA
+Q983829,Moorpark,city,CA,36284,http://www.moorparkca.gov,pilot_CA
+Q846421,West Hollywood,city,CA,35757,https://www.weho.org/,pilot_CA
+Q1507935,Lake Stevens,city,WA,35630,http://www.lakestevenswa.gov/,pilot_WA
+Q958596,Wenatchee,city,WA,35508,http://www.wenatcheewa.gov,pilot_WA
+Q568610,Manhattan Beach,city,CA,35506,https://www.manhattanbeach.gov,pilot_CA
+Q866311,Mount Vernon,city,WA,35219,https://mountvernonwa.gov,pilot_WA
+Q923780,San Juan Capistrano,city,CA,35196,http://www.sanjuancapistrano.org,pilot_CA
+Q923845,San Dimas,city,CA,34924,http://www.cityofsandimas.com,pilot_CA
+Q1514808,University Place,city,WA,34866,http://cityofup.com/,pilot_WA
+Q950926,Pleasant Hill,city,CA,34613,http://www.ci.pleasant-hill.ca.us,pilot_CA
+Q852693,McMinnville,city,OR,34319,https://www.mcminnvilleoregon.gov/,pilot_OR
+Q505539,Lewiston,city,ID,34203,http://www.cityoflewiston.org,pilot_ID
+Q222338,Walla Walla,city,WA,34060,https://www.wallawallawa.gov/,pilot_WA
+Q988691,Foster City,city,CA,33805,http://www.fostercity.org,pilot_CA
+Q74195,Menlo Park,city,CA,33780,https://menlopark.gov,pilot_CA
+Q377736,Bell,city,CA,33559,http://www.cityofbell.org,pilot_CA
+Q747509,Los Gatos,town,CA,33529,https://www.losgatosca.gov/,pilot_CA
+Q1650600,Redmond,city,OR,33274,http://www.ci.redmond.or.us,pilot_OR
+Q852638,Dana Point,city,CA,33107,http://www.danapoint.org,pilot_CA
+Q384737,Jefferson County,county,WA,32977,http://www.co.jefferson.wa.us,pilot_WA
+Q983540,Pullman,city,WA,32901,http://www.pullman-wa.gov/,pilot_WA
+Q163325,Des Moines,city,WA,32888,https://desmoineswa.gov,pilot_WA
+Q156340,Lassen County,county,CA,32730,https://www.lassencounty.org/,pilot_CA
+Q127856,Beverly Hills,city,CA,32701,https://www.beverlyhills.org/,pilot_CA
+Q983840,Goleta,city,CA,32690,https://cityofgoleta.org,pilot_CA
+Q573096,Desert Hot Springs,city,CA,32512,https://www.cityofdhs.org/,pilot_CA
+Q986900,Seaside,city,CA,32366,http://www.ci.seaside.ca.us,pilot_CA
+Q983863,San Pablo,city,CA,32127,https://www.sanpabloca.gov/,pilot_CA
+Q595806,Atwater,city,CA,31970,http://www.atwater.org,pilot_CA
+Q985356,Lawndale,city,CA,31807,https://www.lawndalecity.org,pilot_CA
+Q864124,Los Altos,city,CA,31625,http://losaltosca.gov,pilot_CA
+Q495414,Malheur County,county,OR,31571,http://www.malheurco.org,pilot_OR
+Q586528,Paso Robles,city,CA,31490,http://www.prcity.com,pilot_CA
+Q985072,SeaTac,city,WA,31454,https://www.seatacwa.gov/,pilot_WA
+Q986867,Burlingame,city,CA,31386,http://www.burlingame.org,pilot_CA
+Q862679,Laguna Hills,city,CA,31374,http://www.ci.laguna-hills.ca.us/,pilot_CA
+Q985347,La Verne,city,CA,31334,https://cityoflaverne.org,pilot_CA
+Q927163,Saratoga,city,CA,31051,http://www.saratoga.ca.us,pilot_CA
+Q494526,Jefferson County,county,ID,30891,http://www.co.jefferson.id.us,pilot_ID
+Q383234,San Carlos,city,CA,30722,https://www.cityofsancarlos.org/,pilot_CA
+Q985348,Santa Paula,city,CA,30657,http://www.ci.santa-paula.ca.us,pilot_CA
+Q1516870,Eagle,city,ID,30346,http://www.cityofeagle.org/,pilot_ID
+Q487315,Monterey,city,CA,30218,https://monterey.gov/,pilot_CA
+Q988697,East Palo Alto,city,CA,30034,https://www.cityofepa.org/,pilot_CA
+Q653827,Atascadero,city,CA,29773,http://www.atascadero.org,pilot_CA
+Q204087,Suisun City,city,CA,29518,http://www.suisun.com,pilot_CA
+Q806903,Banning,city,CA,29505,http://www.ci.banning.ca.us,pilot_CA
+Q271601,Glenn County,county,CA,28917,https://www.countyofglenn.net/,pilot_CA
+Q986862,Lathrop,city,CA,28701,http://www.ci.lathrop.ca.us,pilot_CA
+Q486336,Elmore County,county,ID,28666,http://elmorecounty.org,pilot_ID
+Q850979,Walnut,city,CA,28430,http://www.cityofwalnut.org/,pilot_CA
+Q816099,Belmont,city,CA,28335,http://www.belmont.gov,pilot_CA
+Q846582,Twentynine Palms,city,CA,28065,https://www.ci.twentynine-palms.ca.us/,pilot_CA
+Q988204,Maple Valley,city,WA,28013,https://maplevalleywa.gov,pilot_WA
+Q862704,Ridgecrest,city,CA,27959,https://www.ridgecrest-ca.gov/,pilot_CA
+Q1762839,Tualatin,city,OR,27942,http://www.ci.tualatin.or.us/,pilot_OR
+Q156186,Del Norte County,county,CA,27743,https://www.co.del-norte.ca.us/,pilot_CA
+Q948206,Lemon Grove,city,CA,27627,http://www.lemongrove.ca.gov,pilot_CA
+Q495359,Tillamook County,county,OR,27390,http://www.co.tillamook.or.us,pilot_OR
+Q932097,West Linn,city,OR,27373,http://westlinnoregon.gov/,pilot_OR
+Q817301,Benicia,city,CA,27131,http://www.ci.benicia.ca.us,pilot_CA
+Q985255,Wasco,city,CA,27047,http://www.ci.wasco.ca.us,pilot_CA
+Q986940,Lemoore,city,CA,27038,http://www.lemoore.com,pilot_CA
+Q852581,South Pasadena,city,CA,26943,http://www.southpasadenaca.gov,pilot_CA
+Q495388,Wasco County,county,OR,26670,http://co.wasco.or.us,pilot_OR
+Q1762801,Wilsonville,city,OR,26664,http://www.ci.wilsonville.or.us/,pilot_OR
+Q174427,Sanger,city,CA,26617,http://www.ci.sanger.ca.us,pilot_CA
+Q488702,Eureka,city,CA,26512,http://www.ci.eureka.ca.gov,pilot_CA
+Q902878,Brawley,city,CA,26416,http://www.brawley-ca.gov,pilot_CA
+Q986852,Windsor,town,CA,26344,http://www.ci.windsor.ca.us,pilot_CA
+Q983606,Norco,city,CA,26316,http://www.ci.norco.ca.us,pilot_CA
+Q3448655,Forest Grove,city,OR,26225,http://www.forestgrove-or.gov/,pilot_OR
+Q495691,Union County,county,OR,26196,http://www.union-county.org,pilot_OR
+Q917531,Imperial Beach,city,CA,26137,http://www.imperialbeachca.gov/,pilot_CA
+Q1507709,Camas,city,WA,26065,https://www.cityofcamas.us/,pilot_WA
+Q948140,Hercules,city,CA,26016,http://www.ci.hercules.ca.us,pilot_CA
+Q1762847,Woodburn,city,OR,26013,http://www.woodburn-or.gov/,pilot_OR
+Q996569,El Cerrito,city,CA,25962,http://www.el-cerrito.org,pilot_CA
+Q954095,Mercer Island,city,WA,25748,https://mercerisland.gov,pilot_WA
+Q499927,Moscow,city,ID,25435,http://www.moscow.id.us/,pilot_ID
+Q499174,Barstow,city,CA,25415,http://www.barstowca.org,pilot_CA
+Q284803,Lafayette,city,CA,25391,http://www.ci.lafayette.ca.us,pilot_CA
+Q491432,Payette County,county,ID,25386,http://www.payettecounty.org,pilot_ID
+Q985262,Galt,city,CA,25383,http://www.ci.galt.ca.us,pilot_CA
+Q1507493,Tumwater,city,WA,25350,http://www.ci.tumwater.wa.us,pilot_WA
+Q593039,Seal Beach,city,CA,25242,https://www.sealbeachca.gov/,pilot_CA
+Q984609,Reedley,city,CA,25227,http://www.reedley.com,pilot_CA
+Q1065526,Moses Lake,city,WA,25146,http://www.cityofml.com/,pilot_WA
+Q932637,Newberg,city,OR,25138,http://www.newbergoregon.gov/,pilot_OR
+Q774998,Maywood,city,CA,25138,http://www.cityofmaywood.com,pilot_CA
+Q985256,Soledad,city,CA,24925,http://www.cityofsoledad.com,pilot_CA
+Q1011120,Riverbank,city,CA,24865,https://www.riverbank.org/,pilot_CA
+Q803903,Bainbridge Island,city,WA,24825,https://bainbridgewa.gov,pilot_WA
+Q837113,Loma Linda,city,CA,24791,http://www.lomalinda-ca.gov,pilot_CA
+Q484354,Crook County,county,OR,24738,http://www.co.crook.or.us,pilot_OR
+Q983593,Selma,city,CA,24674,http://www.cityofselma.com,pilot_CA
+Q483947,Cassia County,county,ID,24655,http://www.cassiacounty.org,pilot_ID
+Q990977,Oak Harbor,city,WA,24622,https://oakharbor.gov,pilot_WA
+Q986906,Dinuba,city,CA,24563,http://www.dinuba.org,pilot_CA
+Q253186,Jefferson County,county,OR,24502,http://www.co.jefferson.or.us,pilot_OR
+Q3473861,Mountain House,city,CA,24499,https://www.mountainhouseca.gov/,pilot_CA
+Q488582,Blaine County,county,ID,24272,http://www.co.blaine.id.us,pilot_ID
+Q494536,Jerome County,county,ID,24237,http://www.jeromecountyid.us,pilot_ID
+Q1515177,Kuna,city,ID,24011,http://www.cityofkuna.com,pilot_ID
+Q484361,Hood River County,county,OR,23977,http://www.co.hood-river.or.us,pilot_OR
+Q846406,San Fernando,city,CA,23946,http://www.ci.san-fernando.ca.us,pilot_CA
+Q588640,Kenmore,city,WA,23914,http://www.cityofkenmore.com,pilot_WA
+Q938238,Patterson,city,CA,23781,http://www.ci.patterson.ca.us,pilot_CA
+Q1778806,Happy Valley,city,OR,23733,https://www.happyvalleyor.gov/,pilot_OR
+Q846170,Roseburg,city,OR,23683,http://www.cityofroseburg.org,pilot_OR
+Q484411,Curry County,county,OR,23446,http://www.co.curry.or.us,pilot_OR
+Q483990,Pacific County,county,WA,23365,http://www.co.pacific.wa.us,pilot_WA
+Q629088,Calabasas,city,CA,23241,https://www.cityofcalabasas.com/,pilot_CA
+Q1011108,Millbrae,city,CA,23216,https://www.ci.millbrae.ca.us,pilot_CA
+Q984607,Oakdale,city,CA,23181,http://www.oakdalegov.com,pilot_CA
+Q1908566,Laguna Beach,city,CA,23032,https://www.lagunabeachcity.net,pilot_CA
+Q953506,Cudahy,city,CA,22811,http://www.cityofcudahy.com,pilot_CA
+Q820502,Klickitat County,county,WA,22735,http://www.klickitatcounty.org,pilot_WA
+Q657810,Bonney Lake,city,WA,22487,http://www.ci.bonney-lake.wa.us/,pilot_WA
+Q985077,Marina,city,CA,22359,http://www.ci.marina.ca.us,pilot_CA
+Q913487,Corcoran,city,CA,22339,http://www.cityofcorcoran.com,pilot_CA
+Q156295,Asotin County,county,WA,22285,http://www.co.asotin.wa.us,pilot_WA
+Q983853,Port Hueneme,city,CA,21954,http://www.ci.port-hueneme.ca.us,pilot_CA
+Q271609,Colusa County,county,CA,21839,https://www.countyofcolusaca.gov/,pilot_CA
+Q463679,American Canyon,city,CA,21837,http://www.cityofamericancanyon.org,pilot_CA
+Q846146,Klamath Falls,city,OR,21813,http://www.ci.klamath-falls.or.us/,pilot_OR
+Q1510339,Tukwila,city,WA,21798,https://tukwilawa.gov,pilot_WA
+Q862684,Yucca Valley,town,CA,21738,https://www.yucca-valley.org/,pilot_CA
+Q927189,Duarte,city,CA,21727,http://www.accessduarte.com,pilot_CA
+Q491052,Minidoka County,county,ID,21613,http://www.minidoka.id.us,pilot_ID
+Q1507307,Mukilteo,city,WA,21538,http://www.ci.mukilteo.wa.us/,pilot_WA
+Q450100,Ashland,city,OR,21360,https://ashlandoregon.gov/,pilot_OR
+Q983602,South Lake Tahoe,city,CA,21330,https://www.cityofslt.us/,pilot_CA
+Q1507087,Mountlake Terrace,city,WA,21286,http://www.cityofmlt.com/,pilot_WA
+Q968392,Milwaukie,city,OR,21119,http://www.cityofmilwaukie.org/,pilot_OR
+Q1508016,Mill Creek,city,WA,20926,http://www.cityofmillcreek.com/,pilot_WA
+Q984162,Lomita,city,CA,20921,https://lomitacity.com,pilot_CA
+Q1074503,Covington,city,WA,20777,https://www.covingtonwa.gov/,pilot_WA
+Q810999,Battle Ground,city,WA,20743,http://www.cityofbg.org/,pilot_WA
+Q156273,Adams County,county,WA,20613,http://www.co.adams.wa.us,pilot_WA
+Q1011181,La Cañada Flintridge,city,CA,20573,http://www.lcf.ca.gov,pilot_CA
+Q2639776,Sherwood,city,OR,20450,http://www.ci.sherwood.or.us,pilot_OR
+Q395793,Agoura Hills,city,CA,20299,https://www.agourahillscity.org/,pilot_CA
+Q671480,Albany,city,CA,20271,http://www.albanyca.org,pilot_CA
+Q930766,Imperial,city,CA,20263,http://www.imperial.ca.gov,pilot_CA
+Q828753,Coronado,city,CA,20192,http://www.coronado.ca.us,pilot_CA
+Q850972,Oroville,city,CA,20042,http://www.cityoforoville.org,pilot_CA
+Q852584,Port Angeles,city,WA,19960,https://www.cityofpa.us/,pilot_WA
+Q985258,Shafter,city,CA,19953,http://www.shafter.com,pilot_CA
+Q1055866,Arlington,city,WA,19868,http://www.arlingtonwa.gov/,pilot_WA
+Q156342,Plumas County,county,CA,19790,https://www.plumascounty.us/,pilot_CA
+Q828712,Hermosa Beach,city,CA,19728,https://www.hermosabeach.gov,pilot_CA
+Q1055861,Monroe,city,WA,19699,http://www.ci.monroe.wa.us/,pilot_WA
+Q983845,South El Monte,city,CA,19567,http://www.ci.south-el-monte.ca.us,pilot_CA
+Q206464,Orinda,city,CA,19514,https://www.cityoforinda.org/,pilot_CA
+Q717385,Arvin,city,CA,19495,http://www.arvin.org,pilot_CA
+Q1922555,Hermiston,city,OR,19354,http://hermiston.or.us/,pilot_OR
+Q948045,Santa Fe Springs,city,CA,19219,https://www.california.com/city/santa-fe-springs,pilot_CA
+Q494514,Gem County,county,ID,19123,http://www.co.gem.id.us,pilot_ID
+Q985260,Chowchilla,city,CA,19039,http://www.ci.chowchilla.ca.us,pilot_CA
+Q629763,Pinole,city,CA,19022,https://www.ci.pinole.ca.us,pilot_CA
+Q109670,Inyo County,county,CA,19016,https://www.inyocounty.us/,pilot_CA
+Q588999,Central Point,city,OR,18997,http://www.centralpointoregon.gov/,pilot_OR
+Q986903,Dixon,city,CA,18988,http://www.ci.dixon.ca.us,pilot_CA
+Q983596,Greenfield,city,CA,18937,http://ci.greenfield.ca.us,pilot_CA
+Q631752,Arcata,city,CA,18857,http://www.cityofarcata.org,pilot_CA
+Q868684,Ellensburg,city,WA,18666,http://www.ci.ellensburg.wa.us/,pilot_WA
+Q1998390,Lebanon,city,OR,18447,http://www.ci.lebanon.or.us/,pilot_OR
+Q703206,Arroyo Grande,city,CA,18441,http://www.arroyogrande.org,pilot_CA
+Q886915,Blythe,city,CA,18317,http://www.cityofblythe.ca.gov,pilot_CA
+Q868700,Centralia,city,WA,18183,https://cityofcentralia.com,pilot_WA
+Q2005284,Canby,city,OR,18171,http://www.ci.canby.or.us/,pilot_OR
+Q484146,San Juan County,county,WA,17788,https://www.sanjuancountywa.gov/,pilot_WA
+Q937598,Ammon,city,ID,17694,http://www.ci.ammon.id.us/,pilot_ID
+Q983826,Laguna Woods,city,CA,17644,http://www.lagunawoodscity.org,pilot_CA
+Q483595,Anacortes,city,WA,17637,https://cityofanacortes.org,pilot_WA
+Q985263,Coalinga,city,CA,17590,http://www.coalinga.com,pilot_CA
+Q983859,El Segundo,city,CA,17272,https://www.elsegundo.org,pilot_CA
+Q156191,Mariposa County,county,CA,17131,https://www.mariposacounty.gov/,pilot_CA
+Q944507,Pendleton,city,OR,17107,http://www.pendleton.or.us/,pilot_OR
+Q986371,Washougal,city,WA,17039,http://www.cityofwashougal.us/,pilot_WA
+Q233808,Aberdeen,city,WA,17013,https://aberdeenwa.gov/,pilot_WA
+Q506446,Rancho Mirage,city,CA,16999,http://www.ranchomirageca.gov/,pilot_CA
+Q594122,Moraga,town,CA,16870,http://www.ci.moraga.ca.us,pilot_CA
+Q630985,Dallas,city,OR,16854,http://www.ci.dallas.or.us/,pilot_OR
+Q506402,Truckee,town,CA,16729,https://www.townoftruckee.com,pilot_CA
+Q629584,Susanville,city,CA,16728,http://www.cityofsusanville.net/rooptown/,pilot_CA
+Q376246,Clearlake,city,CA,16685,http://www.clearlake.ca.us,pilot_CA
+Q109665,Baker County,county,OR,16668,http://www.bakercounty.org,pilot_OR
+Q837105,Ukiah,city,CA,16607,http://www.cityofukiah.com,pilot_CA
+Q494480,Idaho County,county,ID,16541,http://www.idahocounty.org/,pilot_ID
+Q985346,Fillmore,city,CA,16419,http://www.fillmoreca.com,pilot_CA
+Q526814,Artesia,city,CA,16395,http://www.cityofartesia.us,pilot_CA
+Q1044814,Sunnyside,city,WA,16375,http://sunnyside-wa.gov/,pilot_WA
+Q426942,Troutdale,city,OR,16300,http://www.ci.troutdale.or.us/,pilot_OR
+Q917589,West Richland,city,WA,16295,http://www.westrichland.org/,pilot_WA
+Q156188,Trinity County,county,CA,16112,https://www.trinitycounty.org/,pilot_CA
+Q984605,Kerman,city,CA,16016,http://www.cityofkerman.net,pilot_CA
+Q986098,Ripon,city,CA,16013,http://www.cityofripon.org,pilot_CA
+Q985271,The Dalles,city,OR,16010,https://www.thedalles.org/,pilot_OR
+Q913266,Coos Bay,city,OR,15985,http://www.coosbay.org/,pilot_OR
+Q1519589,Mountain Home,city,ID,15979,http://www.mountain-home.us/,pilot_ID
+Q1507840,Lynden,city,WA,15749,https://www.lyndenwa.org/,pilot_WA
+Q494575,Gooding County,county,ID,15598,http://www.goodingcounty.org,pilot_ID
+Q935482,Port Orchard,city,WA,15587,https://portorchardwa.gov,pilot_WA
+Q595175,La Palma,city,CA,15581,http://www.cityoflapalma.org,pilot_CA
+Q1515168,Hayden,city,ID,15570,https://www.cityofhaydenid.us/,pilot_ID
+Q1515246,Chubbuck,city,ID,15570,http://www.cityofchubbuck.us,pilot_ID
+Q117514,Pacific Grove,city,CA,15090,http://www.ci.pg.ca.us,pilot_CA
+Q1502426,Ferndale,city,WA,15048,https://www.cityofferndale.org/,pilot_WA
+Q732125,California City,city,CA,14973,http://www.californiacity.com/,pilot_CA
+Q546468,Red Bluff,city,CA,14710,http://www.cityofredbluff.org,pilot_CA
+Q985259,Parlier,city,CA,14576,http://www.parlier.ca.us,pilot_CA
+Q846413,Mill Valley,city,CA,14231,https://www.cityofmillvalley.org/,pilot_CA
+Q494494,Franklin County,county,ID,14194,http://franklincountyidaho.org,pilot_ID
+Q986871,Livingston,city,CA,14172,http://www.livingstoncity.com,pilot_CA
+Q977395,McFarland,city,CA,14161,http://www.mcfarlandcity.org,pilot_CA
+Q988279,East Wenatchee,city,WA,14158,http://www.east-wenatchee.com/,pilot_WA
+Q985355,Hawaiian Gardens,city,CA,14149,http://hgcity.org,pilot_CA
+Q1000951,Snoqualmie,city,WA,14121,https://www.snoqualmiewa.gov/,pilot_WA
+Q834337,Grass Valley,city,CA,14016,http://www.cityofgrassvalley.com/,pilot_CA
+Q1650613,St. Helens,city,OR,13817,http://www.ci.st-helens.or.us/,pilot_OR
+Q758542,Auburn,city,CA,13776,http://www.auburn.ca.gov,pilot_CA
+Q790415,Avenal,city,CA,13696,http://www.cityofavenal.com/,pilot_CA
+Q1514977,Lake Forest Park,city,WA,13630,https://cityoflfp.gov,pilot_WA
+Q485301,Q485301,county,WA,13401,http://www.pendoreilleco.org,pilot_WA
+Q494508,Fremont County,county,ID,13388,http://www.co.fremont.id.us,pilot_ID
+Q948149,Palos Verdes Estates,city,CA,13347,http://www.pvestates.org,pilot_CA
+Q862700,King City,city,CA,13332,http://www.kingcity.com,pilot_CA
+Q588482,Carpinteria,city,CA,13264,http://www.carpinteria.ca.us,pilot_CA
+Q1065488,Cheney,city,WA,13255,http://www.cityofcheney.org/,pilot_WA
+Q156366,Mono County,county,CA,13195,https://monocounty.ca.gov/,pilot_CA
+Q494518,Shoshone County,county,ID,13169,https://shoshonecounty.id.gov/,pilot_ID
+Q853677,Grand Terrace,city,CA,13150,https://www.grandterrace-ca.gov/,pilot_CA
+Q986378,Woodinville,city,WA,13069,http://www.ci.woodinville.wa.us/,pilot_WA
+Q984595,Larkspur,city,CA,13064,http://www.ci.larkspur.ca.us,pilot_CA
+Q1645049,La Grande,city,OR,13026,http://www.ci.la-grande.or.us,pilot_OR
+Q1502408,Newcastle,city,WA,13017,https://newcastlewa.gov,pilot_WA
+Q383278,Solana Beach,city,CA,12941,http://www.ci.solana-beach.ca.us/,pilot_CA
+Q985253,Tehachapi,city,CA,12939,https://www.liveuptehachapi.com/,pilot_CA
+Q499178,Emeryville,city,CA,12905,http://www.ci.emeryville.ca.us,pilot_CA
+Q950966,Marysville,city,CA,12844,http://www.marysville.ca.us,pilot_CA
+Q984597,San Anselmo,town,CA,12830,http://townofsananselmo.org,pilot_CA
+Q868654,Kelso,city,WA,12720,http://www.kelso.gov,pilot_WA
+Q986934,Grover Beach,city,CA,12701,http://www.grover.org,pilot_CA
+Q1822776,Cornelius,city,OR,12694,http://www.ci.cornelius.or.us,pilot_OR
+Q984167,Lindsay,city,CA,12659,http://www.lindsay.ca.us,pilot_CA
+Q2416599,Sandy,city,OR,12612,https://www.ci.sandy.or.us/,pilot_OR
+Q984601,Mendota,city,CA,12595,http://ci.mendota.ca.us,pilot_CA
+Q1513207,Enumclaw,city,WA,12543,http://www.cityofenumclaw.net/,pilot_WA
+Q509604,Fortuna,city,CA,12516,http://friendlyfortuna.com,pilot_CA
+Q850869,San Marino,city,CA,12513,https://cityofsanmarino.org/,pilot_CA
+Q1502468,Sedro-Woolley,city,WA,12421,https://www.ci.sedro-woolley.wa.us,pilot_WA
+Q779614,Kingsburg,city,CA,12380,http://www.cityofkingsburg-ca.gov,pilot_CA
+Q917540,Commerce,city,CA,12378,http://www.ci.commerce.ca.us,pilot_CA
+Q2836799,Newman,city,CA,12351,http://www.cityofnewman.com,pilot_CA
+Q1518127,Jerome,city,ID,12349,http://www.ci.jerome.id.us/,pilot_ID
+Q1444005,Blackfoot,city,ID,12346,http://www.cityofblackfoot.org/,pilot_ID
+Q1508050,Edgewood,city,WA,12327,http://www.cityofedgewood.org/,pilot_WA
+Q1516892,Garden City,city,ID,12316,http://www.ci.ammon.id.us/,pilot_ID
+Q598266,Scotts Valley,city,CA,12224,http://www.scottsvalley.org,pilot_CA
+Q495368,Morrow County,county,OR,12186,http://www.morrowcountyoregon.com,pilot_OR
+Q486366,Boundary County,county,ID,12056,http://www.boundarycountyid.org,pilot_ID
+Q304791,Skamania County,county,WA,12036,http://www.skamaniacounty.org,pilot_WA
+Q1011748,Gig Harbor,city,WA,12029,http://www.cityofgigharbor.net/,pilot_WA
+Q1778831,Gladstone,city,OR,12017,http://www.ci.gladstone.or.us,pilot_OR
+Q916956,Liberty Lake,city,WA,12003,http://www.libertylakewa.gov/,pilot_WA
+Q1509552,Poulsbo,city,WA,11975,https://cityofpoulsbo.com,pilot_WA
+Q491316,Owyhee County,county,ID,11913,http://owyheecounty.net,pilot_ID
+Q985349,Signal Hill,city,CA,11848,http://www.cityofsignalhill.org,pilot_CA
+Q983652,Half Moon Bay,city,CA,11795,http://www.half-moon-bay.ca.us,pilot_CA
+Q948059,Los Alamitos,city,CA,11780,https://cityoflosalamitos.org/,pilot_CA
+Q491327,Valley County,county,ID,11746,http://www.co.valley.id.us/,pilot_ID
+Q844028,Burley,city,ID,11704,http://www.burleyidaho.org/,pilot_ID
+Q1639059,Ontario,city,OR,11645,http://www.ontariooregon.org/,pilot_OR
+Q491068,Teton County,county,ID,11630,http://www.tetoncountyidaho.gov,pilot_ID
+Q1011171,Hillsborough,town,CA,11387,https://www.hillsborough.net/,pilot_CA
+Q852598,Healdsburg,city,CA,11340,https://healdsburg.gov/,pilot_CA
+Q491469,Anderson,city,CA,11323,http://ci.anderson.ca.us,pilot_CA
+Q570301,Piedmont,city,CA,11270,https://www.ci.piedmont.ca.us/,pilot_CA
+Q174026,Sierra Madre,city,CA,11268,http://www.ci.sierra-madre.ca.us,pilot_CA
+Q1516815,Star,city,ID,11117,http://staridaho.org/,pilot_ID
+Q1650626,Monmouth,city,OR,11110,http://www.ci.monmouth.or.us,pilot_OR
+Q656378,Canyon Lake,city,CA,11082,http://www.cityofcanyonlake.com,pilot_CA
+Q948168,Clayton,city,CA,11070,https://claytonca.gov/,pilot_CA
+Q3476539,Damascus,city,OR,11050,,pilot_OR
+Q1510211,Fife,city,WA,10999,http://www.cityoffife.org/,pilot_WA
+Q1074513,Grandview,city,WA,10907,http://www.grandview.wa.us/,pilot_WA
+Q484150,Lincoln County,county,WA,10876,http://www.co.lincoln.wa.us,pilot_WA
+Q1502110,Airway Heights,city,WA,10757,http://cawh.org/,pilot_WA
+Q605491,Morro Bay,city,CA,10757,http://www.morro-bay.ca.us,pilot_CA
+Q927485,Placerville,city,CA,10747,https://www.cityofplacerville.org/,pilot_CA
+Q11592,Sonoma,city,CA,10739,http://www.sonomacity.org,pilot_CA
+Q330678,Prineville,city,OR,10736,http://www.cityofprineville.com/,pilot_OR
+Q387047,Malibu,city,CA,10654,https://www.malibucity.org/,pilot_CA
+Q1510183,Sumner,city,WA,10621,http://www.ci.sumner.wa.us/,pilot_WA
+Q1510424,Yelm,city,WA,10617,http://www.ci.yelm.wa.us/,pilot_WA
+Q1007028,Cottage Grove,city,OR,10574,http://www.cottagegrove.org/,pilot_OR
+Q486040,Washington County,county,ID,10500,http://www.co.washington.id.us,pilot_ID
+Q947353,Silverton,city,OR,10484,http://www.silverton.or.us,pilot_OR
+Q2682017,Fairview,city,OR,10424,https://fairvieworegon.gov/,pilot_OR
+Q986808,Farmersville,city,CA,10397,https://www.cityoffarmersville-ca.gov,pilot_CA
+Q983986,Shelton,city,WA,10371,https://sheltonwa.gov,pilot_WA
+Q986923,Shasta Lake,city,CA,10371,http://ci.shasta-lake.ca.us,pilot_CA
+Q986815,Exeter,city,CA,10321,http://www.cityofexeter.com,pilot_CA
+Q1505990,Ridgefield,city,WA,10319,https://ridgefieldwa.us/,pilot_WA
+Q669104,North Bend,city,OR,10317,http://www.northbendcity.org/,pilot_OR
+Q824111,Newport,city,OR,10256,http://www.newportoregon.gov/,pilot_OR
+Q588919,Molalla,city,OR,10228,http://www.cityofmolalla.com/,pilot_OR
+Q985266,Corte Madera,town,CA,10222,http://www.ci.corte-madera.ca.us/index.html,pilot_CA
+Q490724,Astoria,city,OR,10181,https://www.astoria.or.us/,pilot_OR
+Q128112,DuPont,city,WA,10151,https://www.dupontwa.gov/,pilot_WA
+Q1001828,Port Townsend,city,WA,10148,https://cityofpt.us/,pilot_WA
+Q1505974,Snohomish,city,WA,10126,http://www.ci.snohomish.wa.us/,pilot_WA
+Q1152219,Baker City,city,OR,10099,http://www.bakercity.com,pilot_OR
+Q2346469,Calimesa,city,CA,10026,http://www.cityofcalimesa.net,pilot_CA
+Q985257,Rio Vista,city,CA,10005,http://www.riovistacity.com,pilot_CA
+Q986894,Capitola,city,CA,9938,http://www.cityofcapitola.org,pilot_CA
+Q1516159,College Place,city,WA,9902,http://www.cpwa.us/,pilot_WA
+Q994957,Sweet Home,city,OR,9828,http://www.ci.sweet-home.or.us/,pilot_OR
+Q2355924,Independence,city,OR,9828,http://www.ci.independence.or.us/,pilot_OR
+Q988751,Lincoln City,city,OR,9815,http://www.lincolncity.org/,pilot_OR
+Q2662130,Eagle Point,city,OR,9686,http://www.cityofeaglepoint.org,pilot_OR
+Q83845,Orange Cove,city,CA,9649,http://www.cityoforangecove.com,pilot_CA
+Q486376,Benewah County,county,ID,9530,https://www.idaho.gov/counties/benewah/,pilot_ID
+Q1517595,Middleton,city,ID,9425,http://www.middleton.id.gov/,pilot_ID
+Q862740,Florence,city,OR,9396,http://www.ci.florence.or.us/,pilot_OR
+Q1516471,Rathdrum,city,ID,9211,http://www.rathdrum.org/,pilot_ID
+Q1517614,Hailey,city,ID,9161,http://www.haileycityhall.org,pilot_ID
+Q1144352,Burlington,city,WA,9152,http://burlingtonwa.gov/,pilot_WA
+Q984603,Tiburon,town,CA,9146,http://www.townoftiburon.org,pilot_CA
+Q2600861,Waterford,city,CA,9120,http://cityofwaterford.org,pilot_CA
+Q253681,Live Oak,city,CA,9106,http://www.liveoakcity.org,pilot_CA
+Q1515932,Orting,city,WA,9041,https://www.cityoforting.org/,pilot_WA
+Q928609,Cloverdale,city,CA,8996,http://www.cloverdale.net,pilot_CA
+Q986202,Toppenish,city,WA,8854,http://www.cityoftoppenish.us/,pilot_WA
+Q990621,Hoquiam,city,WA,8776,http://www.cityofhoquiam.com/,pilot_WA
+Q175799,Clearwater County,county,ID,8734,http://www.clearwatercounty.org/,pilot_ID
+Q109695,Modoc County,county,CA,8700,https://www.co.modoc.ca.us/,pilot_CA
+Q1516205,Milton,city,WA,8697,https://cityofmilton.net,pilot_WA
+Q862689,Gonzales,city,CA,8647,http://www.ci.gonzales.ca.us,pilot_CA
+Q913220,Sandpoint,city,ID,8639,http://www.ctyofsandpoint.com/,pilot_ID
+Q1510263,Othello,city,WA,8549,http://www.othellowa.gov/,pilot_WA
+Q983611,Taft,city,CA,8546,http://www.cityoftaft.org,pilot_CA
+Q1012351,Sutherlin,city,OR,8524,http://www.ci.sutherlin.or.us,pilot_OR
+Q868677,Los Altos Hills,town,CA,8489,http://www.losaltoshills.ca.gov,pilot_CA
+Q1507694,Ephrata,city,WA,8477,http://www.ephrata.org/,pilot_WA
+Q923815,Hood River,city,OR,8313,http://ci.hood-river.or.us/,pilot_OR
+Q2679379,Orland,city,CA,8298,http://www.cityoforland.com,pilot_CA
+Q953528,Rolling Hills Estates,city,CA,8280,https://www.rollinghillsestates.gov,pilot_CA
+Q2018774,Stayton,city,OR,8244,http://www.staytonoregon.gov/,pilot_OR
+Q2997606,Corning,city,CA,8244,https://corning.org,pilot_CA
+Q495340,Lake County,county,OR,8160,http://www.lakecountyor.org,pilot_OR
+Q947107,Selah,city,WA,8153,http://www.ci.selah.wa.us/,pilot_WA
+Q671371,Payette,city,ID,8127,http://payette.govoffice.com/,pilot_ID
+Q1705364,Firebaugh,city,CA,8096,http://www.ci.firebaugh.ca.us,pilot_CA
+Q570287,Pismo Beach,city,CA,8072,http://www.pismobeach.org,pilot_CA
+Q24335,Guadalupe,city,CA,8057,http://ci.guadalupe.ca.us,pilot_CA
+Q1362720,Duvall,city,WA,8034,http://www.duvallwa.gov/,pilot_WA
+Q474655,Westlake Village,city,CA,8029,http://www.wlv.org,pilot_CA
+Q1514115,Sequim,city,WA,8024,http://www.sequimwa.gov/,pilot_WA
+Q2773268,Scappoose,city,OR,8010,https://www.ci.scappoose.or.us/,pilot_OR
+Q487415,Lemhi County,county,ID,7974,http://www.lemhicountyidaho.org,pilot_ID
+Q491311,Power County,county,ID,7878,http://www.co.power.id.us,pilot_ID
+Q2565455,Yreka,city,CA,7807,https://ci.yreka.ca.us/,pilot_CA
+Q2601028,Stanwood,city,WA,7705,http://www.ci.stanwood.wa.us/,pilot_WA
+Q988735,Emmett,city,ID,7647,http://www.cityofemmett.org/,pilot_ID
+Q837420,Ojai,city,CA,7637,https://ojaicity.org,pilot_CA
+Q486357,Boise County,county,ID,7610,http://www.boisecounty.us/Department/243/visit_boise_county_page.aspx,pilot_ID
+Q2108879,Fairfax,town,CA,7605,https://www.townoffairfax.org/,pilot_CA
+Q1650450,Cotati,city,CA,7584,http://www.ci.cotati.ca.us,pilot_CA
+Q1514833,Quincy,city,WA,7543,http://quincywashington.us/,pilot_WA
+Q985264,Sebastopol,city,CA,7521,https://www.ci.sebastopol.ca.us/,pilot_CA
+Q484367,Harney County,county,OR,7495,https://harneycountyor.gov/,pilot_OR
+Q3239635,Hughson,city,CA,7481,http://hughson.org,pilot_CA
+Q3057873,Escalon,city,CA,7472,http://www.cityofescalon.org,pilot_CA
+Q301889,North Bend,city,WA,7461,https://northbendwa.gov/,pilot_WA
+Q334041,Madras,city,OR,7456,http://www.ci.madras.or.us/,pilot_OR
+Q249441,Chehalis,city,WA,7439,http://www.ci.chehalis.wa.us/,pilot_WA
+Q2709827,Gridley,city,CA,7421,http://www.gridley.ca.us,pilot_CA
+Q986884,Woodlake,city,CA,7419,http://www.cityofwoodlake.com,pilot_CA
+Q495382,Wallowa County,county,OR,7391,http://www.co.wallowa.or.us,pilot_OR
+Q2862516,Umatilla,city,OR,7363,http://www.umatilla-city.org/,pilot_OR
+Q828729,Sausalito,city,CA,7269,http://www.ci.sausalito.ca.us,pilot_CA
+Q1506861,Pacific,city,WA,7235,https://pacificwa.gov,pilot_WA
+Q484378,Grant County,county,OR,7233,https://grantcountyoregon.net/,pilot_OR
+Q983604,Mammoth Lakes,town,CA,7191,http://www.ci.mammoth-lakes.ca.us,pilot_CA
+Q2869080,Atherton,town,CA,7188,http://www.ci.atherton.ca.us,pilot_CA
+Q493228,Ferry County,county,WA,7178,https://www.ferry-county.com/,pilot_WA
+Q980878,Clarkston,city,WA,7161,http://www.clarkston-wa.com/,pilot_WA
+Q1505832,Fircrest,city,WA,7156,https://www.cityoffircrest.net/,pilot_WA
+Q2401051,Milton-Freewater,city,OR,7151,http://www.milton-freewater-or.gov,pilot_OR
+Q2624434,Seaside,city,OR,7115,http://www.cityofseaside.us,pilot_OR
+Q986857,Winters,city,CA,7115,http://www.cityofwinters.org/,pilot_CA
+Q488481,Caribou County,county,ID,7027,https://www.cariboucounty.us/,pilot_ID
+Q114413561,Willow Glen,city,CA,7000,,pilot_CA
+Q579180,Fort Bragg,city,CA,6983,http://city.fortbragg.com,pilot_CA
+Q2835325,Loomis,town,CA,6836,http://www.loomis.ca.gov,pilot_CA
+Q2793345,Junction City,city,OR,6787,http://www.junctioncityoregon.gov/,pilot_OR
+Q1502377,Normandy Park,city,WA,6771,https://normandyparkwa.gov,pilot_WA
+Q1630187,Brookings,city,OR,6744,http://www.brookings.or.us/,pilot_OR
+Q1507851,Steilacoom,town,WA,6727,https://townofsteilacoom.org,pilot_WA
+Q423697,Ocean Shores,city,WA,6715,https://www.osgov.com/,pilot_WA
+Q1705361,Fowler,city,CA,6700,http://www.fowlercity.org/index.htm,pilot_CA
+Q166866,Crescent City,city,CA,6673,http://www.crescentcity.org,pilot_CA
+Q1512710,Union Gap,city,WA,6568,https://uniongapwa.gov/,pilot_WA
+Q1515537,Brier,city,WA,6560,http://www.ci.brier.wa.us/,pilot_WA
+Q1191430,Woodland,city,WA,6531,http://www.ci.woodland.wa.us/,pilot_WA
+Q931778,Calipatria,city,CA,6515,http://www.calipatria.com,pilot_CA
+Q2444930,Colusa,city,CA,6411,http://www.cityofcolusa.com,pilot_CA
+Q486372,Bear Lake County,county,ID,6372,http://www.bearlakecounty.info,pilot_ID
+Q774750,Willows,city,CA,6293,http://www.cityofwillows.org,pilot_CA
+Q2106770,Talent,city,OR,6282,http://www.cityoftalent.org,pilot_OR
+Q2224043,Warrenton,city,OR,6277,http://www.ci.warrenton.or.us/,pilot_OR
+Q2649652,Huron,city,CA,6206,http://www.cityofberkeley.info,pilot_CA
+Q822559,Solvang,city,CA,6126,http://www.cityofsolvang.com/,pilot_CA
+Q2295402,Gustine,city,CA,6110,http://www.cityofgustine.com,pilot_CA
+Q985276,Rupert,city,ID,6082,http://www.rupert-idaho.com/index.html,pilot_ID
+Q1518217,Fruitland,city,ID,6072,http://fruitland.org/,pilot_ID
+Q543792,Prosser,city,WA,6062,https://cityofprosser.com,pilot_WA
+Q1144380,Blaine,city,WA,5884,http://www.cityofblaine.com/,pilot_WA
+Q1944021,Villa Park,city,CA,5843,http://www.villapark.org/,pilot_CA
+Q986878,Dos Palos,city,CA,5798,,pilot_CA
+Q2213840,Creswell,city,OR,5697,http://www.ci.creswell.or.us/,pilot_OR
+Q143269,La Habra Heights,city,CA,5682,http://www.la-habra-heights.org,pilot_CA
+Q514160,Weiser,city,ID,5630,http://cityofweiser.net/,pilot_ID
+Q3458875,Winston,city,OR,5625,http://www.winstonoregon.net/,pilot_OR
+Q631666,Holtville,city,CA,5605,http://www.holtville.ca.gov,pilot_CA
+Q607332,Preston,city,ID,5591,http://www.prestonidaho.net/,pilot_ID
+Q2685585,Williams,city,CA,5538,http://www.cityofwilliams.org,pilot_CA
+Q1505746,Connell,city,WA,5441,http://www.cityofconnell.com/,pilot_WA
+Q125733,St. Helena,city,CA,5430,http://www.ci.st-helena.ca.us,pilot_CA
+Q1864767,Philomath,city,OR,5350,http://www.ci.philomath.or.us,pilot_OR
+Q984177,Woodside,town,CA,5309,https://www.woodsidetown.org/,pilot_CA
+Q983598,Calistoga,city,CA,5228,https://www.ci.calistoga.ca.us/,pilot_CA
+Q2293763,Veneta,city,OR,5214,http://www.ci.veneta.or.us,pilot_OR
+Q764687,Tillamook,city,OR,5204,https://www.tillamookor.gov/,pilot_OR
+Q3619808,King City,city,OR,5184,https://www.ci.king-city.or.us/,pilot_OR
+Q999905,Buellton,city,CA,5161,http://www.cityofbuellton.com,pilot_CA
+Q1505643,Sultan,city,WA,5146,http://www.ci.sultan.wa.us/,pilot_WA
+Q953598,Ione,city,CA,5141,http://www.ione-ca.com,pilot_CA
+Q486994,Lincoln County,county,ID,5127,http://www.lincolncountyid.us/,pilot_ID
+Q1363158,Buckley,city,WA,5114,http://www.cityofbuckley.com/,pilot_WA
+Q430708,Big Bear Lake,city,CA,5046,http://www.citybigbearlake.com,pilot_CA
+Q1516448,Rigby,city,ID,5038,http://rigby.govoffice.com,pilot_ID
+Q1960647,Lakeport,city,CA,5026,http://cityoflakeport.com,pilot_CA
+Q1966879,Jackson,city,CA,5019,http://www.ci.jackson.ca.us,pilot_CA
+Q953567,Sonora,city,CA,5003,http://www.sonoraca.com,pilot_CA
+Q2334435,Willits,city,CA,4988,http://thecityofwillits.com,pilot_CA
+Q846591,Needles,city,CA,4931,http://www.cityofneedles.com,pilot_CA
+Q2601326,Colville,city,WA,4917,http://www.colville.wa.us/,pilot_WA
+Q1506243,Medical Lake,city,WA,4874,http://www.medical-lake.org/,pilot_WA
+Q1509671,Omak,city,WA,4860,https://www.omakcity.com/,pilot_WA
+Q917671,Brisbane,city,CA,4851,https://www.brisbaneca.org/,pilot_CA
+Q79349,Winfield,city,OR,4845,https://www.winfieldcity.org/,pilot_OR
+Q1520232,Shelley,city,ID,4785,,pilot_ID
+Q387183,Paradise,town,CA,4764,http://www.townofparadise.com,pilot_CA
+Q490714,Indian Wells,city,CA,4757,https://www.cityofindianwells.org,pilot_CA
+Q1191152,Black Diamond,city,WA,4697,http://www.ci.blackdiamond.wa.us/,pilot_WA
+Q2107670,Sheridan,city,OR,4639,http://www.cityofsheridanor.com/,pilot_OR
+Q1516502,Kimberly,city,ID,4626,http://www.cityofkimberly.org/,pilot_ID
+Q1507767,Wapato,city,WA,4607,http://www.wapato-city.org/,pilot_WA
+Q385233,American Falls,city,ID,4568,http://cityofamericanfalls.com/,pilot_ID
+Q491331,Oneida County,county,ID,4564,http://oneidacountyid.com/,pilot_ID
+Q983765,Buhl,city,ID,4558,http://www.buhl.govoffice2.com/,pilot_ID
+Q1922043,Phoenix,city,OR,4475,http://www.phoenixoregon.net,pilot_OR
+Q1011116,Portola Valley,town,CA,4456,http://www.portolavalley.net,pilot_CA
+Q1506731,Granite Falls,city,WA,4450,http://ci.granite-falls.wa.us/,pilot_WA
+Q1012371,Lafayette,city,OR,4423,http://www.ci.lafayette.or.us,pilot_OR
+Q484015,Wahkiakum County,county,WA,4422,http://www.co.wahkiakum.wa.us,pilot_WA
+Q994939,Wood Village,city,OR,4387,http://www.ci.wood-village.or.us/,pilot_OR
+Q1515762,Deer Park,city,WA,4383,http://www.cityofdeerparkwa.com/,pilot_WA
+Q109815,Adams County,county,ID,4379,http://www.co.adams.id.us,pilot_ID
+Q2372438,Estacada,city,OR,4356,http://www.cityofestacada.org,pilot_OR
+Q1207495,Moxee,city,WA,4326,,pilot_WA
+Q3285866,Reedsport,city,OR,4310,http://www.reedsport.or.us,pilot_OR
+Q488512,Custer County,county,ID,4275,http://www.co.custer.id.us/,pilot_ID
+Q1780008,Aumsville,city,OR,4234,http://www.aumsville.us/,pilot_OR
+Q1207462,Chelan,city,WA,4222,http://www.cityofchelan.com/,pilot_WA
+Q987133,Montesano,city,WA,4138,http://cityofmontesano.com/,pilot_WA
+Q991454,Coquille,city,OR,4015,http://www.cityofcoquille.org/,pilot_OR
+Q674469,Del Mar,city,CA,3954,http://www.delmar.ca.us,pilot_CA
+Q156253,Columbia County,county,WA,3952,https://www.columbiaco.com,pilot_WA
+Q2603725,Angels Camp,city,CA,3836,http://www.angelscamp.gov,pilot_CA
+Q2538323,Boardman,city,OR,3828,http://www.cityofboardman.com/,pilot_OR
+Q852658,Bishop,city,CA,3819,http://www.ca-bishop.us,pilot_CA
+Q2370501,Wheatland,city,CA,3712,http://www.wheatland.ca.gov,pilot_CA
+Q1516672,Gooding,city,ID,3707,http://www.goodingidaho.org,pilot_ID
+Q2081619,San Joaquin,city,CA,3701,http://www.cityofsanjoaquin.org,pilot_CA
+Q1519612,Heyburn,city,ID,3700,,pilot_ID
+Q377741,McCall,city,ID,3686,https://www.mccall.id.us/,pilot_ID
+Q3458906,Harrisburg,city,OR,3652,http://ci.harrisburg.or.us,pilot_OR
+Q1503906,Granger,city,WA,3624,http://www.grangerwashington.org/,pilot_WA
+Q528416,St. Anthony,city,ID,3606,http://www.cityofstanthony.org,pilot_ID
+Q1519069,Ketchum,city,ID,3555,http://ketchumidaho.org/,pilot_ID
+Q2400170,Toledo,city,OR,3546,http://cityoftoledo.org,pilot_OR
+Q491073,Lewis County,county,ID,3533,http://lewiscountyid.us/,pilot_ID
+Q981114,Myrtle Creek,city,OR,3481,http://cityofmyrtlecreek.com/,pilot_OR
+Q1504090,Benton City,city,WA,3479,http://ci.benton-city.wa.us/index.htm,pilot_WA
+Q985343,Monte Sereno,city,CA,3479,http://www.montesereno.org,pilot_CA
+Q695715,Avalon,city,CA,3460,https://www.cityofavalon.com,pilot_CA
+Q999955,Goldendale,city,WA,3453,http://www.cityofgoldendale.com/,pilot_WA
+Q2478118,North Plains,city,OR,3441,http://www.northplains.org/,pilot_OR
+Q610930,Elma,city,WA,3438,http://www.cityofelma.com/,pilot_WA
+Q2781893,Yountville,town,CA,3436,http://www.townofyountville.com,pilot_CA
+Q1992774,Hubbard,city,OR,3426,http://www.cityofhubbard.org/,pilot_OR
+Q1506592,La Center,city,WA,3424,http://www.ci.lacenter.wa.us/,pilot_WA
+Q2284035,Mt. Angel,city,OR,3392,http://www.ci.mt-angel.or.us/,pilot_OR
+Q2544177,Rio Dell,city,CA,3379,http://riodellcity.com,pilot_CA
+Q226013,Forks,city,WA,3335,https://forkswashington.org/,pilot_WA
+Q1505535,Mattawa,city,WA,3335,http://www.cityofmattawa.com/,pilot_WA
+Q1991020,Jefferson,city,OR,3327,http://city.jeffersonoregon.us,pilot_OR
+Q2088015,Bandon,city,OR,3321,https://www.cityofbandon.org/,pilot_OR
+Q1516646,Grangeville,city,ID,3308,http://www.grangeville.us,pilot_ID
+Q514836,Algona,city,WA,3290,https://algonawa.gov,pilot_WA
+Q1207471,Cashmere,city,WA,3248,http://www.cityofcashmere.org/,pilot_WA
+Q2404258,Dundee,city,OR,3238,http://www.dundeecity.org,pilot_OR
+Q156370,Sierra County,county,CA,3236,https://www.sierracounty.ca.gov/,pilot_CA
+Q987106,Mount Shasta,city,CA,3223,http://ci.mt-shasta.ca.us,pilot_CA
+Q625458,Carmel-by-the-Sea,city,CA,3220,https://ci.carmel.ca.us/,pilot_CA
+Q2369855,Oakridge,city,OR,3206,http://www.ci.oakridge.or.us/,pilot_OR
+Q2340646,Nyssa,city,OR,3198,http://www.nyssacity.org,pilot_OR
+Q781706,Zillah,city,WA,3179,http://www.cityofzillah.us/,pilot_WA
+Q667268,Nevada City,city,CA,3152,http://www.nevadacityca.gov,pilot_CA
+Q1517173,Soda Springs,city,ID,3133,http://www.sodaspringsid.com/,pilot_ID
+Q1505600,Clyde Hill,city,WA,3126,http://www.clydehill.org/,pilot_WA
+Q1516936,Salmon,city,ID,3119,http://www.cityofsalmon.com/,pilot_ID
+Q1510374,Raymond,city,WA,3081,http://cityofraymond.com/,pilot_WA
+Q3458923,Shady Cove,city,OR,3081,https://shadycove.org/,pilot_OR
+Q532964,Sisters,city,OR,3064,http://www.ci.sisters.or.us/,pilot_OR
+Q335307,Jacksonville,city,OR,3020,http://www.cityofjacksonvilleoregon.com,pilot_OR
+Q2019228,Sublimity,city,OR,2967,http://www.cityofsublimity.org,pilot_OR
+Q1516195,Kalama,city,WA,2959,https://www.cityofkalama.com/,pilot_WA
+Q2299671,Millersburg,city,OR,2919,http://www.albany-millersburg.com/millersburg.htm,pilot_OR
+Q1522576,Wendell,city,ID,2917,https://wendell.id.gov,pilot_ID
+Q1506847,Medina,city,WA,2915,http://www.medina-wa.gov/,pilot_WA
+Q1502658,Everson,city,WA,2888,https://www.ci.everson.wa.us/,pilot_WA
+Q1517828,Homedale,city,ID,2881,,pilot_ID
+Q985254,Weed,city,CA,2862,https://www.ci.weed.ca.us,pilot_CA
+Q1515430,Eatonville,town,WA,2845,https://eatonville-wa.gov/,pilot_WA
+Q1509984,Colfax,city,WA,2782,https://www.colfaxwa.org/,pilot_WA
+Q1516426,Filer,city,ID,2738,http://www.cityoffiler.com/,pilot_ID
+Q6178257,Burns,city,OR,2730,https://www.cityofburnsor.gov/,pilot_OR
+Q1514630,Iona,city,ID,2717,,pilot_ID
+Q446281,Alturas,city,CA,2715,http://www.cityofalturas.org,pilot_CA
+Q2353881,Dayton,city,OR,2678,http://www.ci.dayton.or.us/,pilot_OR
+Q985280,Orofino,city,ID,2656,http://www.orofino-id.com,pilot_ID
+Q1257603,Sutter Creek,city,CA,2646,http://www.ci.sutter-creek.ca.us,pilot_CA
+Q984372,Montpelier,city,ID,2643,http://montpelier.id.gov/,pilot_ID
+Q968711,Friday Harbor,town,WA,2613,http://fridayharbor.org/,pilot_WA
+Q1998340,Gervais,city,OR,2595,http://www.gervaisoregon.org,pilot_OR
+Q111298,Butte County,county,ID,2574,https://buttecountyid.us/,pilot_ID
+Q1516909,Bellevue,city,ID,2560,http://www.bellevueidaho.us/,pilot_ID
+Q1522594,Dalton Gardens,city,ID,2537,http://www.daltongardens.govoffice.com,pilot_ID
+Q1650615,Bonners Ferry,city,ID,2520,http://www.bonners-ferry.com,pilot_ID
+Q1003838,La Pine,city,OR,2512,https://www.lapineoregon.gov/,pilot_OR
+Q1019847,White Salmon,city,WA,2485,http://white-salmon.net/,pilot_WA
+Q2439257,Myrtle Point,city,OR,2475,https://www.ci.myrtlepoint.or.us/,pilot_OR
+Q1515809,Chewelah,city,WA,2470,http://www.cityofchewelah.org/,pilot_WA
+Q1814306,Turner,city,OR,2454,http://www.cityofturner.org/,pilot_OR
+Q1510860,Warden,city,WA,2449,http://www.cityofwarden.org/,pilot_WA
+Q925426,Dayton,city,WA,2448,http://www.daytonwa.com/,pilot_WA
+Q1023555,Castle Rock,city,WA,2446,http://ci.castle-rock.wa.us/,pilot_WA
+Q1975591,Lakeview,city,OR,2418,http://www.lakevieworegon.org/,pilot_OR
+Q2650126,Rogue River,city,OR,2407,http://www.cityofrogueriver.com,pilot_OR
+Q1506914,Gold Bar,city,WA,2403,http://www.cityofgoldbar.us/,pilot_WA
+Q1511988,Okanogan,city,WA,2379,http://www.okanogancity.com/,pilot_WA
+Q384747,Vernonia,city,OR,2374,http://www.vernonia-or.gov/,pilot_OR
+Q1502285,Rainier,city,WA,2369,http://cityofrainierwa.org/,pilot_WA
+Q1517312,St. Maries,city,ID,2357,,pilot_ID
+Q1065556,Gold Beach,city,OR,2341,https://www.goldbeachoregon.gov/,pilot_OR
+Q2747056,Ross,town,CA,2338,http://www.townofross.org,pilot_CA
+Q1519632,Spirit Lake,city,ID,2337,http://www.spiritlakeid.gov/,pilot_ID
+Q990875,Kellogg,city,ID,2314,http://www.cityofkellogg.com/,pilot_ID
+Q1516548,Malad City,city,ID,2299,http://www.maladidaho.org,pilot_ID
+Q695782,Garfield County,county,WA,2286,https://www.co.garfield.wa.us/,pilot_WA
+Q1025813,Leavenworth,city,WA,2263,http://www.cityofleavenworth.com,pilot_WA
+Q2473921,Waldport,city,OR,2249,http://waldport.org,pilot_OR
+Q2596170,Willamina,city,OR,2239,http://www.willaminaoregon.gov/,pilot_OR
+Q932375,Carlton,city,OR,2220,http://www.ci.carlton.or.us/,pilot_OR
+Q1007612,Westport,city,WA,2213,http://ci.westport.wa.us/,pilot_WA
+Q1191413,Carnation,city,WA,2158,http://www.carnationwa.gov/,pilot_WA
+Q1065481,Cle Elum,city,WA,2157,http://www.cityofcleelum.com,pilot_WA
+Q1517821,Victor,city,ID,2157,http://www.victorcityidaho.com,pilot_ID
+Q2500566,Union,city,OR,2152,http://www.cityofunion.com,pilot_OR
+Q2521965,Stanfield,city,OR,2144,https://cityofstanfield.com/,pilot_OR
+Q2266356,Bridgeport,city,WA,2141,http://www.bridgeportwashington.net/,pilot_WA
+Q2054234,Belvedere,city,CA,2126,http://www.cityofbelvedere.org,pilot_CA
+Q1514137,Newport,city,WA,2114,http://www.newport-wa.org/,pilot_WA
+Q1011130,Portola,city,CA,2100,http://www.ci.portola.ca.us,pilot_CA
+Q1522393,Parma,city,ID,2096,http://www.parmacity.net/,pilot_ID
+Q991036,San Juan Bautista,city,CA,2089,http://www.san-juan-bautista.ca.us,pilot_CA
+Q1928791,Cave Junction,city,OR,2071,http://www.cavejunctionoregon.us,pilot_OR
+Q533374,Enterprise,city,OR,2052,http://www.enterpriseoregon.org/,pilot_OR
+Q2354754,Westmorland,city,CA,2014,http://www.cityofwestmorland.net,pilot_CA
+Q2132394,Irrigon,city,OR,2011,http://cityofirrigon.org/,pilot_OR
+Q771582,McCleary,city,WA,1997,http://www.cityofmccleary.com/,pilot_WA
+Q484685,Gilliam County,county,OR,1995,http://www.co.gilliam.or.us,pilot_OR
+Q2190495,Colfax,city,CA,1995,http://www.colfax-ca.gov,pilot_CA
+Q1516586,Driggs,city,ID,1984,http://www.driggs.govoffice.com,pilot_ID
+Q1506880,Brewster,city,WA,1983,http://www.cityofbrewsterwashington.org/,pilot_WA
+Q2684596,Mill City,city,OR,1971,http://www.ci.mill-city.or.us,pilot_OR
+Q2902454,Biggs,city,CA,1964,http://www.biggs-ca.gov,pilot_CA
+Q1514937,Mabton,city,WA,1959,http://www.cityofmabton.com/,pilot_WA
+Q1965608,Columbia City,city,OR,1949,http://www.columbia-city.org,pilot_OR
+Q2598586,Durham,city,OR,1944,https://durham-oregon.us/,pilot_OR
+Q1513976,Coupeville,town,WA,1942,https://townofcoupeville.org,pilot_WA
+Q594515,Rainier,city,OR,1911,http://www.cityofrainier.com/,pilot_OR
+Q2317135,Lakeside,city,OR,1904,http://www.cityoflakeside.org/,pilot_OR
+Q3458928,Vale,city,OR,1894,http://www.vale.or.us/,pilot_OR
+Q1510290,Napavine,city,WA,1888,http://www.cityofnapavine.com/,pilot_WA
+Q1505556,Millwood,city,WA,1881,https://www.millwoodwa.us/,pilot_WA
+Q604958,Tenino,city,WA,1870,http://www.ci.tenino.wa.us/,pilot_WA
+Q303491,Sherman County,county,OR,1870,http://www.sherman-county.com,pilot_OR
+Q2088611,Banks,city,OR,1837,http://www.cityofbanks.org/,pilot_OR
+Q1017586,Oroville,city,WA,1795,http://www.oroville-wa.com,pilot_WA
+Q526534,Gearhart,city,OR,1793,http://www.ci.gearhart.or.us/,pilot_OR
+Q987296,Colma,town,CA,1792,http://www.colma.ca.gov,pilot_CA
+Q955969,Sun Valley,city,ID,1783,http://www.sunvalley.govoffice.com/,pilot_ID
+Q2601009,Royal City,city,WA,1776,http://www.royalcitywa.org/,pilot_WA
+Q1512748,Ritzville,city,WA,1767,https://www.cityofritzville.com/,pilot_WA
+Q2368711,Amity,city,OR,1757,http://www.ci.amity.or.us/,pilot_OR
+Q611872,Aberdeen,city,ID,1756,http://www.aberdeenidaho.us/,pilot_ID
+Q1017572,South Bend,city,WA,1746,https://www.southbend-wa.gov/,pilot_WA
+Q958507,Rolling Hills,city,CA,1739,https://www.rolling-hills.org,pilot_CA
+Q913346,Hidden Hills,city,CA,1725,https://hiddenhillscity.org/,pilot_CA
+Q3050890,Elgin,city,OR,1717,http://www.cityofelginor.org/,pilot_OR
+Q332856,Clatskanie,city,OR,1716,http://cityofclatskanie.com,pilot_OR
+Q1516733,Sugar City,city,ID,1715,http://www.sugarcityidaho.gov/,pilot_ID
+Q611982,Dunsmuir,city,CA,1707,http://www.ci.dunsmuir.ca.us,pilot_CA
+Q1515095,Davenport,city,WA,1703,http://www.davenportwa.us/,pilot_WA
+Q1517705,Priest River,city,ID,1696,http://priestriver-id.gov/,pilot_ID
+Q1925181,Brownsville,city,OR,1694,http://www.ci.brownsville.or.us/,pilot_OR
+Q592056,Soap Lake,city,WA,1691,http://www.soaplakecity.org/,pilot_WA
+Q1008919,Long Beach,city,WA,1688,http://www.longbeachwa.gov/,pilot_WA
+Q1517874,Pinehurst,city,ID,1679,,pilot_ID
+Q1502151,Yacolt,town,WA,1668,http://townofyacolt.com/,pilot_WA
+Q1282972,John Day,city,OR,1664,https://www.cityofjohnday.com/,pilot_OR
+Q114413854,East San Jose,town,CA,1661,,pilot_CA
+Q1517737,Shoshone,city,ID,1653,http://www.shoshonecity.com/,pilot_ID
+Q606726,Hines,city,OR,1645,http://ci.hines.or.us,pilot_OR
+Q2622557,Canyonville,city,OR,1640,http://www.cityofcanyonville.com/,pilot_OR
+Q1516226,Cosmopolis,city,WA,1638,https://www.cosmopoliswa.gov/,pilot_WA
+Q1508096,Kettle Falls,city,WA,1636,http://www.kettle-falls.com/,pilot_WA
+Q3458905,Culver,city,OR,1602,http://www.cityofculver.net/,pilot_OR
+Q1515350,Wilder,city,ID,1597,http://cityofwilder.org/,pilot_ID
+Q2258788,Del Rey Oaks,city,CA,1592,http://www.delreyoaks.org,pilot_CA
+Q1510124,Sumas,city,WA,1583,https://www.cityofsumas.com/,pilot_WA
+Q1518061,Osburn,city,ID,1567,,pilot_ID
+Q924884,Depoe Bay,city,OR,1515,http://www.ci.depoe-bay.or.us/,pilot_OR
+Q1517585,New Plymouth,city,ID,1494,http://www.npidaho.com/,pilot_ID
+Q514457,Stevenson,city,WA,1491,http://www.cityofstevenson.com/,pilot_WA
+Q988747,Cannon Beach,city,OR,1489,http://www.ci.cannon-beach.or.us/,pilot_OR
+Q1502266,Winlock,city,WA,1472,http://www.winlockwa.govoffice2.com/,pilot_WA
+Q984171,Irwindale,city,CA,1472,http://www.ci.irwindale.ca.us,pilot_CA
+Q1501955,Nooksack,city,WA,1471,http://www.cityofnooksack.com/,pilot_WA
+Q1507497,Darrington,town,WA,1462,https://townofdarrington.com/,pilot_WA
+Q495356,Wheeler County,county,OR,1451,http://www.wheelercountyoregon.com,pilot_OR
+Q2142275,Rockaway Beach,city,OR,1441,http://rockawaybeachor.us/,pilot_OR
+Q1023547,Kittitas,city,WA,1438,http://www.cityofkittitas.com/,pilot_WA
+Q3021148,Dunes City,city,OR,1428,http://www.dunescity.com,pilot_OR
+Q3069604,Ferndale,city,CA,1398,http://ci.ferndale.ca.us,pilot_CA
+Q1510556,North Bonneville,city,WA,1397,http://www.northbonneville.net/,pilot_WA
+Q1148057,Pomeroy,city,WA,1389,http://www.pomeroy-wa.com/,pilot_WA
+Q1506078,Tieton,city,WA,1389,http://cityoftieton.com/,pilot_WA
+Q2453865,Bay City,city,OR,1389,http://www.ci.bay-city.or.us,pilot_OR
+Q1003672,Cascade Locks,city,OR,1379,https://www.cascade-locks.or.us,pilot_OR
+Q3109513,Gold Hill,city,OR,1335,http://www.ci.goldhill.or.us,pilot_OR
+Q769242,Pilot Rock,city,OR,1328,http://www.cityofpilotrock.org/,pilot_OR
+Q1502048,Entiat,city,WA,1326,http://www.entiat.org/,pilot_WA
+Q1506485,Woodway,city,WA,1318,http://www.townofwoodway.com/,pilot_WA
+Q2104308,Coburg,city,OR,1306,http://www.coburgoregon.org,pilot_OR
+Q1518349,Ponderay,city,ID,1289,https://www.cityofponderay.org/,pilot_ID
+Q1516290,Glenns Ferry,city,ID,1282,http://glennsferryidaho.org,pilot_ID
+Q1516023,Rock Island,city,WA,1279,http://rockislandwa.org/,pilot_WA
+Q2703756,Tangent,city,OR,1231,http://www.cityoftangent.org,pilot_OR
+Q2241347,Siletz,city,OR,1230,http://www.cityofsiletz.org/,pilot_OR
+Q1518312,Marsing,city,ID,1229,,pilot_ID
+Q175682,Montague,city,CA,1226,http://www.ci.montague.ca.us,pilot_CA
+Q2329899,Riddle,city,OR,1214,,pilot_OR
+Q1507868,Coulee Dam,town,WA,1211,https://townofcouleedam.org/,pilot_WA
+Q2596206,Athena,city,OR,1209,http://cityofathena.com/,pilot_OR
+Q2907220,Blue Lake,city,CA,1208,http://bluelake.ca.gov,pilot_CA
+Q168884,Asotin,city,WA,1204,http://cityofasotin.org/,pilot_WA
+Q108077,Alpine County,county,CA,1204,https://www.alpinecountyca.gov/,pilot_CA
+Q2484995,Lyons,city,OR,1202,https://www.cityoflyons.org/,pilot_OR
+Q2714928,Lowell,city,OR,1196,http://www.ci.lowell.or.us,pilot_OR
+Q1518011,Paul,city,ID,1195,,pilot_ID
+Q571376,Heppner,city,OR,1187,http://www.cityofheppner.com/,pilot_OR
+Q114414879,Alviso,city,CA,1174,,pilot_CA
+Q2752108,Drain,city,OR,1172,http://www.cityofdrain.org/,pilot_OR
+Q1518002,Lapwai,city,ID,1169,https://cityoflapwai.com/,pilot_ID
+Q1506464,Waitsburg,city,WA,1166,http://www.cityofwaitsburg.com/,pilot_WA
+Q1516554,Ucon,city,ID,1160,,pilot_ID
+Q2729524,Joseph,city,OR,1154,http://www.josephoregon.org/,pilot_OR
+Q1011590,Langley,city,WA,1147,http://www.langleywa.org/,pilot_WA
+Q1003826,Yamhill,city,OR,1147,http://www.cityofyamhill.com,pilot_OR
+Q996786,Port Orford,city,OR,1146,http://www.portorford.org/,pilot_OR
+Q2439890,Island City,city,OR,1144,,pilot_OR
+Q168848,Waterville,town,WA,1134,http://www.ci.waterville.wa.us/,pilot_WA
+Q1507131,Yarrow Point,town,WA,1134,https://yarrowpointwa.gov/,pilot_WA
+Q657273,Aurora,city,OR,1133,http://www.ci.aurora.or.us/,pilot_OR
+Q1513681,Kamiah,city,ID,1117,http://www.kamiahchamber.com/,pilot_ID
+Q1506311,Tonasket,city,WA,1103,http://www.tonasketcity.org,pilot_WA
+Q1207455,Ilwaco,city,WA,1087,http://www.ilwaco-wa.gov/,pilot_WA
+Q1517803,Hansen,city,ID,1086,https://cityofhansen.org,pilot_ID
+Q658219,Naches,town,WA,1084,http://townofnaches.com/,pilot_WA
+Q2116642,Plymouth,city,CA,1078,http://www.ci.plymouth.ca.us,pilot_CA
+Q486054,Camas County,county,ID,1077,http://camascounty.id.gov/,pilot_ID
+Q1507715,Ruston,city,WA,1055,http://www.rustonwa.org/,pilot_WA
+Q2643579,Falls City,city,OR,1051,http://www.fallscityoregon.gov/,pilot_OR
+Q1023524,Morton,city,WA,1036,http://www.visitmorton.com/,pilot_WA
+Q1517869,Genesee,city,ID,1030,http://www.cityofgenesee.com/,pilot_ID
+Q984159,Maricopa,city,CA,1026,http://www.cityofmaricopa.org/,pilot_CA
+Q1516826,Franklin,city,ID,1025,http://franklinidaho.org,pilot_ID
+Q2314977,Yoncalla,city,OR,1021,,pilot_OR
+Q1501870,Palouse,city,WA,1015,http://www.visitpalouse.com/,pilot_WA
+Q1516780,Plummer,city,ID,1015,http://www.plummerid.govoffice3.com/,pilot_ID
+Q425918,Donald,city,OR,1009,https://www.donaldoregon.gov/,pilot_OR
+Q1517180,Cascade,city,ID,1005,http://cascadeid.us/,pilot_ID
+Q2442053,Adair Village,city,OR,994,http://www.cityofadairvillage.org/,pilot_OR
+Q2066091,Yachats,city,OR,994,https://yachatsoregon.org,pilot_OR
+Q1006641,Republic,city,WA,992,http://www.republicwa.org/,pilot_WA
+Q1506800,Twisp,town,WA,992,http://townoftwisp.com/,pilot_WA
+Q2488751,Metolius,city,OR,978,https://www.cityofmetolius.org/,pilot_OR
+Q1508192,Grand Coulee,city,WA,972,,pilot_WA
+Q993496,Hagerman,city,ID,968,,pilot_ID
+Q1502950,La Conner,town,WA,965,http://townoflaconner.org/,pilot_WA
+Q2254254,Halsey,city,OR,962,http://www.cityofhalsey.com,pilot_OR
+Q1506981,Electric City,city,WA,956,http://www.electriccity.us/,pilot_WA
+Q2796220,Scio,city,OR,956,http://ci.scio.or.us/home%20page.htm,pilot_OR
+Q1510360,Roslyn,city,WA,950,http://www.ci.roslyn.wa.us/,pilot_WA
+Q1517041,Ashton,city,ID,949,http://www.cityofashton.com/,pilot_ID
+Q1518322,Kootenai,city,ID,941,,pilot_ID
+Q3013252,Oakland,city,OR,934,http://www.oaklandoregon.org/,pilot_OR
+Q896910,Bradbury,city,CA,921,https://www.cityofbradbury.org/,pilot_CA
+Q595787,Grace,city,ID,920,,pilot_ID
+Q1516949,Challis,city,ID,902,,pilot_ID
+Q2453325,Tulelake,city,CA,902,,pilot_CA
+Q1507968,Odessa,town,WA,896,http://odessawa.com/,pilot_WA
+Q1514299,Wilbur,town,WA,895,http://wilburwa.com/,pilot_WA
+Q1518302,Troy,city,ID,890,http://www.troyidaho.net/,pilot_ID
+Q1517606,Arco,city,ID,879,,pilot_ID
+Q1515281,Council,city,ID,867,http://www.city-data.com/city/Council-Idaho.html,pilot_ID
+Q953781,Dorris,city,CA,860,https://www.dorrisca.us/,pilot_CA
+Q2089427,Glendale,city,OR,858,http://www.cityofglendaleor.com/,pilot_OR
+Q3458885,Prairie City,city,OR,841,http://www.prairiecityoregon.com/,pilot_OR
+Q993548,Garibaldi,city,OR,830,https://ci.garibaldi.or.us/,pilot_OR
+Q2270006,Maywood Park,city,OR,829,,pilot_OR
+Q1518198,McCammon,city,ID,825,,pilot_ID
+Q1517328,Cottonwood,city,ID,822,,pilot_ID
+Q1514639,Moyie Springs,city,ID,822,,pilot_ID
+Q2208399,Merrill,city,OR,821,,pilot_OR
+Q1508464,Tekoa,city,WA,817,http://www.tekoawa.com/,pilot_WA
+Q1515481,Roy,city,WA,816,http://www.cityofroywa.us/,pilot_WA
+Q1516355,Greenleaf,city,ID,812,http://www.greenleaf-idaho.us,pilot_ID
+Q1519093,George,city,WA,809,http://www.ci.george.wa.us/,pilot_WA
+Q1518340,Hazelton,city,ID,803,,pilot_ID
+Q919672,Concrete,town,WA,801,http://www.townofconcrete.com/,pilot_WA
+Q2164394,Wallowa,city,OR,796,,pilot_OR
+Q933024,Isleton,city,CA,794,http://www.cityofisleton.com/,pilot_CA
+Q1518360,Inkom,city,ID,792,https://inkomcity.org,pilot_ID
+Q1516495,Wallace,city,ID,791,https://wallace.id.gov/,pilot_ID
+Q156448,Clark County,county,ID,790,http://www.clark-co.id.gov/,pilot_ID
+Q1517407,Teton,city,ID,787,,pilot_ID
+Q1518180,Oakley,city,ID,786,,pilot_ID
+Q863770,Bingen,city,WA,778,http://www.bingenwashington.org/,pilot_WA
+Q1023507,Mossyrock,city,WA,768,http://www.cityofmossyrock.com/,pilot_WA
+Q3376588,Chiloquin,city,OR,767,http://www.chiloquin.com/city.html,pilot_OR
+Q1519646,Potlatch,city,ID,763,http://www.cityofpotlatch.org/,pilot_ID
+Q1517712,Hauser,city,ID,761,https://tiktocoins.info/,pilot_ID
+Q733687,Dover,city,ID,752,http://www.doveridaho.org,pilot_ID
+Q940711,Loyalton,city,CA,740,http://www.cityofloyalton.com,pilot_CA
+Q1516263,Carbonado,town,WA,734,https://www.carbonado.org/,pilot_WA
+Q1825744,Malin,city,OR,731,,pilot_OR
+Q1510905,Oakville,city,WA,715,https://www.oakvillecityhall.com/,pilot_WA
+Q593453,Menan,city,ID,715,,pilot_ID
+Q517389,Horseshoe Bend,city,ID,715,,pilot_ID
+Q2252119,Condon,city,OR,711,http://www.cityofcondon.com,pilot_OR
+Q2579528,Powers,city,OR,710,,pilot_OR
+Q959366,Athol,city,ID,709,,pilot_ID
+Q2503196,Weston,city,OR,706,http://westonoregon.com/,pilot_OR
+Q584377,Fort Jones,city,CA,695,,pilot_CA
+Q1522624,Carey,city,ID,685,,pilot_ID
+Q542603,Etna,city,CA,678,https://etnaca.com,pilot_CA
+Q3458912,Gaston,city,OR,676,http://www.cityofgaston.com,pilot_OR
+Q1518213,Smelterville,city,ID,670,,pilot_ID
+Q1516320,Ririe,city,ID,667,,pilot_ID
+Q2704384,Canyon City,city,OR,660,,pilot_OR
+Q2599275,Hayden Lake,city,ID,649,,pilot_ID
+Q576754,Monroe,city,OR,647,https://ci.monroe.or.us/,pilot_OR
+Q1571025,Mullan,city,ID,646,,pilot_ID
+Q1505719,Pe Ell,town,WA,642,https://www.townofpeell.com/,pilot_WA
+Q1514285,Reardan,town,WA,637,,pilot_WA
+Q2317450,Echo,city,OR,632,http://www.echo-oregon.com,pilot_OR
+Q2591630,Dufur,city,OR,632,http://www.cityofdufur.org/,pilot_OR
+Q1515635,Toledo,city,WA,631,http://www.toledowa.us/,pilot_WA
+Q1506363,Vader,city,WA,629,http://www.vaderwa.org/,pilot_WA
+Q2140579,Arlington,city,OR,628,http://www.cityofarlingtonoregon.com/,pilot_OR
+Q734265,Juliaetta,city,ID,624,http://www.kendrick-juliaetta.org/,pilot_ID
+Q2593095,Cove,city,OR,620,,pilot_OR
+Q990903,Notus,city,ID,609,,pilot_ID
+Q927704,Manzanita,city,OR,603,http://www.ci.manzanita.or.us/,pilot_OR
+Q1510567,Bucoda,town,WA,600,http://bucoda.us,pilot_WA
+Q2602013,St. John,town,WA,599,http://www.stjohnwa.com/,pilot_WA
+Q1507139,Rosalia,town,WA,598,http://www.townofrosalia.org/,pilot_WA
+Q1510527,Pateros,city,WA,593,http://www.pateros.com,pilot_WA
+Q1507983,Fairfield,town,WA,589,http://fairfieldwa.com/,pilot_WA
+Q1506783,Harrah,town,WA,585,,pilot_WA
+Q522047,Melba,city,ID,572,http://www.cityofmelba.org/,pilot_ID
+Q1518555,Downey,city,ID,571,https://www.downeyidaho.us,pilot_ID
+Q1512154,Garfield,town,WA,562,http://www.garfieldwa.com/,pilot_WA
+Q168854,Cathlamet,town,WA,560,http://townofcathlamet.com/,pilot_WA
+Q1506509,South Cle Elum,town,WA,559,,pilot_WA
+Q661836,Albion,town,WA,550,,pilot_WA
+Q1507847,Coulee City,town,WA,549,,pilot_WA
+Q1012169,Mount Vernon,city,OR,548,,pilot_OR
+Q2454715,Gates,city,OR,548,https://www.cityofgates.com/,pilot_OR
+Q2793127,Rivergrove,city,OR,545,https://www.cityofrivergrove.org,pilot_OR
+Q984459,Paris,city,ID,541,,pilot_ID
+Q2139083,Johnson City,city,OR,539,,pilot_OR
+Q1506345,Lind,town,WA,535,https://www.lindwa.com,pilot_WA
+Q1506047,Rockford,town,WA,522,http://rockfordwa.com/,pilot_WA
+Q931132,Firth,city,ID,517,,pilot_ID
+Q1513617,New Meadows,city,ID,517,http://www.newmeadowsidaho.us/,pilot_ID
+Q1513739,Kooskia,city,ID,514,http://www.kooskia.com,pilot_ID
+Q990635,Clark Fork,city,ID,513,,pilot_ID
+Q1516523,Weston,city,ID,511,,pilot_ID
+Q1517687,Dubois,city,ID,511,http://www.duboisidaho.com,pilot_ID
+Q1518104,Dayton,city,ID,510,,pilot_ID
+Q1516395,Deary,city,ID,508,http://www.dearyidaho.com/,pilot_ID
+Q1505403,Winthrop,town,WA,504,http://townofwinthrop.com/,pilot_WA
+Q2350311,North Powder,city,OR,504,,pilot_OR
+Q1517864,Georgetown,city,ID,503,,pilot_ID
+Q2862486,Huntington,city,OR,502,,pilot_OR
+Q1517849,Roberts,city,ID,500,,pilot_ID
+Q1506152,Wilkeson,town,WA,499,http://www.townofwilkeson.com/,pilot_WA
+Q2603465,Sprague,city,WA,495,https://sprague-wa.us/,pilot_WA
+Q2343129,Mosier,city,OR,468,http://www.mosiercommunity.com/,pilot_OR
+Q1517751,Pierce,city,ID,467,,pilot_ID
+Q990262,Idaho City,city,ID,466,,pilot_ID
+Q1967716,Point Arena,city,CA,460,http://pointarena.ca.gov,pilot_CA
+Q588273,Craigmont,city,ID,458,,pilot_ID
+Q1516777,Nezperce,city,ID,458,http://www.cityofnezperce.com/,pilot_ID
+Q384969,Hunts Point,town,WA,457,https://huntspoint-wa.gov,pilot_WA
+Q2293692,Fossil,city,OR,447,https://www.cityoffossil.org/,pilot_OR
+Q2418192,Butte Falls,city,OR,443,https://www.townofbuttefalls.com/,pilot_OR
+Q1516625,Fairfield,city,ID,441,http://www.fairfieldidaho.us,pilot_ID
+Q528605,Grand View,city,ID,440,,pilot_ID
+Q1515321,MacKay,city,ID,439,http://mackayidaho-city.com,pilot_ID
+Q2205944,Tehama,city,CA,435,,pilot_CA
+Q3476550,St. Paul,city,OR,434,https://www.stpauloregon.org/,pilot_OR
+Q935656,Richfield,city,ID,431,http://www.cityofrichfield.us/,pilot_ID
+Q1514188,Harrington,city,WA,429,https://www.harringtonbiz.com/,pilot_WA
+Q1508125,Ione,town,WA,428,,pilot_WA
+Q2753179,Maupin,city,OR,427,http://cityofmaupin.org/,pilot_OR
+Q1513803,Lyman,town,WA,423,http://townoflyman.com/,pilot_WA
+Q2780129,Wheeler,city,OR,422,http://ci.wheeler.or.us,pilot_OR
+Q1517994,Lewisville,city,ID,421,,pilot_ID
+Q2019248,Scotts Mills,city,OR,419,http://scottsmills.org/,pilot_OR
+Q2483652,Wasco,city,OR,417,http://www.wascooregon.com,pilot_OR
+Q1511100,Clifton,city,ID,413,,pilot_ID
+Q1522566,Culdesac,city,ID,413,,pilot_ID
+Q1984581,Bonanza,city,OR,404,,pilot_OR
+Q1506187,Colton,town,WA,401,http://coltonwashington.us/,pilot_WA
+Q1517811,Weippe,city,ID,400,http://www.weippe.com/,pilot_ID
+Q1507117,Oakesdale,town,WA,395,http://oakesdale.org/,pilot_WA
+Q1516385,Eden,city,ID,393,,pilot_ID
+Q1512086,Uniontown,town,WA,389,http://uniontown.us/,pilot_WA
+Q2388838,Adams,city,OR,389,http://www.cityofadamsoregon.com/,pilot_OR
+Q1514224,Mesa,city,WA,385,,pilot_WA
+Q1512391,South Prairie,town,WA,373,https://www.townofsp.com/,pilot_WA
+Q783889,Haines,city,OR,373,http://www.cityofhainesor.org/,pilot_OR
+Q1507951,Prescott,city,WA,372,,pilot_WA
+Q1515213,Riggins,city,ID,372,http://www.rigginsidaho.com/,pilot_ID
+Q2384490,Moro,city,OR,367,http://www.cityofmoro.net,pilot_OR
+Q1912300,Sodaville,city,OR,360,http://sodaville.org/,pilot_OR
+Q928523,Lava Hot Springs,city,ID,358,,pilot_ID
+Q1522550,Basalt,city,ID,357,,pilot_ID
+Q1511332,Winchester,city,ID,356,,pilot_ID
+Q1511045,Arimo,city,ID,354,,pilot_ID
+Q720975,Halfway,city,OR,351,,pilot_OR
+Q1510893,Declo,city,ID,338,,pilot_ID
+Q2332819,Ione,city,OR,337,http://www.cityofioneoregon.com/,pilot_OR
+Q1509761,Newdale,city,ID,337,,pilot_ID
+Q988567,Cambridge,city,ID,335,http://www.cambridge.id.gov/,pilot_ID
+Q1513833,Riverside,town,WA,329,,pilot_WA
+Q1514440,Mansfield,town,WA,326,http://www.mansfieldwashington.org/,pilot_WA
+Q2262091,Sand City,city,CA,325,http://www.sandcity.org,pilot_CA
+Q1509887,Mud Lake,city,ID,321,,pilot_ID
+Q1512535,Almira,town,WA,318,,pilot_WA
+Q1507898,Beaux Arts Village,town,WA,317,https://beauxarts-wa.gov,pilot_WA
+Q1505871,Endicott,town,WA,312,https://endicottwa.wordpress.com/,pilot_WA
+Q1511287,Tetonia,city,ID,308,https://tetoniaidaho.com/,pilot_ID
+Q2051249,Trinidad,city,CA,307,http://www.trinidad.ca.gov,pilot_CA
+Q1509900,Parker,city,ID,302,,pilot_ID
+Q958611,Hamilton,town,WA,299,,pilot_WA
+Q1516899,Bancroft,city,ID,299,http://www.cityofbancroft.com/,pilot_ID
+Q1504833,Northport,town,WA,297,http://northportwa.us/,pilot_WA
+Q1508064,LaCrosse,town,WA,297,http://www.lacrossewa.us/,pilot_WA
+Q1509997,Kendrick,city,ID,288,,pilot_ID
+Q1511351,Dietrich,city,ID,284,,pilot_ID
+Q1510997,Spangle,city,WA,280,,pilot_WA
+Q1507975,Metaline Falls,town,WA,272,,pilot_WA
+Q2379768,Nehalem,city,OR,270,http://ci.nehalem.or.us,pilot_OR
+Q3458899,Rufus,city,OR,268,https://rufuscityhall.com/,pilot_OR
+Q927094,City of Industry,city,CA,264,http://www.cityofindustry.org/,pilot_CA
+Q2156765,Lexington,city,OR,263,http://www.lexingtonoregon.com/,pilot_OR
+Q2784933,Westfir,city,OR,259,http://www.westfir-oregon.com/,pilot_OR
+Q1512341,Irwin,city,ID,259,,pilot_ID
+Q770344,Bliss,city,ID,258,,pilot_ID
+Q1509745,Worley,city,ID,253,,pilot_ID
+Q1022986,Paisley,city,OR,250,http://cityofpaisley.net/1801.html,pilot_OR
+Q1512142,Donnelly,city,ID,249,http://www.cityofdonnelly.org/,pilot_ID
+Q2355800,Imbler,city,OR,245,http://www.imbleroregon.com,pilot_OR
+Q1510027,Hollister,city,ID,243,,pilot_ID
+Q1511246,Rockland,city,ID,242,,pilot_ID
+Q2355783,Lostine,city,OR,241,https://www.cityoflostine.com/,pilot_OR
+Q1507773,Elmer City,town,WA,239,,pilot_WA
+Q1502329,Springdale,town,WA,234,,pilot_WA
+Q1513337,Albion,city,ID,234,,pilot_ID
+Q1510642,Harrison,city,ID,233,,pilot_ID
+Q1509482,East Hope,city,ID,229,,pilot_ID
+Q1511174,Swan Valley,city,ID,225,http://www.cityofswanvalley.com,pilot_ID
+Q385561,Waterloo,city,OR,222,,pilot_OR
+Q934111,Vernon,city,CA,222,http://www.cityofvernon.org,pilot_CA
+Q1511212,Oldtown,city,ID,221,,pilot_ID
+Q1506772,Marcus,town,WA,216,http://townofmarcus.com/,pilot_WA
+Q1507482,Malden,town,WA,216,,pilot_WA
+Q1511122,Castleford,city,ID,215,,pilot_ID
+Q1502304,Creston,town,WA,213,,pilot_WA
+Q1506173,Washtucna,town,WA,211,,pilot_WA
+Q1512784,Wilson Creek,town,WA,204,http://www.wilsoncreekwa.com/,pilot_WA
+Q2227395,Sumpter,city,OR,204,https://www.historicsumpter.com/,pilot_OR
+Q2187605,Detroit,city,OR,203,https://detroitoregon.us/,pilot_OR
+Q2840898,Amador City,city,CA,200,http://www.amador-city.com,pilot_CA
+Q1513388,Bloomington,city,ID,199,,pilot_ID
+Q1510692,Onaway,city,ID,196,,pilot_ID
+Q2068172,Helix,city,OR,194,,pilot_OR
+Q1507455,Conconully,town,WA,193,http://townofconconully.com/,pilot_WA
+Q1513458,Island Park,city,ID,193,,pilot_ID
+Q1510008,Midvale,city,ID,193,https://midvaleidaho.org/,pilot_ID
+Q1511397,Wardner,city,ID,192,,pilot_ID
+Q1511115,Bovill,city,ID,191,http://www.bovill-id.com/,pilot_ID
+Q937129,Latah,town,WA,185,http://www.latahwa.com/,pilot_WA
+Q3458931,Elkton,city,OR,183,http://www.elkton-oregon.com/,pilot_OR
+Q1507172,Nespelem,town,WA,180,,pilot_WA
+Q1512415,Hartline,town,WA,180,,pilot_WA
+Q2217462,Long Creek,city,OR,173,,pilot_OR
+Q1512367,Stites,city,ID,171,,pilot_ID
+Q993877,Malta,city,ID,167,,pilot_ID
+Q1509813,Peck,city,ID,166,,pilot_ID
+Q2881469,Seneca,city,OR,165,,pilot_OR
+Q2739134,Richland,city,OR,165,https://sos.oregon.gov/blue-book/Pages/local/cities/l-r/richland.aspx,pilot_OR
+Q1519822,Fernan Lake Village,city,ID,164,http://www.fernanvillage.org/,pilot_ID
+Q1510819,Metaline,town,WA,162,,pilot_WA
+Q383747,Moore,city,ID,162,,pilot_ID
+Q1508141,Skykomish,town,WA,161,http://skykomish.org,pilot_WA
+Q1509723,St. Charles,city,ID,161,http://stcharlesidaho.org/,pilot_ID
+Q991224,Ukiah,city,OR,159,http://www.cityofukiahoregon.com/,pilot_OR
+Q1847762,Adrian,city,OR,157,,pilot_OR
+Q1983240,Idanha,city,OR,156,http://www.cityofidanha.com/,pilot_OR
+Q1507629,Index,town,WA,155,http://www.indexwa.org/,pilot_WA
+Q1511151,Crouch,city,ID,154,,pilot_ID
+Q2602623,Cusick,town,WA,153,,pilot_WA
+Q3476523,Grass Valley,city,OR,149,,pilot_OR
+Q1506497,Kahlotus,city,WA,147,,pilot_WA
+Q2050063,Spray,city,OR,139,http://www.sprayoregon.us,pilot_OR
+Q1511971,Elk River,city,ID,139,,pilot_ID
+Q3296990,Mitchell,city,OR,138,http://www.mitchelloregon.us,pilot_OR
+Q3235511,Barlow,city,OR,133,,pilot_OR
+Q1512033,Ferdinand,city,ID,133,,pilot_ID
+Q3458889,Dayville,city,OR,132,,pilot_OR
+Q1505702,Farmington,town,WA,131,http://www.farmingtonwa.com/,pilot_WA
+Q1516981,Acequia,city,ID,131,,pilot_ID
+Q2717205,Jordan Valley,city,OR,130,http://www.cityofjordanvalley.com,pilot_OR
+Q1506673,Waverly,town,WA,121,,pilot_WA
+Q1507573,Starbuck,town,WA,119,http://starbuckwa.com/,pilot_WA
+Q2446832,Summerville,city,OR,119,,pilot_OR
+Q1513555,Stanley,city,ID,116,http://www.stanley.id.gov/,pilot_ID
+Q3458939,Monument,city,OR,115,http://www.angelfire.com/or2/Monument/,pilot_OR
+Q1511036,Murtaugh,city,ID,114,,pilot_ID
+Q1510757,Huetter,city,ID,104,,pilot_ID
+Q1510940,Leadore,city,ID,98,,pilot_ID
+Q1512574,Hope,city,ID,98,,pilot_ID
+Q581751,Minidoka,city,ID,86,,pilot_ID
+Q1509459,Tensed,city,ID,84,,pilot_ID
+Q1510724,White Bird,city,ID,83,http://www.visitwhitebird.com/,pilot_ID
+Q1512549,Hamer,city,ID,83,,pilot_ID
+Q3458896,Prescott,city,OR,82,,pilot_OR
+Q1506013,Hatton,town,WA,79,,pilot_WA
+Q1506099,Lamont,town,WA,79,,pilot_WA
+Q1511066,Butte City,city,ID,78,,pilot_ID
+Q1509867,Marlin,town,WA,49,,pilot_WA
+Q1512463,Placerville,city,ID,48,,pilot_ID
+Q1509854,Reubens,city,ID,46,,pilot_ID
+Q1510107,Oxford,city,ID,42,,pilot_ID
+Q1512664,Lost River,city,ID,42,,pilot_ID
+Q757596,Atomic City,city,ID,41,,pilot_ID
+Q3458935,Unity,city,OR,40,,pilot_OR
+Q1510838,State Line,city,ID,39,,pilot_ID
+Q571771,Antelope,city,OR,37,http://cityofantelope.us/,pilot_OR
+Q1884763,Granite,city,OR,32,,pilot_OR
+Q1519718,Spencer,city,ID,31,,pilot_ID
+Q2358660,Shaniko,city,OR,30,http://www.shaniko.com,pilot_OR
+Q1868949,Lonerock,city,OR,25,,pilot_OR
+Q1510793,Drummond,city,ID,13,,pilot_ID
+Q1519793,Clayton,city,ID,10,,pilot_ID
+Q1510983,Warm River,city,ID,4,,pilot_ID
+Q721338,Greenhorn,city,OR,3,,pilot_OR
+Q5149644,Columbia City,city,WA,,,pilot_WA
+Q136333321,Snowden,city,WA,,,pilot_WA
+Q5763341,Hillman City,city,WA,,,pilot_WA
+Q21944784,Georgetown,city,WA,,,pilot_WA
+Q12891427,Hammond,town,OR,,,pilot_OR
+Q5329184,East Portland,city,OR,,,pilot_OR
+Q11701954,Rajneeshpuram,city,OR,,,pilot_OR
+Q6666972,Logan County,county,ID,,,pilot_ID
+Q6473095,Lah-Toh County,county,ID,,,pilot_ID
+Q4842452,Kennett,city,CA,,,pilot_CA

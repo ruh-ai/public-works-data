@@ -2,7 +2,7 @@
 
 **Status:** Approved direction, v1 (2026-12-10). Owners: Jesse, Chase. Research behind it: [`docs/research/01-landscape.md`](research/01-landscape.md).
 
-**Pilot:** Washington, Oregon and California.
+**Pilot:** Washington, Oregon, Idaho and California (Idaho added 2026-12-10).
 **Budget for now:** $0. Every service, data source and tool in this plan is free. Things that will cost money later are marked 💲 and are off by default.
 
 ---
@@ -41,7 +41,7 @@ Every source in the registry carries one tier.
 | **D** | Paid (per download or subscription) | ❌ off | QuestCDN document downloads (~$22/project), Bid Express tiers, DemandStar beyond one agency, paid exchanges |
 | **E** | Partnership only | ❌ later | Builders exchanges, association plan rooms, QuestCDN aggregator terms |
 
-## 4. Pilot sources: WA, OR, CA
+## 4. Pilot sources: WA, OR, ID, CA
 
 This is the starting list. **Phase 0 verifies each one:** URL, tier, what's visible, and whether plan holders and results are published. Items marked (?) are not verified yet.
 
@@ -73,7 +73,13 @@ This is the starting list. **Phase 0 verifies each one:** URL, tier, what's visi
 - Regional exchanges such as SRBX (Sacramento) and Northern California exchanges. *Tier E, later.*
 - **Contractor data (free):** CSLB **Master List** download (free; the paid full file is not used) and **DIR public works contractor registration** search.
 
-**Phase 0 output:** `data/sources/wa.csv`, `or.csv`, `ca.csv` (the registry seed), plus a coverage report: how many agencies each platform covers in our three states.
+### Idaho (added 2026-12-10, Chase; all unverified)
+- **ITD** (Idaho Transportation Department) lettings, plan holders and bid results (?)
+- **Idaho Division of Public Works (DPW)** state building projects (?)
+- Cities, counties, school and highway districts. Long tail is mostly small towns; many have no website listed in Wikidata.
+- **Contractor data (free):** Idaho DOPL contractor registration and public works contractor licenses (?)
+
+**Phase 0 output:** `data/sources/wa.csv`, `or.csv`, `id.csv`, `ca.csv` (the registry seed), plus a coverage report: how many agencies each platform covers in our three states.
 
 ## 5. Architecture
 
@@ -178,7 +184,7 @@ participant       project_id, company_id, role (plan_holder/bidder/awardee/sub),
 |---|---|---|
 | **1** | **Foundation:** repo skeleton, Docker Compose (Postgres + API + worker), schema/migrations, registry loader from CSV, queue + scheduler, polite fetcher + snapshot store, CI. **SAM.gov connector** (WA/OR/CA construction). | Federal construction bids for 3 states land in the DB hourly |
 | **1–2** | **Phase 0 source inventory** (in parallel): enumerate platform agencies + DOT/state portals + long-tail sites for WA/OR/CA; verify tier and visibility | `data/sources/*.csv` committed with coverage report |
-| **2** | **Platform connectors:** OpenGov, Bonfire, QuestCDN listings (tier B) | Every OpenGov/Bonfire/QuestCDN agency in the 3 states is ingesting |
+| **2** | **Platform connectors:** OpenGov, Bonfire (tier B). No QuestCDN connector: its terms ban scraping (see decisions log) | Every OpenGov/Bonfire agency in the 3 states is ingesting |
 | **3** | **PlanetBids** (register Ruh per CA agency), **CivCast**, **BidNet** (free), **DOTs:** Caltrans, WSDOT, ODOT (plan holders + bid tabs) | CA platform coverage + all three DOTs |
 | **4** | **Long tail:** CivicPlus/Granicus template parsers + generic rule-based extractor; **dedup resolver**; **events**; **document pipeline** | Cross-posted projects merge; addenda produce events |
 | **5** | **REST API v1** (projects, documents, events, search) + health/status page; deploy to Oracle VM | Ruh can pull data; freshness < 1 hr measured |
@@ -226,3 +232,8 @@ participant       project_id, company_id, role (plan_holder/bidder/awardee/sub),
   - Lead scoring deferred; data first. Build fast.
   - **Pilot: WA, OR, CA.**
   - **Everything free for now.**
+- **2026-12-10 (Chase, for Jesse to confirm):**
+  - **Pilot adds Idaho: WA, OR, ID, CA.**
+  - **No QuestCDN connector.** Hubexo's terms of use (last modified 2025-03-21, covers questcdn.com) ban robots, spiders and automated or manual monitoring or copying without written consent, and allow links to the homepage only. QuestCDN agencies get covered from the agency's own site and legal notices; direct QuestCDN data needs a written deal with Hubexo (Jesse's call). Same rule for every platform: read its terms before building a connector.
+  - Platforms linked from an agency's own site are recorded, not fetched, until each one's terms are checked.
+  - Work arrives by branch + PR; `main` changes only through a merged PR.
