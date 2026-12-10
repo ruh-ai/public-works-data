@@ -1,0 +1,4 @@
+key,platform,name,url,state,tier,priority,interval_minutes,enabled,config
+samgov:WA,samgov,SAM.gov federal opportunities (WA),https://sam.gov,WA,A,80,60,false,"{""days_back"":60}"
+samgov:OR,samgov,SAM.gov federal opportunities (OR),https://sam.gov,OR,A,80,60,false,"{""days_back"":60}"
+samgov:CA,samgov,SAM.gov federal opportunities (CA),https://sam.gov,CA,A,80,60,false,"{""days_back"":60}"

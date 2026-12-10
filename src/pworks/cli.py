@@ -45,6 +45,10 @@ def main(argv=None):
     ex = sub.add_parser("export", help="write a static HTML snapshot (for sharing)")
     ex.add_argument("--out", default="var/export/index.html")
 
+    dc = sub.add_parser("discover", help="find bid pages on .gov sites (CivicPlus) and write a registry CSV")
+    dc.add_argument("--state", action="append", default=None)
+    dc.add_argument("--out", default="data/sources/civicplus.csv")
+
     d = sub.add_parser("docs", help="download free documents + extract text")
     d.add_argument("--limit", type=int, default=50)
 
@@ -102,6 +106,12 @@ def main(argv=None):
     elif a.cmd == "export":
         from . import export
         print(export.write(a.out))
+    elif a.cmd == "discover":
+        from . import discover, registry
+        from pathlib import Path
+        rows = discover.discover_civicplus([x.upper() for x in (a.state or ["WA", "OR", "CA"])])
+        registry.write_csv(Path(a.out), sorted(rows, key=lambda r: (r["state"], r["name"])))
+        print(f"found {len(rows)} CivicPlus bid pages -> {a.out}")
     elif a.cmd == "docs":
         from . import documents
         print(documents.process(a.limit))
