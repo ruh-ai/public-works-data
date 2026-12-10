@@ -131,9 +131,11 @@ def create_project(conn, data: dict, agency_id: int | None) -> int:
 
 def derive_status(data: dict) -> str:
     s = (data.get("status") or "").lower()
+    due = data.get("bid_due_at")
+    if s == "open" and due and _dt(due) < datetime.now(timezone.utc) - timedelta(days=1):
+        return "closed"  # sources often leave expired bids marked open
     if s in ("open", "closed", "awarded", "cancelled"):
         return s
-    due = data.get("bid_due_at")
     if due:
         return "closed" if _dt(due) < datetime.now(timezone.utc) else "open"
     return s or "open"

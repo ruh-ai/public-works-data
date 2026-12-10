@@ -114,8 +114,21 @@ def crawl_source(source: dict, max_details: int | None = None) -> dict:
     return result
 
 
+def sweep_statuses() -> int:
+    """Close projects whose bid date has passed (sources often don't update status)."""
+    with db.connect() as conn:
+        rows = conn.execute(
+            """UPDATE project SET status = 'closed', updated_at = now()
+               WHERE status = 'open' AND bid_due_at < now() - interval '1 day' RETURNING id""").fetchall()
+        for r in rows:
+            conn.execute("INSERT INTO event (project_id, type, payload) VALUES (%s, 'status_changed', %s)",
+                         (r["id"], db.J({"field": "status", "old": "open", "new": "closed", "reason": "bid date passed"})))
+    return len(rows)
+
+
 def run_once(limit: int = 50, workers: int = 4, **kw) -> list[dict]:
     max_details = kw.pop("max_details", None)
+    sweep_statuses()
     sources = claim_due_sources(limit=limit, **kw)
     if not sources:
         return []

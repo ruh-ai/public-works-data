@@ -1,0 +1,4 @@
+key,platform,name,url,state,tier,priority,interval_minutes,enabled,config
+dot:caltrans,caltrans,Caltrans Contractor's Corner,https://ppmoe.dot.ca.gov/cc,CA,B,95,60,true,"{""full_listing"":false}"
+dot:wsdot,wsdot,WSDOT contracting opportunities,https://wsdot.wa.gov/business-wsdot/contracts/search-contracting-opportunities,WA,B,95,60,true,"{""full_listing"":false}"
+dot:odot,odot,ODOT construction procurement,https://www.oregon.gov/odot/Business/Procurement/Pages/NTC.aspx,OR,B,95,60,true,"{""full_listing"":false,""history_days"":60}"
