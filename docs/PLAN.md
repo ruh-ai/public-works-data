@@ -1,134 +1,228 @@
-# Public Works Data — Vision, Architecture & Plan
+# Public Works Data — Master Plan
 
-Status: **draft for discussion** (Jesse + Chase). Decisions made so far are in section 7.
+**Status:** Approved direction, v1 (2026-12-10). Owners: Jesse, Chase. Research behind it: [`docs/research/01-landscape.md`](research/01-landscape.md).
+
+**Pilot:** Washington, Oregon and California.
+**Budget for now:** $0. Every service, data source and tool in this plan is free. Things that will cost money later are marked 💲 and are off by default.
 
 ---
 
-## 1. What we're building (in one paragraph)
+## 1. What we're building
 
-Companies like Dodge, ConstructConnect, BidNet, Onvia/GovWin and others make money by finding every place in the U.S. where construction work is put out to bid, pulling the bid information into one database, and charging contractors to see it. We want to build the same capability ourselves, automated with a mix of conventional crawlers and AI. It would feed **two products from one pipeline**:
+One automated pipeline feeds two databases:
 
-1. **Projects database (for Ruh users).** Every open public (and accessible private) construction bid opportunity, deduplicated across sources and kept in sync in near real time as addenda, RFIs, bid date changes and results are posted. Ruh subcontractors, GCs and owners can find and bid on work without leaving Ruh.
-2. **Contractor database (for the Ruh sales team).** Every company that shows up on those projects as a plan holder, bidder, awardee or listed sub. These companies are enriched with contacts, firmographics and their bidding history, then turned into prioritized lead lists. Someone who bid three municipal paving jobs last month is a warm, verified prospect.
+1. **Projects database (for Ruh users).** Every construction bid opportunity we can reach, public and private. Each job is stored once, even when it's posted on several sites, along with its details and documents. Addenda, Q&A/RFI answers, date changes, plan holders and results are picked up **within 1 hour**. Ruh pulls this data through our API.
+2. **Contractor database (for the Ruh sales team).** Every company that appears on those projects as a plan holder, bidder or awardee. Each company is matched to its state contractor license and given a bid history, then exported as lead lists for the internal CRM.
 
-We roll it out **one state at a time**, ending with all 50 states plus DC and the territories. Over time that's roughly 100k–500k monitored sources.
+**Get the data first.** Lead scoring, curation and the Ruh UI come after the data exists.
 
-## 2. Why this is feasible (key insights)
+## 2. Ground rules
 
-- **Sources are concentrated more than they look.** The U.S. has about 90,000 local governments: counties, cities, townships, school districts and special districts. Plus state agencies, DOTs, universities, utilities and federal buyers. But a large share of them publish bids through a **few dozen procurement platforms**, such as PlanetBids, QuestCDN, Bonfire, OpenGov Procurement, BidNet Direct, DemandStar, Periscope/BidSync, Bid Express, CivCast, and commercial plan rooms. One good connector for one platform covers thousands of agencies. Federal work comes from SAM.gov, which has an API.
-- **The long tail is where AI earns its keep.** Thousands of small agencies post a "Bids & RFPs" page on their own website, often on CivicPlus or Granicus templates. Writing hand-built scrapers for each one doesn't scale. An LLM-driven generic extractor does: fetch the page, find the bid listings, pull out structured fields, and follow links to documents. It only runs when a page has actually changed.
-- **The sales data falls out of the project data.** Many sources publish **plan holder lists** (who downloaded the documents), **bid tabulations** (who bid and at what price) and **awards**. State contractor license boards and Secretary of State business registries let us verify and normalize company identities. Paid enrichment providers (Apollo, Clay, People Data Labs, etc.) fill in contacts.
+1. **Platform first, not state first.** Most agencies post on a shared platform (OpenGov, Bonfire, PlanetBids, QuestCDN, Bid Express and others). One connector per platform covers every agency on it nationwide. Picking WA/OR/CA just decides which agencies we register first, and which long-tail city websites we cover first.
+2. **Free only, for now.** We use:
+   - only sources that are open, or that need a **free account registered honestly as Ruh**
+   - free-tier or self-hosted infrastructure
+   - no paid APIs at runtime
 
-### What the research changed (see `docs/research/01-landscape.md`)
+   Paid sources stay in the registry, marked `tier D` and disabled.
+3. **Ruh is always itself.** Accounts are registered as Ruh, with a shared Ruh inbox. We never pose as a bidding contractor.
+4. **Polite crawling.** We identify ourselves honestly, cap requests per domain, back off on errors, and cache everything. Being a good citizen keeps sources from blocking us.
+5. **Everything is in the repo.** Code, schema, the source registry (as data files) and docs all live here, so Jesse, Chase and Claude sessions work from the same source of truth.
 
-- **Build platform-first, not state-first.** Connectors for QuestCDN, PlanetBids, OpenGov, Bonfire, BidNet, DemandStar, CivCast, Bid Express/DOT sites, SAM.gov, CanadaBuys, SEAO and bids&tenders each work **nationally** once built. States only decide which long-tail agency sites we add to the registry first.
-- **Source tiers:** (A) official open data/APIs (SAM.gov, CanadaBuys, SEAO, DOT bid tabs), (B) open listing pages, (C) free login as Ruh, (D) paid per-document or subscription, (E) partnership-only (builders exchanges, association plan rooms, QuestCDN, which bars aggregators from Premier). Every source in the registry carries its tier.
-- **Documents cost money at scale.** Some platforms charge per download (QuestCDN example: $22/project), and ConstructConnect reportedly spends $3M+/yr on plan documents. We'll need a **document budget and fetch policy**, e.g. fetch documents only for projects matching Ruh users' trades and regions, and buy the rest on demand.
-- **Private jobs mostly come from GC invites,** which sit behind BuildingConnected and PlanHub logins. Don't scrape those. Instead: (1) a **"forward your bid invites to Ruh" email inbox** that AI parses, which uses Ruh's existing GC/sub base; (2) builders-exchange and association partnerships; (3) permits and planning agendas as early signals.
-- **Plan holder lists + bid tabs + state license data** (CA CSLB, FL DBPR, WA L&I, TX TDLR) give us the contractor database almost for free.
+## 3. Source tiers
 
-## 3. Architecture
+Every source in the registry carries one tier.
+
+| Tier | Meaning | Free phase? | Examples |
+|---|---|---|---|
+| **A** | Official open data / API | ✅ | SAM.gov API (free key), DOT bid tabs, CanadaBuys/SEAO (later) |
+| **B** | Public web pages, no login | ✅ | OpenGov portals, Bonfire listings, QuestCDN provider lists, CivicPlus `/Bids.aspx`, agency bid pages |
+| **C** | Free account as Ruh | ✅ | PlanetBids (per agency), Bonfire/OpenGov documents, BidNet "Limited", CivCast, SAM.gov/PIEE docs |
+| **D** | Paid (per download or subscription) | ❌ off | QuestCDN document downloads (~$22/project), Bid Express tiers, DemandStar beyond one agency, paid exchanges |
+| **E** | Partnership only | ❌ later | Builders exchanges, association plan rooms, QuestCDN aggregator terms |
+
+## 4. Pilot sources: WA, OR, CA
+
+This is the starting list. **Phase 0 verifies each one:** URL, tier, what's visible, and whether plan holders and results are published. Items marked (?) are not verified yet.
+
+### Shared across all three states
+- **SAM.gov** (federal, including USACE). Filter on place of performance = WA/OR/CA, NAICS 23xxxx and PSC Y/Z. *Tier A.*
+- **OpenGov Procurement**, **Bonfire**, **BidNet Direct**, **DemandStar**, **QuestCDN** and **CivCast**. We enumerate every agency on each platform in our three states. *Tiers B/C.*
+- **Long tail:** city, county and district websites, found from the CISA `.gov` domain list plus the Census government lists. We fingerprint CivicPlus `/Bids.aspx` and similar templates first.
+
+### Washington
+- **WSDOT** contract ads, plan holders and bid results (?)
+- **WEBS**, the state's procurement system (?)
+- **Washington DES** facilities projects (?)
+- **Builders Exchange of Washington (BXWA).** Many agencies, e.g. Clark County, post plans, plan holders and addenda there. It's reported free for contractors to view; we need to confirm what Ruh can see. *Tier C or E.*
+- QuestCDN agencies, e.g. Kelso and Lakewood. DemandStar agencies.
+- **Contractor data (free):** L&I contractor, principal, bond and insurance datasets on data.wa.gov. **Prevailing-wage Intents and Affidavits** show who won public work and their subcontractors, statewide.
+
+### Oregon
+- **ODOT** construction lettings, plan holders and bid results (?)
+- **OregonBuys**, the state procurement system (?)
+- **Plan centers** listed by counties, e.g. Multnomah's list of local plan centers. *Tier C or E.*
+- QuestCDN agencies, e.g. Coos Bay. Long-tail cities, counties and special districts.
+- **Contractor data (free):** Oregon Construction Contractors Board (CCB) license data (open-data availability to be verified). BOLI prevailing-wage records (?).
+
+### California
+- **Caltrans** bid summaries and plan holder lists (`ppmoe.dot.ca.gov`, public)
+- **Cal eProcure**, state agency bids (?)
+- **PlanetBids:** 550+ agencies, CA-heavy. One account per agency. *Tier C.* This is the biggest single connector for CA.
+- OpenGov and Bonfire agencies. University of California and CSU facilities. Transit, port, water and school districts.
+- Regional exchanges such as SRBX (Sacramento) and Northern California exchanges. *Tier E, later.*
+- **Contractor data (free):** CSLB **Master List** download (free; the paid full file is not used) and **DIR public works contractor registration** search.
+
+**Phase 0 output:** `data/sources/wa.csv`, `or.csv`, `ca.csv` (the registry seed), plus a coverage report: how many agencies each platform covers in our three states.
+
+## 5. Architecture
 
 ```
-            ┌────────────────────── Source Registry ──────────────────────┐
-            │ every agency/site we know of: URL, platform type, state,     │
-            │ jurisdiction, crawl schedule, health, legal/ToS flags        │
-            └──────────────┬───────────────────────────────────────────────┘
-                           │
- Discovery (find sources)  │   Scheduler (adaptive frequency)
- - gov directories, Census │        │
-   gov list, search, LLM   ▼        ▼
- - platform agency lists  ┌───────────────────────────┐
-                          │ Fetch workers             │  HTTP first, headless browser
-                          │ (connectors per platform  │  only when needed; politeness,
-                          │  + generic AI extractor)  │  per-domain rate limits, proxies
-                          └─────────────┬─────────────┘
-                                        ▼
-                          Raw snapshot store (S3): HTML/JSON/PDF, content-hashed
-                                        │  only changed content continues ▼
-                          ┌───────────────────────────┐
-                          │ Extraction & normalization│  deterministic parsers first,
-                          │ (LLM for unstructured)    │  LLM for long tail / PDFs
-                          └─────────────┬─────────────┘
-                                        ▼
-                          ┌───────────────────────────┐
-                          │ Entity resolution         │  projects ↔ projects (dedup)
-                          │                           │  companies ↔ companies
-                          └──────┬──────────────┬─────┘
-                                 ▼              ▼
-                     Projects DB (canonical)   Contractors DB  ──► enrichment ──► sales lists / CRM
-                     + change history/events   + bid history
-                                 │
-                                 ▼
-                     Search index + API ──► Ruh platform (alerts, saved searches)
+ data/sources/*.csv ─► Source Registry (Postgres)
+                            │  tier, platform, agency, schedule, health
+                            ▼
+                     Scheduler (adaptive: hot projects ~30 min, quiet sources daily)
+                            ▼
+                     Job queue (Postgres)
+                            ▼
+                     Fetch workers ── httpx; Playwright only for JS-only sites
+                       │  per-domain rate limits, robots, retries
+                       ▼
+                     Snapshot store (content-hashed raw HTML/JSON/PDF)
+                       │  unchanged? stop here (no downstream cost)
+                       ▼
+                     Connectors / parsers ─► Listings (what each source says)
+                       ▼
+                     Resolver ─► Canonical Projects  ◄─ dedup across sources
+                       │          + Events (new, addendum, date change, Q&A, results)
+                       │          + Documents (versioned, deduped by hash)
+                       ▼
+                     Participants ─► Companies ◄─ license data (CSLB, L&I, CCB)
+                       ▼
+                     REST API (Ruh + CRM pull)   ·   Health dashboard
 ```
 
-### Key design points
+### How the "within 1 hour" target is met for free
+- Each source has a **next check time**. Projects within 14 days of bid date, or with recent changes, are checked every 30–60 min. Listing pages are checked hourly. Quiet sources are checked daily.
+- A check is usually **one small request** (a listing page or JSON). The full parse, document download and everything downstream run **only when the content hash changes.**
+- Rough load for three states: about 5–15k sources and a few thousand active projects. That's on the order of **1–5 requests/second**, which fits easily on one free VM.
 
-- **Source Registry is the heart of the system.** Each source has a type (platform connector vs. generic), a schedule, a health score and a last-change time. Covering a new state mostly means filling in its registry entries.
-- **Adaptive freshness instead of brute force.** Polling 500k sources every hour is around 140 requests/second, which is doable. But it's smarter to poll often only where things change: projects within about two weeks of their bid date, sources with recent activity, and platforms with feeds or APIs. Quiet sources get checked daily or weekly. That gives "near real time" where it matters, typically minutes to an hour, at a fraction of the cost.
-- **Change detection is content-hashed.** If a page or its document list hasn't changed, nothing downstream runs. A change emits an event (new project, addendum posted, bid date moved, Q&A/RFI answered, plan holder added, results posted). Those events feed both the Ruh UI and alerts.
-- **A project's identity is separate from where we saw it.** One **canonical project** links to many **source listings**. Matching uses the agency plus the solicitation/bid number, then fuzzy title, location, bid date and scope, with embeddings as a tiebreaker and human review for low-confidence merges. The agency's own posting wins on conflicting fields.
-- **We host documents.** We download and store plan sets, specs, addenda and bid forms ourselves (S3), versioned by addendum, because Ruh needs them for takeoff. Document sets are deduplicated by content hash, so the same plan set from two sources is stored once.
-- **Use the LLM sparingly so it stays affordable.** Deterministic parsers handle the big platforms. The LLM runs only on new or changed long-tail content, uses a small, cheap model for extraction and classification, and uses a stronger model for occasional work: discovering sources and drafting new connectors. Per-source extraction recipes generated by the LLM can be cached and re-used until a page's layout changes.
+### Deduplication
+- A **listing** is what one source says. A **project** is the real job.
+- Match on: agency + solicitation/bid number, then fuzzy title, location, bid date and document hashes. An identical plan set on two sites is a strong signal.
+- Uncertain matches go to a review queue instead of merging automatically.
+- When fields conflict, the agency's own posting wins.
 
-## 4. Suggested tech stack
+### Change tracking
+- Every change becomes an **event** row: project created, addendum posted, bid date changed, Q&A answered, plan holder added, results posted, awarded or cancelled.
+- The API exposes `GET /events?since=` so Ruh can stay in sync incrementally.
 
-Chosen for scale, low operating cost and a small team. These will be adjusted to whatever Ruh already runs.
+### Documents
+- Downloaded **only where free** (tiers A–C). Stored by content hash, so a file is kept once no matter how many sources share it. Versioned by addendum.
+- Text is extracted once with PyMuPDF and kept permanently. That text is small and searchable, and useful for takeoff and trade tagging.
+- **The free-tier storage limit is real.** All plan sets for three states won't fit in free storage. Each plan set is tens to hundreds of MB. Free-phase policy:
+  1. Keep text, metadata and file lists for everything.
+  2. Keep original files for **open** projects.
+  3. Expire originals 60 days after the bid date. They can be fetched again from the source.
 
-| Concern | Choice | Why |
+  When storage gets paid for (💲 roughly $0.015/GB-month on Cloudflare R2), we just stop expiring.
+
+## 6. Tech stack (all free)
+
+| Concern | Choice | Cost |
 |---|---|---|
-| Language | **Python** for crawlers/extraction/ML; TypeScript if the API layer should match the Ruh frontend | Best scraping, PDF and AI ecosystem |
-| Fetching | `httpx` (async) + **Playwright** only for JS-heavy sites | Headless browsers cost 10–50x more than plain HTTP |
-| Orchestration | **Temporal** (or a simpler queue: SQS + workers to start) | Durable retries, schedules and long-running crawls across 100k+ sources |
-| Primary DB | **PostgreSQL** (+ PostGIS for geography, pgvector for embeddings) | One reliable database handles tens of millions of rows; easy to staff |
-| Raw/doc storage | **S3** (or equivalent) | Cheap and lets us re-parse history without re-crawling |
-| Search | Postgres full-text to start → **OpenSearch/Typesense** when needed | Avoid a second system until volume demands it |
-| AI | Claude **Haiku** for bulk extraction/classification; **Sonnet/Opus** for source discovery, connector generation, hard documents | Matches model cost to task difficulty |
-| PDF/plans | `pymupdf` / OCR (e.g. Textract) for scanned specs | Spec books and bid forms are mostly PDFs |
-| Enrichment | State license boards + SoS registries (free), then Apollo / Clay / PDL (paid) | Verify identity cheaply first, pay only for qualified leads |
-| Infra | Containers on **AWS** (ECS/Fargate or k8s), IaC with Terraform | Workers scale with the crawl queue |
-| Observability | Per-source health dashboard, freshness SLAs, extraction accuracy sampling | Knowing a source quietly broke is half the job |
+| Language | **Python 3.12** | Free |
+| Fetching | `httpx` (async), **Playwright** for JS-only sites | Free |
+| Parsing | `selectolax`/`lxml` for HTML, **PyMuPDF** for PDFs | Free |
+| Database | **PostgreSQL 16**, self-hosted (`pg_trgm` for fuzzy matching, full-text search built in) | Free |
+| Job queue + scheduler | **Postgres-based queue** (`SELECT … FOR UPDATE SKIP LOCKED`), no Redis/Temporal needed yet | Free |
+| API | **FastAPI** | Free |
+| File storage | Local disk on the VM → **Cloudflare R2 free tier** (10 GB) for backups and hot docs | Free (💲 beyond 10 GB) |
+| Hosting | **Oracle Cloud "Always Free"** ARM VM (4 CPU, 24 GB RAM, 200 GB disk), everything in **Docker Compose** | Free |
+| CI | **GitHub Actions** (tests and lint; private repos have included minutes) | Free |
+| Monitoring | Health tables + a simple status page in the API; free **Uptime Kuma** container | Free |
+| AI at build time | **Claude Code sessions** (existing subscription) to write connectors, parsers and source inventories | Already paid |
+| AI at runtime | **None required.** Long-tail pages use rule-based extraction first. Optional: a small open-weights model on the VM. 💲 Claude Haiku later for hard pages (cheap, off by default) | Free |
 
-## 5. Phased plan
+**Why Oracle Always Free:** it's the only free tier big enough to run Postgres, crawlers and a headless browser together.
 
-**Phase 0 — Research (pilot state), ~2 weeks**
-- Inventory every source in one pilot state: platforms, agency sites, DOT, counties, cities, school/special districts, plan rooms, and federal work in the state.
-- For each, record the platform, access model (open, free login, paid), ToS terms, whether plan holder lists and bid results are published, and the update cadence.
-- Rank platforms by coverage, so we know which ~10 connectors cover the most agencies.
-- Deliverable: source inventory spreadsheet + coverage estimate + legal/ToS summary.
+**Risks:**
+- Oracle can reclaim idle free VMs. Ours won't be idle.
+- Accounts sometimes need a card for identity verification, though it isn't charged.
 
-**Phase 1 — Pilot pipeline (one state)**
-- Source registry, scheduler, fetchers, connectors for the top platforms, and the generic AI extractor for the long tail.
-- Canonical project model, dedup, change/event tracking, a basic API.
-- Success metric: we capture at least X% of the bids a commercial aggregator shows for that state, with Y-hour median freshness.
+**Fallback:** any spare machine running Docker. Because everything is in Docker Compose, the move to AWS or another paid host later is a config change, not a rewrite.
 
-**Phase 2 — Contractor intelligence**
-- Plan holders, bidders and awardees → company entity resolution → license/registry verification → contact enrichment → scored lead lists and CRM sync.
+## 7. Data model (first cut)
 
-**Phase 3 — Ruh integration**
-- Search, saved searches, alerts and "bid this job" in Ruh, plus matching projects to users by trade and geography.
+```
+agency            id, name, type (city/county/district/state/federal/private), state, fips, website
+source            id, agency_id?, platform, url, tier, auth_required, schedule, next_check_at,
+                  last_hash, last_changed_at, health, enabled, notes
+snapshot          id, source_id, fetched_at, http_status, content_hash, storage_key
+listing           id, source_id, external_id, url, raw_fields jsonb, first_seen, last_seen
+project           id, title, agency_id, solicitation_no, description, location (+lat/lon),
+                  state, county, bid_due_at, prebid_at, est_value, status, trades[], csi_divisions[],
+                  is_public, created_at, updated_at
+project_listing   project_id, listing_id, match_confidence
+document          id, content_hash, filename, mime, bytes, text_key, storage_key?, expires_at
+project_document  project_id, document_id, addendum_no, kind (plans/specs/addendum/bid_form/qa/results)
+event             id, project_id, type, payload jsonb, occurred_at, detected_at
+company           id, name, normalized_name, address, phone, email, website, state
+company_license   company_id, state, board (CSLB/L&I/CCB), license_no, classifications[], status
+participant       project_id, company_id, role (plan_holder/bidder/awardee/sub), bid_amount?, rank?, source_id
+```
 
-**Phase 4 — Scale nationally**
-- New states mostly mean registry entries. New connectors are only needed for regional platforms. Automated source discovery keeps finding new sources.
+## 8. Build plan (weeks are estimates, starting now)
 
-## 6. Risks to take seriously
+| Week | Deliverable | Done when |
+|---|---|---|
+| **1** | **Foundation:** repo skeleton, Docker Compose (Postgres + API + worker), schema/migrations, registry loader from CSV, queue + scheduler, polite fetcher + snapshot store, CI. **SAM.gov connector** (WA/OR/CA construction). | Federal construction bids for 3 states land in the DB hourly |
+| **1–2** | **Phase 0 source inventory** (in parallel): enumerate platform agencies + DOT/state portals + long-tail sites for WA/OR/CA; verify tier and visibility | `data/sources/*.csv` committed with coverage report |
+| **2** | **Platform connectors:** OpenGov, Bonfire, QuestCDN listings (tier B) | Every OpenGov/Bonfire/QuestCDN agency in the 3 states is ingesting |
+| **3** | **PlanetBids** (register Ruh per CA agency), **CivCast**, **BidNet** (free), **DOTs:** Caltrans, WSDOT, ODOT (plan holders + bid tabs) | CA platform coverage + all three DOTs |
+| **4** | **Long tail:** CivicPlus/Granicus template parsers + generic rule-based extractor; **dedup resolver**; **events**; **document pipeline** | Cross-posted projects merge; addenda produce events |
+| **5** | **REST API v1** (projects, documents, events, search) + health/status page; deploy to Oracle VM | Ruh can pull data; freshness < 1 hr measured |
+| **5–6** | **Contractor DB:** participants from plan holders/bid tabs/awards; load CSLB, WA L&I, OR CCB; company matching; CSV/API export for the CRM | Lead list export of every bidder in 3 states |
+| **6+** | Coverage measurement, auto-discovery of new sources, **private-jobs inbox** (forwarded ITBs parsed), state #4+ | — |
 
-_(Legal/ToS is owned by Jesse; listed here for engineering awareness only.)_
+### Good ways to split the work
+- **Chase** (or anyone who isn't coding):
+  - registering Ruh accounts on platforms (PlanetBids agencies, BidNet, CivCast, SAM.gov API key)
+  - checking what's visible after login
+  - spot-checking coverage against what contractors actually see
+- **Engineering / Claude sessions:** connectors, pipeline, API. Each connector is a self-contained task, so several sessions can build connectors in parallel on separate branches.
+- **Jesse:** priorities, legal, partnerships (builders exchanges, QuestCDN), and later the decision on which paid items to turn on.
 
-- **Terms of service and redistribution.** Many procurement platforms forbid scraping or redistribution, and plan sets are copyrighted by the design professionals. Public records are generally fair game, but *how* we get and show them matters.
-- **Gated access.** Some documents require registration, and being an official plan holder can mean the agency sends us addenda and lists us as a prospective bidder. We should not register fake bidders.
-- **Contact data compliance.** Cold email (CAN-SPAM), calling/texting cell phones (TCPA) and state privacy laws all apply to sales outreach.
-- **Silent breakage.** Sites change layouts all the time. Health monitoring and auto-repair of extraction recipes are core features, not extras.
+## 9. What we need to get started (all free)
+1. **Oracle Cloud account** (Always Free) for hosting. Until then, everything runs locally in Docker.
+2. **A shared Ruh inbox** for platform registrations and addenda notices (e.g. `bids@<ruh domain>`). Accounts must be registered as Ruh.
+3. **SAM.gov account + public API key**, registered by Ruh.
+4. **Network access for this cloud environment:** this Claude environment blocks most websites. As we build each connector, we add that site's host to the `public-works-data` environment's allowed hosts so it can be developed and tested here.
+5. **Chase's GitHub access:** invite `RuhChaseRuh` to `ruh-ai/public-works-data`.
 
-## 7. Decisions (from Jesse, 2026-12-10)
+## 10. Free-phase limits (be honest about them)
+- **No paid document downloads.** QuestCDN projects will have details, plan holders and results where visible, but not the plan sets.
+- **Private jobs will be thin at first.** They mostly sit behind GC invite networks, paid exchanges and partnerships. The forwarded-invite inbox (week 6+) is the free path in.
+- **No paid contact enrichment.** Contacts come from plan holder lists (which often include email and phone) and license records.
+- **Single VM.** Fine for three states; expanding nationally will need 💲 more compute and storage.
 
-- **Documents:** host project details *and* documents ourselves, since they're needed for takeoff. Legal is handled by Jesse.
-- **Access tiers:** split sources into **open** (no login) and **login-required**. Ruh registers as itself, as a company, never as a fake bidder. How login-required sources are handled (plan holder listings, per-download fees) is still to be designed.
-- **Freshness target:** changes appear in our system **within 1 hour**.
-- **Scope:** **all** construction jobs, public **and** private, that we can access.
-- **Geography:** continental U.S. first, then Alaska and Hawaii, then **Canada** (for Ruh's Canadian clients).
-- **Integration:** this system exposes an **API**; Ruh and the internal CRM pull from it. Ruh's stack doesn't constrain this one.
-- **Sales scoring / lead priority:** deferred. **Get the data first**, then do curation and organization.
-- **Speed:** build quickly. Favor managed services and simple choices over custom infrastructure.
-- **Reference to study:** QuestCDN and other aggregators (research in `docs/research/`).
+## 11. Turn on later (💲, Jesse's call)
+| Item | Unlocks | Rough cost |
+|---|---|---|
+| Object storage beyond 10 GB (R2/S3) | Keep every plan set forever | ~$15/TB-month |
+| Claude Haiku at runtime | Better long-tail and PDF extraction, trade tagging | Low; usage-based |
+| QuestCDN / exchange downloads or partnerships | Plan sets from paid sources | Per project or membership |
+| Contact enrichment (Apollo/Clay/etc.) | Direct emails/phones for decision-makers | Per-record / subscription |
+| More compute | National rollout | Scales with sources |
+
+## 12. Decisions log
+- **2026-12-10:**
+  - Host details **and** documents ourselves (needed for takeoff). Legal handled by Jesse.
+  - Ruh registers as itself, never as a fake bidder. Sources are split into open vs. login.
+  - Freshness target: **≤ 1 hour**.
+  - Scope: public **and** private construction jobs.
+  - Geography: continental US → AK/HI → Canada.
+  - Integration: this system exposes an **API**; Ruh and the internal CRM pull from it.
+  - Lead scoring deferred; data first. Build fast.
+  - **Pilot: WA, OR, CA.**
+  - **Everything free for now.**
