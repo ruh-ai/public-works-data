@@ -116,6 +116,10 @@ NON_CONSTRUCTION = [
     "printing services", "legal services", "staffing", "banking", "copier", "it services", "medical", "towing",
     "professional services", "design services", "engineering services", "architectural services", "on-call",
     "request for qualifications", "rfq for", "statement of qualifications", "supplies", "equipment purchase",
+    "event", "events", "program management", "grant", "study", "master plan", "assessment", "survey services",
+    "management services", "marketing", "advertising", "catering", "security services", "landscape maintenance",
+    "maintenance services", "lease", "sale of", "disposal", "collection services", "consultant", "consultants",
+    "roster", "cleaning services", "laundry", "fuel", "vehicles", "software", "subscription", "licenses",
 ]
 
 
@@ -127,6 +131,8 @@ def classify(title: str | None, description: str | None = None, category: str | 
         return True, trades
     non = any(f" {norm_text(k)} " in text for k in NON_CONSTRUCTION)
     hint = any(f" {norm_text(k)} " in text for k in CONSTRUCTION_HINTS)
+    if non and re.search(r"\bservices?\b", text) and not re.search(r"\bconstruction\b", text):
+        return False, trades
     if trades and not non:
         return True, trades
     if non and not trades:

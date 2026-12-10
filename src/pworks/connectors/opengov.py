@@ -8,6 +8,7 @@ recorded as metadata (requires_login) until Ruh decides how to fetch them.
 """
 from __future__ import annotations
 
+import html
 import re
 
 from ..model import DocRef, Listing, Party
@@ -20,7 +21,7 @@ STATUSES = ["open", "pending", "evaluation", "awardPending"]
 
 
 def _strip(s) -> str:
-    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", s or "")).strip()
+    return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s or ""))).strip()
 
 
 @register

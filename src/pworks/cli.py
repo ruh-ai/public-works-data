@@ -36,6 +36,7 @@ def main(argv=None):
     s.add_argument("--port", type=int, default=8000)
 
     sub.add_parser("stats", help="print summary counts")
+    sub.add_parser("reclassify", help="recompute every project's canonical fields + construction/trade tags")
     sub.add_parser("platforms", help="list available connectors")
 
     lic = sub.add_parser("load-licenses", help="load state contractor license data (CA CSLB, WA L&I, OR CCB)")
@@ -93,6 +94,13 @@ def main(argv=None):
         from . import queries
         with db.connect() as conn:
             print(json.dumps(queries.stats(conn), indent=2, default=str))
+    elif a.cmd == "reclassify":
+        from .ingest import refresh_project
+        with db.connect() as conn:
+            ids = [r["id"] for r in conn.execute("SELECT id FROM project")]
+            for i in ids:
+                refresh_project(conn, i)
+        print(f"reclassified {len(ids)} projects")
     elif a.cmd == "platforms":
         from .connectors import base
         print("\n".join(base.platforms()))

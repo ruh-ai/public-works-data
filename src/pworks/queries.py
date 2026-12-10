@@ -13,7 +13,7 @@ def stats(conn) -> dict:
         "sources_failing": q("SELECT count(*) n FROM source WHERE enabled AND consecutive_failures > 0"),
         "projects": q("SELECT count(*) n FROM project"),
         "projects_open": q("SELECT count(*) n FROM project WHERE status = 'open'"),
-        "projects_open_construction": q("SELECT count(*) n FROM project WHERE status = 'open' AND is_construction IS NOT FALSE"),
+        "projects_open_construction": q("SELECT count(*) n FROM project WHERE status = 'open' AND is_construction IS TRUE"),
         "listings": q("SELECT count(*) n FROM listing"),
         "multi_source_projects": q("SELECT count(*) n FROM (SELECT project_id FROM listing GROUP BY project_id HAVING count(*) > 1) x"),
         "documents": q("SELECT count(*) n FROM document"),
@@ -39,7 +39,7 @@ def projects(conn, state=None, q=None, status="open", construction=True, trade=N
     if status and status != "all":
         cond.append("p.status = %s"); p.append(status)
     if construction:
-        cond.append("p.is_construction IS NOT FALSE")
+        cond.append("p.is_construction IS TRUE")
     if trade:
         cond.append("%s = ANY(p.trades)"); p.append(trade)
     if q:
@@ -155,7 +155,7 @@ def company(conn, cid: int) -> dict | None:
 
 def sources(conn) -> list[dict]:
     return conn.execute(
-        """SELECT s.id, s.key, s.platform, s.name, s.url, s.state, s.tier, s.enabled, s.interval_minutes, s.next_check_at,
+        """SELECT s.id, s.key, s.platform, s.name, s.url, s.state, s.tier, s.enabled, s.config, s.interval_minutes, s.next_check_at,
                   s.last_check_at, s.last_success_at, s.last_changed_at, s.last_error, s.consecutive_failures,
                   s.last_listing_count,
                   (SELECT count(*) FROM listing l WHERE l.source_id = s.id AND l.removed_at IS NULL) AS active_listings
