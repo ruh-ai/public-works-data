@@ -194,10 +194,10 @@ participant       project_id, company_id, role (plan_holder/bidder/awardee/sub),
 - **Jesse:** priorities, legal, partnerships (builders exchanges, QuestCDN), and later the decision on which paid items to turn on.
 
 ## 9. What we need to get started (all free)
-1. **Oracle Cloud account** (Always Free) for hosting. Until then, everything runs locally in Docker.
+1. **Development runs in the `public-works-data` Claude cloud environment** (unrestricted internet, shared with the org). Sessions are temporary, so the DB must be rebuildable from the repo with one command. An always-on host (Oracle Always Free or AWS) is only needed once we want 24/7 crawling and a public API (around week 5).
 2. **A shared Ruh inbox** for platform registrations and addenda notices (e.g. `bids@<ruh domain>`). Accounts must be registered as Ruh.
 3. **SAM.gov account + public API key**, registered by Ruh.
-4. **Network access for this cloud environment:** this Claude environment blocks most websites. As we build each connector, we add that site's host to the `public-works-data` environment's allowed hosts so it can be developed and tested here.
+4. ~~Network access~~: done. The `public-works-data` environment has unrestricted internet (2026-12-11).
 5. **Chase's GitHub access:** invite `RuhChaseRuh` to `ruh-ai/public-works-data`.
 
 ## 10. Free-phase limits (be honest about them)
@@ -226,3 +226,4 @@ participant       project_id, company_id, role (plan_holder/bidder/awardee/sub),
   - Lead scoring deferred; data first. Build fast.
   - **Pilot: WA, OR, CA.**
   - **Everything free for now.**
+- **2026-12-11:** Build and test in the Claude cloud environment (unrestricted network); move to a separate always-on host later.
