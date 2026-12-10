@@ -19,6 +19,14 @@ We roll it out **one state at a time**, ending with all 50 states plus DC and th
 - **The long tail is where AI earns its keep.** Thousands of small agencies post a "Bids & RFPs" page on their own website, often on CivicPlus or Granicus templates. Writing hand-built scrapers for each one doesn't scale. An LLM-driven generic extractor does: fetch the page, find the bid listings, pull out structured fields, and follow links to documents. It only runs when a page has actually changed.
 - **The sales data falls out of the project data.** Many sources publish **plan holder lists** (who downloaded the documents), **bid tabulations** (who bid and at what price) and **awards**. State contractor license boards and Secretary of State business registries let us verify and normalize company identities. Paid enrichment providers (Apollo, Clay, People Data Labs, etc.) fill in contacts.
 
+### What the research changed (see `docs/research/01-landscape.md`)
+
+- **Build platform-first, not state-first.** Connectors for QuestCDN, PlanetBids, OpenGov, Bonfire, BidNet, DemandStar, CivCast, Bid Express/DOT sites, SAM.gov, CanadaBuys, SEAO and bids&tenders each work **nationally** once built. States only decide which long-tail agency sites we add to the registry first.
+- **Source tiers:** (A) official open data/APIs (SAM.gov, CanadaBuys, SEAO, DOT bid tabs), (B) open listing pages, (C) free login as Ruh, (D) paid per-document or subscription, (E) partnership-only (builders exchanges, association plan rooms, QuestCDN, which bars aggregators from Premier). Every source in the registry carries its tier.
+- **Documents cost money at scale.** Some platforms charge per download (QuestCDN example: $22/project), and ConstructConnect reportedly spends $3M+/yr on plan documents. We'll need a **document budget and fetch policy**, e.g. fetch documents only for projects matching Ruh users' trades and regions, and buy the rest on demand.
+- **Private jobs mostly come from GC invites,** which sit behind BuildingConnected and PlanHub logins. Don't scrape those. Instead: (1) a **"forward your bid invites to Ruh" email inbox** that AI parses, which uses Ruh's existing GC/sub base; (2) builders-exchange and association partnerships; (3) permits and planning agendas as early signals.
+- **Plan holder lists + bid tabs + state license data** (CA CSLB, FL DBPR, WA L&I, TX TDLR) give us the contractor database almost for free.
+
 ## 3. Architecture
 
 ```
