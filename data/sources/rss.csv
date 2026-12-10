@@ -1,0 +1,732 @@
+state,agency,kind,feed_url,feed_title,is_bids,entries
+AR,Little Rock,city,https://littlerock.gov/feed/,City of Little Rock,False,10
+CA,Alhambra,city,https://www.alhambraca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Alhambra, CA - Pages",False,50
+CA,Aliso Viejo,city,https://avcity.org/RSSFeed.aspx?ModID=76&CID=All-0,"Aliso Viejo, CA - Pages",False,50
+CA,Alpine County,county,https://www.alpinecountyca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Alpine County, CA - Pages",False,50
+CA,Amador City,city,https://amador-city.com/feed/,Amador City ~ California Gold Country,False,0
+CA,Amador City,city,https://amador-city.com/comments/feed/,Comments for Amador City ~ California Gold Country,False,0
+CA,Anaheim,city,https://www.anaheim.net/RSSFeed.aspx?ModID=76&CID=All-0,"Anaheim, CA - Pages",False,50
+CA,Angels Camp,city,https://angelscamp.gov/feed/,City of Angels,False,10
+CA,Angels Camp,city,https://angelscamp.gov/comments/feed/,Comments for City of Angels,False,0
+CA,Antioch,city,https://www.antiochca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Antioch, CA - Pages",False,50
+CA,Apple Valley,town,https://applevalley.org/feed/,Town of Apple Valley California,False,10
+CA,Apple Valley,town,https://applevalley.org/comments/feed/,Comments for Town of Apple Valley California,False,0
+CA,Arcadia,city,https://www.visitarcadiacalifornia.com/feed/,Visit Arcadia,False,0
+CA,Arcadia,city,https://www.visitarcadiacalifornia.com/comments/feed/,Comments for Visit Arcadia,False,0
+CA,Arcata,city,https://www.cityofarcata.org/RSSFeed.aspx?ModID=76&CID=All-0,"Arcata, CA - Pages",False,50
+CA,Arroyo Grande,city,http://www.arroyogrande.org/RSSFeed.aspx?ModID=76&CID=All-0,"Arroyo Grande, CA - Pages",False,50
+CA,Artesia,city,http://www.cityofartesia.us/RSSFeed.aspx?ModID=76&CID=All-0,"Artesia, CA - Pages",False,50
+CA,Arvin,city,https://www.arvin.org/RSSFeed.aspx?ModID=76&CID=All-0,"Arvin, CA - Pages",False,50
+CA,Atherton,town,https://www.athertonca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Atherton, CA - Pages",False,50
+CA,Atwater,city,https://www.atwater.org/feed/,"Atwater, California",False,10
+CA,Atwater,city,https://www.atwater.org/comments/feed/,"Comments for Atwater, California",False,0
+CA,Auburn,city,https://www.auburn.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Auburn, CA - Pages",False,50
+CA,Avalon,city,https://www.cityofavalon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Avalon, CA - Pages",False,50
+CA,Avenal,city,https://www.cityofavenal.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Avenal, CA - Pages",False,50
+CA,Baldwin Park,city,https://www.baldwinpark.com/RSSFeed.aspx?ModID=76&CID=All-0,"Baldwin Park, CA - Pages",False,50
+CA,Banning,city,http://www.ci.banning.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,Banning - Pages,False,50
+CA,Beverly Hills,city,https://www.beverlyhills.org/RSSFeed.aspx?ModID=76&CID=All-0,"Beverly Hills, CA - Pages",False,50
+CA,Blue Lake,city,https://bluelake.ca.gov/feed/,City of Blue Lake,False,24
+CA,Blue Lake,city,https://bluelake.ca.gov/comments/feed/,Comments for City of Blue Lake,False,1
+CA,Blythe,city,https://www.cityofblythe.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Blythe - Pages,False,50
+CA,Brea,city,https://www.cityofbrea.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Brea, CA - Pages",False,50
+CA,Brisbane,city,https://www.brisbaneca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Brisbane, CA - Pages",False,50
+CA,Burlingame,city,https://www.burlingame.org/RSSFeed.aspx?ModID=76&CID=All-0,"Burlingame, CA - Pages",False,50
+CA,Butte County,county,https://www.buttecounty.net/RSSFeed.aspx?ModID=76&CID=All-0,"Butte County, CA - Pages",False,50
+CA,Calimesa,city,https://www.calimesa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Calimesa, CA - Pages",False,50
+CA,Calipatria,city,https://www.calipatria.com/feed/,City of Calipatria,False,10
+CA,Ceres,city,https://www.ceres.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Ceres, CA - Pages",False,50
+CA,Chino,city,https://www.cityofchino.org/RSSFeed.aspx?ModID=76&CID=All-0,"Chino, CA - Pages",False,50
+CA,Chino Hills,city,https://www.chinohills.org/RSSFeed.aspx?ModID=76&CID=All-0,Chino Hills - Pages,False,50
+CA,Chula Vista,city,https://www.chulavistaca.gov/RSSFeed.aspx?ModID=76&CID=All-0,City of Chula Vista - Pages,False,50
+CA,Citrus Heights,city,https://www.citrusheights.net/RSSFeed.aspx?ModID=76&CID=All-0,"Citrus Heights, CA - Pages",False,50
+CA,City of Industry,city,https://www.cityofindustry.org/RSSFeed.aspx?ModID=76&CID=All-0,"City of Industry, CA - Pages",False,50
+CA,Clayton,city,https://www.claytonca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Clayton, CA - Pages",False,50
+CA,Clearlake,city,https://clearlake.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Clearlake, CA - Pages",False,50
+CA,Cloverdale,city,https://www.cloverdale.net/RSSFeed.aspx?ModID=76&CID=All-0,City of Cloverdale - Pages,False,50
+CA,Coalinga,city,https://www.coalinga.com/RSSFeed.aspx?ModID=76&CID=All-0,Coalinga CA - Pages,False,50
+CA,Colfax,city,https://colfax-ca.gov/feed/,City of Colfax,False,10
+CA,Colfax,city,https://colfax-ca.gov/comments/feed/,Comments for City of Colfax,False,0
+CA,Colton,city,https://www.coltonca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Colton, CA - Pages",False,50
+CA,Colusa,city,https://cityofcolusa.com/feed/,City of Colusa,False,10
+CA,Colusa,city,https://cityofcolusa.com/comments/feed/,Comments for City of Colusa,False,0
+CA,Colusa County,county,https://www.countyofcolusaca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Colusa County, CA - Pages",False,50
+CA,Concord,city,https://www.cityofconcord.org/RSSFeed.aspx?ModID=76&CID=All-0,"Concord, CA - Pages",False,50
+CA,Contra Costa County,county,https://www.contracosta.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Contra Costa County, CA - Pages",False,50
+CA,Cudahy,city,https://www.cityofcudahyca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Cudahy, CA - Pages",False,50
+CA,Daly City,city,https://www.dalycity.org/RSSFeed.aspx?ModID=76&CID=All-0,"Daly City, CA - Pages",False,50
+CA,Danville,town,https://www.danville.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Danville, CA - Pages",False,50
+CA,Del Mar,city,https://www.delmar.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Del Mar, CA - Pages",False,50
+CA,Delano,city,https://www.cityofdelano.org/RSSFeed.aspx?ModID=76&CID=All-0,Delano - Pages,False,50
+CA,Dinuba,city,https://www.dinuba.org/?format=feed&type=rss,"Dinuba - ""Together, a better community.""",False,9
+CA,Dinuba,city,https://www.dinuba.org/?format=feed&type=atom,"Dinuba - ""Together, a better community.""",False,9
+CA,Dorris,city,https://www.dorrisca.us/feed/,"City of Dorris, California",False,10
+CA,Dorris,city,https://www.dorrisca.us/comments/feed/,"Comments for City of Dorris, California",False,0
+CA,Dublin,city,https://www.dublin.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Dublin - Pages,False,50
+CA,El Centro,city,https://www.cityofelcentro.org/RSSFeed.aspx?ModID=76&CID=All-0,"El Centro, CA - Pages",False,50
+CA,El Cerrito,city,http://www.elcerrito.gov/RSSFeed.aspx?ModID=76&CID=All-0,"El Cerrito, CA - Pages",False,50
+CA,El Monte,city,https://www.ci.el-monte.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"El Monte, CA - Pages",False,50
+CA,Escalon,city,https://www.escalon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Escalon, CA - Pages",False,50
+CA,Escondido,city,https://www.escondido.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Escondido, CA - Pages",False,50
+CA,Eureka,city,https://www.eurekaca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Eureka, CA - Pages",False,50
+CA,Farmersville,city,https://www.cityoffarmersville-ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Farmersville, CA - Pages",False,50
+CA,Ferndale,city,https://ci.ferndale.ca.us/feed/,City of Ferndale,False,10
+CA,Ferndale,city,https://ci.ferndale.ca.us/comments/feed/,Comments for City of Ferndale,False,0
+CA,Fillmore,city,https://www.fillmoreca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Fillmore, CA - Pages",False,50
+CA,Firebaugh,city,https://firebaugh.org/feed/,The City of Firebaugh,False,1
+CA,Firebaugh,city,https://firebaugh.org/comments/feed/,Comments for The City of Firebaugh,False,0
+CA,Firebaugh,city,https://firebaugh.org/sample-page/feed/,Comments on: Welcome to The City of Firebaugh,False,0
+CA,Firebaugh,city,https://firebaugh.org/sample-page/rfp/feed/,Comments on: RFP,False,0
+CA,Fontana,city,https://www.fontanaca.gov/RSSFeed.aspx?ModID=76&CID=All-0,City of Fontana - Pages,False,50
+CA,Fountain Valley,city,https://www.fountainvalley.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Fountain Valley, CA - Pages",False,50
+CA,Fresno,city,https://www.fresno.gov/feed/,City of Fresno,False,10
+CA,Fresno,city,https://www.fresno.gov/comments/feed/,Comments for City of Fresno,False,2
+CA,Fresno,city,https://www.fresno.gov/sample-page/feed/,Comments on: Home Page,False,0
+CA,Gardena,city,https://cityofgardena.org/feed/,City of Gardena,False,10
+CA,Gardena,city,https://cityofgardena.org/comments/feed/,Comments for City of Gardena,False,0
+CA,Gilroy,city,https://www.cityofgilroy.org/RSSFeed.aspx?ModID=76&CID=All-0,"Gilroy, CA - Pages",False,50
+CA,Greenfield,city,https://www.greenfieldca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Greenfield, CA - Pages",False,50
+CA,Grover Beach,city,https://www.grover.org/RSSFeed.aspx?ModID=76&CID=All-0,City of Grover Beach - Pages,False,50
+CA,Guadalupe,city,https://cityofguadalupe.org/feed/,"The City of Guadalupe, California",False,4
+CA,Guadalupe,city,https://cityofguadalupe.org/comments/feed/,"Comments for The City of Guadalupe, California",False,0
+CA,Half Moon Bay,city,https://www.halfmoonbay.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Half Moon Bay, CA - Pages",False,50
+CA,Hanford,city,https://www.cityofhanfordca.com/RSSFeed.aspx?ModID=76&CID=All-0,"Hanford, CA - Pages",False,50
+CA,Healdsburg,city,https://healdsburg.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Healdsburg, CA - Pages",False,50
+CA,Hesperia,city,http://www.hesperiaca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Hesperia - Pages,False,50
+CA,Hidden Hills,city,https://hiddenhills.gov/feed/,Hidden Hills,False,10
+CA,Hidden Hills,city,https://hiddenhills.gov/comments/feed/,Comments for Hidden Hills,False,0
+CA,Hidden Hills,city,https://hiddenhills.gov/home/feed/,Comments on: Home,False,0
+CA,Highland,city,https://highlandca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Highland, CA - Pages",False,50
+CA,Hillsborough,town,https://www.hillsborough.net/RSSFeed.aspx?ModID=76&CID=All-0,"Hillsborough, CA - Pages",False,50
+CA,Holtville,city,https://www.holtville.ca.gov/feed/,City of Holtville,False,0
+CA,Humboldt County,county,https://humboldtgov.org/RSSFeed.aspx?ModID=76&CID=All-0,County of Humboldt - Pages,False,50
+CA,Huntington Park,city,https://hpca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Huntington Park - Pages,False,50
+CA,Imperial,city,https://www.imperial.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Imperial, CA - Pages",False,50
+CA,Imperial Beach,city,https://www.imperialbeachca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Imperial Beach, CA - Pages",False,50
+CA,Imperial County,county,https://imperialcounty.org/feed/,Imperial County,False,10
+CA,Imperial County,county,https://imperialcounty.org/comments/feed/,Comments for Imperial County,False,0
+CA,Imperial County,county,https://purchasing.imperialcounty.org/feed/,Imperial County Purchasing Department,True,1
+CA,Imperial County,county,https://purchasing.imperialcounty.org/comments/feed/,Comments for Imperial County Purchasing Department,False,1
+CA,Inglewood,city,https://www.cityofinglewood.org/RSSFeed.aspx?ModID=76&CID=All-0,"Inglewood, CA - Pages",False,50
+CA,Jurupa Valley,city,https://www.jurupavalley.org/RSSFeed.aspx?ModID=76&CID=All-0,"Jurupa Valley, CA - Pages",False,50
+CA,Kerman,city,https://www.cityofkerman.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Kerman, CA - Pages",False,50
+CA,King City,city,https://www.kingcity.com/RSSFeed.aspx?ModID=76&CID=All-0,"King, CA - Pages",False,50
+CA,Kingsburg,city,http://www.cityofkingsburg-ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Kingsburg, CA - Pages",False,50
+CA,La Cañada Flintridge,city,https://lcf.ca.gov/feed/,City of La Cañada Flintridge,False,10
+CA,La Cañada Flintridge,city,https://lcf.ca.gov/comments/feed/,Comments for City of La Cañada Flintridge,False,0
+CA,La Mesa,city,https://www.cityoflamesa.gov/RSSFeed.aspx?ModID=76&CID=All-0,La Mesa - Pages,False,50
+CA,La Palma,city,https://www.lapalmaca.gov/RSSFeed.aspx?ModID=76&CID=All-0,City of La Palma - Pages,False,50
+CA,La Puente,city,https://lapuente.org/feed/,City of La Puente,False,10
+CA,La Puente,city,https://lapuente.org/comments/feed/,Comments for City of La Puente,False,0
+CA,La Verne,city,https://www.laverneca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"La Verne, CA - Pages",False,50
+CA,Laguna Niguel,city,https://www.cityoflagunaniguel.org/RSSFeed.aspx?ModID=76&CID=All-0,Laguna Niguel - Pages,False,50
+CA,Laguna Woods,city,https://www.lagunawoods.gov/homepage/feed/,Comments on: Homepage,False,0
+CA,Lake County,county,https://www.lakecountyca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Lake County, CA - Pages",False,50
+CA,Lake Elsinore,city,https://www.lake-elsinore.org/RSSFeed.aspx?ModID=76&CID=All-0,"Lake Elsinore, CA - Pages",False,50
+CA,Larkspur,city,http://www.larkspur.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Larkspur, CA - Pages",False,50
+CA,Lemoore,city,https://www.lemoore.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Lemoore, CA - Pages",False,50
+CA,Lindsay,city,https://www.lindsay.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Lindsay, CA - Pages",False,50
+CA,Lodi,city,https://www.lodi.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Lodi, CA - Pages",False,50
+CA,Lomita,city,https://lomitacity.com/feed/,City of Lomita,False,10
+CA,Lomita,city,https://lomitacity.com/comments/feed/,Comments for City of Lomita,False,0
+CA,Los Alamitos,city,https://cityoflosalamitos.org/RSSFeed.aspx?ModID=76&CID=All-0,"Los Alamitos, CA - Pages",False,50
+CA,Los Altos,city,https://www.losaltosca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Los Altos, CA - Pages",False,50
+CA,Los Altos Hills,town,http://www.losaltoshills.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Los Altos Hills, CA - Pages",False,50
+CA,Los Angeles County,county,https://lacounty.gov/feed/,COUNTY OF LOS ANGELES,False,10
+CA,Los Angeles County,county,https://lacounty.gov/comments/feed/,Comments for COUNTY OF LOS ANGELES,False,0
+CA,Los Banos,city,https://losbanos.org/feed/,City of Los Banos,False,21
+CA,Los Banos,city,https://losbanos.org/category/bids-rfps-and-rfqs/feed/,"Bids, RFP’s and RFQ’s – City of Los Banos",True,21
+CA,Los Gatos,town,https://www.losgatosca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Los Gatos - Pages,False,50
+CA,Malibu,city,https://www.malibucity.org/RSSFeed.aspx?ModID=76&CID=All-0,"Malibu, CA - Pages",False,50
+CA,Mammoth Lakes,town,https://www.townofmammothlakes.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Town of Mammoth Lakes - Pages,False,50
+CA,Manteca,city,https://www.manteca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Manteca, CA - Pages",False,50
+CA,Mariposa County,county,https://www.mariposacounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,Mariposa County - Pages,False,50
+CA,Maywood,city,https://www.cityofmaywood.com/RSSFeed.aspx?ModID=76&CID=All-0,"Maywood, CA - Pages",False,50
+CA,Menifee,city,https://www.menifee.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Menifee, CA - Pages",False,50
+CA,Merced County,county,https://www.countyofmerced.com/RSSFeed.aspx?ModID=76&CID=All-0,"Merced County, CA - Pages",False,50
+CA,Mill Valley,city,https://www.cityofmillvalley.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Mill Valley, CA - Pages",False,50
+CA,Millbrae,city,https://www.ci.millbrae.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Millbrae, CA - Pages",False,50
+CA,Milpitas,city,https://www.milpitas.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Milpitas, CA - Pages",False,50
+CA,Modesto,city,https://www.modestogov.com/RSSFeed.aspx?ModID=76&CID=All-0,"Modesto, CA - Pages",False,50
+CA,Modoc County,county,https://www.countyofmodoc.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Modoc County, CA - Pages",False,50
+CA,Mono County,county,https://monocounty.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Mono County, CA  - Pages",False,50
+CA,Monte Sereno,city,https://www.montesereno.org/RSSFeed.aspx?ModID=76&CID=All-0,"Monte Sereno, CA - Pages",False,50
+CA,Monterey Park,city,http://www.montereypark.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Monterey Park, CA - Pages",False,50
+CA,Moorpark,city,http://www.moorparkca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Moorpark, CA - Pages",False,50
+CA,Moraga,town,https://www.moraga.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Moraga, CA - Pages",False,50
+CA,Morgan Hill,city,https://www.morganhill.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Morgan Hill - Pages,False,50
+CA,Morro Bay,city,https://www.morrobayca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Morro Bay - Pages,False,50
+CA,Mountain House,city,https://www.mountainhouseca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Mountain House, CA - Pages",False,50
+CA,Murrieta,city,https://www.murrietaca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Murrieta, CA - Pages",False,50
+CA,Napa,city,http://www.cityofnapa.org/RSSFeed.aspx?ModID=76&CID=All-0,"Napa, CA - Pages",False,50
+CA,Napa County,county,https://www.napacounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Napa County, CA - Pages",False,50
+CA,Needles,city,https://cityofneedles.com/feed/,City Of Needles,False,9
+CA,Needles,city,https://cityofneedles.com/comments/feed/,Comments for City Of Needles,False,0
+CA,Nevada County,county,https://www.nevadacountyca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Nevada County, CA - Pages",False,50
+CA,Newman,city,https://cityofnewman.gov/feed/,"City of Newman, California",False,10
+CA,Newman,city,https://cityofnewman.gov/comments/feed/,"Comments for City of Newman, California",False,0
+CA,Newman,city,https://cityofnewman.gov/sample-page/feed/,Comments on: Home,False,0
+CA,Oakdale,city,https://www.oakdalegov.com/blog-feed.xml,City of Oakdale,False,2
+CA,Oakley,city,https://www.oakleyca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Oakley, CA - Pages",False,50
+CA,Orange Cove,city,https://cityoforangecove.com/feed/,OrangeCove | Official City Website,False,4
+CA,Orange Cove,city,https://cityoforangecove.com/rfp/feed/,RFPs | OrangeCove,True,5
+CA,Orinda,city,https://www.cityoforinda.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Orinda, CA - Pages",False,50
+CA,Orland,city,https://www.cityoforland.com/feed/,City of Orland,False,0
+CA,Orland,city,https://www.cityoforland.com/comments/feed/,Comments for City of Orland,False,0
+CA,Oroville,city,https://www.orovilleca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Oroville, CA - Pages",False,50
+CA,Oxnard,city,https://www.oxnard.gov/feed,City of Oxnard,False,0
+CA,Oxnard,city,https://www.oxnard.gov/comments/feed,Comments for City of Oxnard,False,0
+CA,Palmdale,city,https://www.cityofpalmdaleca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Palmdale, CA - Pages",False,50
+CA,Paramount,city,https://www.paramountcity.gov/feed/,City of Paramount,False,10
+CA,Paramount,city,https://www.paramountcity.gov/comments/feed/,Comments for City of Paramount,False,0
+CA,Parlier,city,https://www.parlier.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Parlier, CA - Pages",False,50
+CA,Pasadena,city,https://www.cityofpasadena.net/feed/,City of Pasadena,False,5
+CA,Paso Robles,city,https://www.prcity.com/RSSFeed.aspx?ModID=76&CID=All-0,"Paso Robles, CA - Pages",False,50
+CA,Patterson,city,https://www.pattersonca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Patterson, CA - Pages",False,50
+CA,Piedmont,city,https://www.ci.piedmont.ca.us/syndication/rss.aspx?serverid=13659739&userid=5&feed=datasummary&key=IPApQ0yWWCYjyCoOhYuyxOsmO0dRVrp%2f3MJsorWh0eTg5QyFBi5PiIMWUGNUkoOFzhXDyRfWVf4SF9JzkIUGHwpweoo%3d&target_object_id=15792047&portal_id=13659823&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,News & Events News Summary,False,8
+CA,Pinole,city,https://www.pinole.gov/feed/,Welcome to the City of Pinole,False,10
+CA,Pinole,city,https://www.pinole.gov/comments/feed/,Comments for Welcome to the City of Pinole,False,0
+CA,Pismo Beach,city,http://www.pismobeach.org/RSSFeed.aspx?ModID=76&CID=All-0,Pismo Beach - Pages,False,50
+CA,Placentia,city,https://www.placentia.org/RSSFeed.aspx?ModID=76&CID=All-0,City of Placentia - Pages,False,50
+CA,Placer County,county,https://www.placer.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Placer County, CA - Pages",False,50
+CA,Pleasant Hill,city,https://www.phillca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Pleasant Hill - Pages,False,50
+CA,Plumas County,county,https://www.plumascounty.us/RSSFeed.aspx?ModID=76&CID=All-0,Plumas County - Pages,False,50
+CA,Point Arena,city,https://pointarena.ca.gov/feed/,Middle Mile Construction Sept. 8 to 24 | City of Point Arena,False,10
+CA,Point Arena,city,https://pointarena.ca.gov/comments/feed/,Comments for City of Point Arena,False,0
+CA,Port Hueneme,city,https://www.ci.port-hueneme.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Port Hueneme, CA - Pages",False,50
+CA,Poway,city,https://poway.org/RSSFeed.aspx?ModID=76&CID=All-0,"Poway, CA - Pages",False,50
+CA,Q988721,city,https://www.campbellca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Campbell, CA - Pages",False,50
+CA,Rancho Palos Verdes,city,https://www.rpvca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Rancho Palos Verdes, CA - Pages",False,50
+CA,Rancho Santa Margarita,city,http://www.cityofrsm.org/RSSFeed.aspx?ModID=76&CID=All-0,"Rancho Santa Margarita, CA - Pages",False,50
+CA,Redlands,city,https://www.redlands.gov/feed/,City of Redlands,False,10
+CA,Redlands,city,https://www.redlands.gov/comments/feed/,Comments for City of Redlands,False,0
+CA,Redlands,city,https://www.redlands.gov/purchasing-vendor-resources/feed/,Comments on: Purchasing & Vendor Resources,False,0
+CA,Rialto,city,https://www.rialtoca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Rialto, CA - Pages",False,50
+CA,Richmond,city,https://www.ci.richmond.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,Richmond - Pages,False,50
+CA,Ridgecrest,city,https://www.ridgecrest-ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Ridgecrest, CA - Pages",False,50
+CA,Rio Dell,city,https://www.riodellcity.com/feed/,Rio Dell City,False,10
+CA,Rio Dell,city,https://www.riodellcity.com/comments/feed/,Comments for Rio Dell City,False,0
+CA,Ripon,city,https://www.cityofripon.org/RSSFeed.aspx?ModID=76&CID=All-0,"Ripon, CA - Pages",False,50
+CA,Riverbank,city,https://www.riverbank.org/RSSFeed.aspx?ModID=76&CID=All-0,"Riverbank, CA - Pages",False,50
+CA,Rohnert Park,city,https://www.rpcity.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Rohnert Park, CA - Pages",False,50
+CA,San Anselmo,town,https://www.sananselmo.gov/RSSFeed.aspx?ModID=76&CID=All-0,San Anselmo - Pages,False,50
+CA,San Bernardino,city,https://www.sanbernardino.gov/RSSFeed.aspx?ModID=76&CID=All-0,"San Bernardino, CA - Pages",False,50
+CA,San Bernardino County,county,https://main.sbcounty.gov/feed/,Welcome to San Bernardino County,False,10
+CA,San Bernardino County,county,https://main.sbcounty.gov/comments/feed/,Comments for Welcome to San Bernardino County,False,10
+CA,San Bruno,city,https://www.sanbruno.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"San Bruno, CA - Pages",False,50
+CA,San Diego County,county,https://www.sandiegocounty.gov/feed/,County of San Diego,False,0
+CA,San Gabriel,city,https://www.sangabrielcity.com/RSSFeed.aspx?ModID=76&CID=All-0,"San Gabriel, CA - Pages",False,50
+CA,San Jacinto,city,https://www.sanjacintoca.gov/syndication/rss.aspx?serverid=10384345&userid=5&feed=datasummary&key=L8zANFKoiFb8XTFnRcnCqBKIukyBGcj6Yc5F0xI1%2bli%2bCWSIuhRJQO0mYwxXnozXCiwbjtUJLlTUyztGu6tjhPw5r5g%3d&target_object_id=10384445&portal_id=10384430&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,What's New News Summary,False,8
+CA,San Joaquin,city,https://cityofsanjoaquin.org/feed/,City of San Joaquin,False,0
+CA,San Joaquin,city,https://cityofsanjoaquin.org/comments/feed/,Comments for City of San Joaquin,False,0
+CA,San Leandro,city,https://www.sanleandro.org/RSSFeed.aspx?ModID=76&CID=All-0,"San Leandro, CA - Pages",False,50
+CA,San Mateo,city,https://www.cityofsanmateo.org/RSSFeed.aspx?ModID=76&CID=All-0,San Mateo - Pages,False,50
+CA,San Pablo,city,https://www.sanpabloca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"San Pablo, CA - Pages",False,50
+CA,Sand City,city,https://sandcity.org/feed/,City of Sand City,False,0
+CA,Sand City,city,https://sandcity.org/comments/feed/,Comments for City of Sand City,False,0
+CA,Sanger,city,http://www.ci.sanger.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Sanger, CA - Pages",False,50
+CA,Santa Clarita,city,https://santaclarita.gov/feed/,City of Santa Clarita,False,8
+CA,Santa Clarita,city,https://santaclarita.gov/comments/feed/,Comments for City of Santa Clarita,False,0
+CA,Santa Rosa,city,https://www.srcity.org/RSSFeed.aspx?ModID=76&CID=All-0,"Santa Rosa, CA - Pages",False,50
+CA,Saratoga,city,https://www.saratoga.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Saratoga, CA - Pages",False,50
+CA,Scotts Valley,city,https://www.scottsvalley.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Scotts Valley, CA - Pages",False,50
+CA,Seal Beach,city,https://sealbeachca.gov/feed/,City of Seal Beach,False,10
+CA,Seal Beach,city,https://sealbeachca.gov/comments/feed/,Comments for City of Seal Beach,False,0
+CA,Seaside,city,https://www.ci.seaside.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Seaside, CA - Pages",False,50
+CA,Shafter,city,https://www.shafterca.gov/RSSFeed.aspx?ModID=76&CID=All-0,Shafter - Pages,False,50
+CA,Sierra County,county,https://www.sierracounty.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Sierra County, CA - Pages",False,50
+CA,Signal Hill,city,https://www.cityofsignalhill.org/RSSFeed.aspx?ModID=76&CID=All-0,Signal Hill - Pages,False,50
+CA,Solvang,city,https://www.cityofsolvang.com/RSSFeed.aspx?ModID=76&CID=All-0,Solvang CA - Pages,False,50
+CA,Sonora,city,http://sonoraca.com/feed/,City of Sonora,False,10
+CA,South El Monte,city,https://www.cityofsouthelmonte.org/RSSFeed.aspx?ModID=76&CID=All-0,"South El Monte, CA - Pages",False,50
+CA,South Lake Tahoe,city,https://www.cityofslt.gov/RSSFeed.aspx?ModID=76&CID=All-0,"South Lake Tahoe, CA - Pages",False,50
+CA,Susanville,city,https://www.cityofsusanville.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Susanville, CA - Pages",False,50
+CA,Tehachapi,city,https://www.liveuptehachapi.com/RSSFeed.aspx?ModID=76&CID=All-0,Tehachapi - Pages,False,50
+CA,Tehama County,county,https://www.tehama.gov/feed/,Tehama County,False,0
+CA,Tehama County,county,https://www.tehama.gov/comments/feed/,Comments for Tehama County,False,0
+CA,Temple City,city,https://www.templecityca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Temple City, CA - Pages",False,50
+CA,Tiburon,town,http://www.townoftiburon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Tiburon, CA - Pages",False,50
+CA,Trinidad,city,https://www.trinidad.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Trinidad, CA - Pages",False,50
+CA,Trinity County,county,https://www.trinitycounty.org/RSSFeed.aspx?ModID=76&CID=All-0,"Trinity County, CA - Pages",False,50
+CA,Truckee,town,https://www.townoftruckee.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Truckee, CA - Pages",False,50
+CA,Tustin,city,https://www.tustinca.org/RSSFeed.aspx?ModID=76&CID=All-0,"Tustin, CA - Pages",False,50
+CA,Ukiah,city,https://cityofukiah.com/feed/,"City of Ukiah, CA",False,10
+CA,Union City,city,https://www.unioncityca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Union City, CA - Pages",False,50
+CA,Visalia,city,https://www.visalia.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Visalia, CA - Pages",False,50
+CA,Wasco,city,https://www.cityofwasco.org/RSSFeed.aspx?ModID=76&CID=All-0,"Wasco, CA - Pages",False,50
+CA,Waterford,city,https://cityofwaterford.org/feed/,City of Waterford,False,2
+CA,Waterford,city,https://cityofwaterford.org/comments/feed/,Comments for City of Waterford,False,0
+CA,West Covina,city,https://www.westcovina.gov/RSSFeed.aspx?ModID=76&CID=All-0,"West Covina, CA - Pages",False,50
+CA,Westlake Village,city,http://www.wlv.org/RSSFeed.aspx?ModID=76&CID=All-0,"Westlake Village, CA - Pages",False,50
+CA,Westmorland,city,https://www.cityofwestmorland.net/feed/,City of Westmorland,False,10
+CA,Wheatland,city,https://www.wheatland.ca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Wheatland, CA  - Pages",False,50
+CA,Wildomar,city,https://www.wildomar.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Wildomar, CA - Pages",False,50
+CA,Willows,city,https://cityofwillows.org/feed/,City of Willows,False,5
+CA,Willows,city,https://cityofwillows.org/comments/feed/,Comments for City of Willows,False,0
+CA,Winters,city,https://www.cityofwinters.org/RSSFeed.aspx?ModID=76&CID=All-0,"Winters, CA - Pages",False,50
+CA,Woodlake,city,https://cityofwoodlake.com/feed/,City of Woodlake,False,1
+CA,Woodlake,city,https://cityofwoodlake.com/comments/feed/,Comments for City of Woodlake,False,0
+CA,Woodland,city,https://www.cityofwoodland.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Woodland, CA - Pages",False,50
+CA,Woodside,town,https://www.woodsideca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Woodside, CA - Pages",False,50
+CA,Yorba Linda,city,https://www.yorbalindaca.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Yorba Linda, CA - Pages",False,50
+CA,Yountville,town,https://www.townofyountville.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Yountville, CA - Pages",False,50
+CA,Yreka,city,https://ci.yreka.ca.us/RSSFeed.aspx?ModID=76&CID=All-0,"Yreka, CA - Pages",False,50
+CA,Yucaipa,city,https://yucaipa.gov/feed/,City of Yucaipa,False,1
+CA,Yucaipa,city,https://yucaipa.gov/comments/feed/,Comments for City of Yucaipa,False,0
+CO,Arvada,city,https://www.arvadaco.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Arvada, CO - Pages",False,50
+CO,Aurora,city,https://www.auroragov.org/syndication/rss.aspx?serverid=1881137&userid=5&feed=datasummary&key=IB5%2b8d5a9aIIRAF1JPpw65oo4r5PjLDY%2fL5swqpVjiI9uLJYCEt2GKb6sH4lIBLrOLofN7y5DeO%2bjdMn9k1d7JGkvnw%3d&target_object_id=16263961&portal_id=16242704&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,What's New News Summary,False,8
+CO,Aurora,city,https://www.auroragov.org/syndication/rss.aspx?serverid=1881137&userid=5&feed=datasummary&key=XRfsIgrpGDuWhpoP7wa6fS2OSB14jj6amylcdJDBWNikZ4fUxqox1NO9STiSk0frTiqOZxnEjPb5TgdJS%2fj9uCBViYA%3d&target_object_id=16263961&portal_id=16242704&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,What's New News Summary,False,8
+CO,Pueblo,city,https://www.pueblo.us/RSSFeed.aspx?ModID=76&CID=All-0,"Pueblo, CO - Pages",False,50
+CO,Westminster,city,https://www.westminsterco.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Westminster, CO - Pages",False,50
+FL,Hialeah,city,http://www.hialeahfl.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Hialeah, FL - Pages",False,50
+FL,Hollywood,city,http://www.hollywoodfl.org/RSSFeed.aspx?ModID=76&CID=All-0,"Hollywood, FL - Pages",False,50
+FL,Miami Gardens,city,https://www.miamigardens-fl.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Miami Gardens, FL - Pages",False,50
+FL,Pembroke Pines,city,https://www.ppines.com/RSSFeed.aspx?ModID=76&CID=All-0,"Pembroke Pines, FL - Pages",False,50
+GA,Athens,city,https://www.accgov.com/RSSFeed.aspx?ModID=76&CID=All-0,"Athens-Clarke County, GA - Pages",False,50
+GA,Augusta,city,https://www.augustaga.gov/RSSFeed.aspx?ModID=76&CID=All-0,Augusta - Pages,False,50
+IA,Cedar Rapids,city,http://www.cedar-rapids.org/rss.xml,"City of Cedar Rapids, Iowa",False,25
+IA,Cedar Rapids,city,http://www.cedar-rapids.org/blog.xml,Cedar Rapids | Official City Blog,False,74
+IA,Davenport,city,https://www.davenportiowa.com/syndication/rss.aspx?serverid=6481372&userid=5&feed=datasummary&key=MDrC7v3v%2fJ2kcDVXkr1eG26SaEV2TKCbDOHtanN0dOEKEp2Ay1ZruN4Gf6TP1YjmraaeRliiOtZrSIWx28m3bItuQi4%3d&target_object_id=11707195&portal_id=6481456&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,What's New News Summary,False,16
+ID,American Falls,city,https://americanfallsid.gov/feed/,americanfallsid.gov,False,1
+ID,American Falls,city,https://americanfallsid.gov/comments/feed/,Comments for americanfallsid.gov,False,1
+ID,Bannock County,county,https://www.bannockcounty.gov/feed/,Bannock County,False,10
+ID,Bannock County,county,https://www.bannockcounty.gov/comments/feed/,Comments for Bannock County,False,0
+ID,Bellevue,city,https://bellevueidaho.gov/feed/,"City of Bellevue, Idaho",False,10
+ID,Bellevue,city,https://bellevueidaho.gov/comments/feed/,"Comments for City of Bellevue, Idaho",False,0
+ID,Bellevue,city,https://bellevueidaho.gov/bids-and-rfps/feed/,Comments on: Bids & RFPs,False,0
+ID,Blackfoot,city,https://www.cityofblackfoot.org/RSSFeed.aspx?ModID=76&CID=All-0,"Blackfoot, ID - Pages",False,50
+ID,Blaine County,county,https://www.blainecountyid.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Blaine County, ID - Pages",False,50
+ID,Boundary County,county,https://boundarycountyid.org/feed/,Boundary County,False,10
+ID,Burley,city,https://burleyidaho.org/RSSFeed.aspx?ModID=76&CID=All-0,"Burley, ID - Pages",False,50
+ID,Butte County,county,https://buttecountyid.us/feed/,Butte County Idaho,False,0
+ID,Butte County,county,https://buttecountyid.us/comments/feed/,Comments for Butte County Idaho,False,0
+ID,Butte County,county,https://buttecountyid.us/home/feed/,Comments on: Home,False,0
+ID,Camas County,county,https://camascounty.id.gov/feed/,"Camas County, Idaho",False,10
+ID,Camas County,county,https://camascounty.id.gov/comments/feed/,"Comments for Camas County, Idaho",False,0
+ID,Cambridge,city,https://www.cambridge.id.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Cambridge, ID - Pages",False,50
+ID,Canyon County,county,https://www.canyoncounty.id.gov/feed/,Canyon County,False,10
+ID,Canyon County,county,https://www.canyoncounty.id.gov/comments/feed/,Comments for Canyon County,False,2
+ID,Cascade,city,https://cascadeid.us/feed/,City of Cascade,False,3
+ID,Cascade,city,https://cascadeid.us/comments/feed/,Comments for City of Cascade,False,0
+ID,Chubbuck,city,https://cityofchubbuck.us/feed/,City of Chubbuck,False,10
+ID,Chubbuck,city,https://cityofchubbuck.us/comments/feed/,Comments for City of Chubbuck,False,6
+ID,Clark County,county,https://www.clark-co.id.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Clark County, ID - Pages",False,50
+ID,Coeur d'Alene,city,https://www.cdaid.org/blog/rss/,RSS Feed,False,10
+ID,Donnelly,city,https://cityofdonnelly.org/feed/,"City of Donnelly, Idaho",False,0
+ID,Donnelly,city,https://cityofdonnelly.org/comments/feed/,"Comments for City of Donnelly, Idaho",False,0
+ID,Donnelly,city,https://cityofdonnelly.org/home/feed/,Comments on: Home,False,0
+ID,Eagle,city,https://www.cityofeagle.org/RSSFeed.aspx?ModID=76&CID=All-0,"Eagle, ID - Pages",False,50
+ID,Elmore County,county,https://elmorecounty.org/feed/,"Elmore County, Idaho",False,10
+ID,Elmore County,county,https://elmorecounty.org/comments/feed/,"Comments for Elmore County, Idaho",False,0
+ID,Emmett,city,https://www.cityofemmett.org/blog-feed.xml,City of Emmett,False,20
+ID,Fernan Lake Village,city,http://www.fernanvillage.org/?feed=rss2,Fernan Lake Village,False,10
+ID,Fernan Lake Village,city,http://www.fernanvillage.org/?feed=comments-rss2,Comments for Fernan Lake Village,False,0
+ID,Fernan Lake Village,city,http://www.fernanvillage.org/?feed=rss,Fernan Lake Village,False,10
+ID,Fremont County,county,https://www.fremontcountyid.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Fremont County, ID - Pages",False,50
+ID,Genesee,city,https://cityofgenesee.com/feed/,City of Genesee,False,7
+ID,Genesee,city,https://cityofgenesee.com/comments/feed/,Comments for City of Genesee,False,0
+ID,Glenns Ferry,city,https://www.glennsferryidaho.org/feed/,Elmore County Fairgrounds | Glenns Ferry Idaho,False,10
+ID,Glenns Ferry,city,https://www.glennsferryidaho.org/comments/feed/,Comments for Glenns Ferry Idaho,False,0
+ID,Gooding County,county,http://www.goodingcounty.org/RSSFeed.aspx?ModID=76&CID=All-0,"Gooding County, ID - Pages",False,50
+ID,Grangeville,city,https://grangeville.us/feed/,City of Grangeville Idaho,False,10
+ID,Grangeville,city,https://grangeville.us/comments/feed/,Comments for City of Grangeville Idaho,False,0
+ID,Hailey,city,https://haileycityhall.org/feed/,"City of Hailey, ID",False,10
+ID,Hailey,city,https://haileycityhall.org/comments/feed/,"Comments for City of Hailey, ID",False,0
+ID,Hauser,city,https://tiktocoins.info/feed/,GO88,False,10
+ID,Hauser,city,https://tiktocoins.info/comments/feed/,Bình luận cho GO88,False,0
+ID,Idaho County,county,https://idahocounty.org/planb/feed/,Official Idaho County Site,False,10
+ID,Idaho County,county,https://idahocounty.org/planb/comments/feed/,Comments for Official Idaho County Site,False,0
+ID,Idaho Falls,city,https://www.idahofallsidaho.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Idaho Falls, ID - Pages",False,50
+ID,Inkom,city,https://inkomcity.org/feed/,Inkom City Website,False,3
+ID,Inkom,city,https://inkomcity.org/comments/feed/,Comments for Inkom City Website,False,0
+ID,Jefferson County,county,https://www.jcgov.us/RSSFeed.aspx?ModID=76&CID=All-0,"Jefferson County, ID - Pages",False,50
+ID,Jerome,city,https://www.ci.jerome.id.us/RSSFeed.aspx?ModID=76&CID=All-0,"Jerome, ID - Pages",False,50
+ID,Jerome County,county,http://www.jeromecountyid.us/RSSFeed.aspx?ModID=76&CID=All-0,"Jerome County, ID - Pages",False,50
+ID,Kamiah,city,https://www.kamiahchamber.com/feed/,Visit Us in North Central Idaho | Kamiah Chamber of Commerce,False,0
+ID,Kamiah,city,https://www.kamiahchamber.com/comments/feed/,Comments for Visit Us in North Central Idaho | Kamiah Chamber of Commerce,False,0
+ID,Ketchum,city,https://ketchumidaho.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Ketchum, ID - Pages",False,50
+ID,Kimberly,city,http://www.cityofkimberly.org/RSSFeed.aspx?ModID=76&CID=All-0,City of Kimberly - Pages,False,50
+ID,Kooskia,city,https://www.kooskia.com/feed/,The Greater Kooskia Chamber of Commerce,False,5
+ID,Kooskia,city,https://www.kooskia.com/comments/feed/,Comments for The Greater Kooskia Chamber of Commerce,False,0
+ID,Kootenai County,county,https://www.kcgov.us/RSSFeed.aspx?ModID=76&CID=All-0,"Kootenai County, ID - Pages",False,50
+ID,Lewiston,city,https://www.cityoflewiston.org/RSSFeed.aspx?ModID=76&CID=All-0,"Lewiston, ID - Pages",False,50
+ID,McCall,city,https://www.mccall.id.us/RSSFeed.aspx?ModID=76&CID=All-0,"McCall, ID - Pages",False,50
+ID,Melba,city,https://cityofmelba.org/feed/,cityofmelba.org,False,1
+ID,Melba,city,https://cityofmelba.org/comments/feed/,Comments for cityofmelba.org,False,0
+ID,Minidoka County,county,https://www.minidoka.id.us/RSSFeed.aspx?ModID=76&CID=All-0,"Minidoka County, ID - Pages",False,50
+ID,Montpelier,city,https://montpelier.id.gov/feed/,City of Montpelier,False,3
+ID,Montpelier,city,https://montpelier.id.gov/comments/feed/,Comments for City of Montpelier,False,0
+ID,Mountain Home,city,https://www.mountain-home.us/RSSFeed.aspx?ModID=76&CID=All-0,"Mountain Home, ID - Pages",False,50
+ID,Nampa,city,https://www.cityofnampa.us/RSSFeed.aspx?ModID=58&CID=Public-Works-Projects-and-Events-30,"Nampa, ID - Calendar - Public Works Projects and Events",False,0
+ID,Nampa,city,https://www.cityofnampa.us/RSSFeed.aspx?ModID=76&CID=All-0,"Nampa, ID - Pages",False,50
+ID,Orofino,city,https://cityoforofino.org/feed/,Official Website Of The City Of Orofino Idaho,False,10
+ID,Orofino,city,https://cityoforofino.org/comments/feed/,Comments for Official Website Of The City Of Orofino Idaho,False,0
+ID,Owyhee County,county,https://owyheecounty.net/feed/,Owyhee County Idaho,False,10
+ID,Owyhee County,county,https://owyheecounty.net/comments/feed/,Comments for Owyhee County Idaho,False,0
+ID,Payette County,county,http://www.payettecounty.org/?format=feed&type=rss,Home,False,1
+ID,Payette County,county,http://www.payettecounty.org/?format=feed&type=atom,Home,False,1
+ID,Pocatello,city,https://pocatello.gov/RSSFeed.aspx?ModID=76&CID=All-0,City of Pocatello - Pages,False,50
+ID,Ponderay,city,https://cityofponderay.org/feed/,City of Ponderay,False,5
+ID,Ponderay,city,https://cityofponderay.org/feed/atom/,City of Ponderay,False,5
+ID,Ponderay,city,https://cityofponderay.org/comments/feed/,Comments for City of Ponderay,False,0
+ID,Riggins,city,https://rigginsidaho.com/feed/,Salmon River Chamber of Commerce,False,3
+ID,Riggins,city,https://rigginsidaho.com/comments/feed/,Comments for Salmon River Chamber of Commerce,False,0
+ID,Sugar City,city,https://sugarcityidaho.gov/feed/,"Sugar City, Idaho",False,10
+ID,Sugar City,city,https://sugarcityidaho.gov/comments/feed/,"Comments for Sugar City, Idaho",False,0
+ID,Swan Valley,city,https://www.cityofswanvalley.com/feed/,City of Swan Valley,False,10
+ID,Swan Valley,city,https://www.cityofswanvalley.com/comments/feed/,Comments for City of Swan Valley,False,0
+ID,Twin Falls,city,https://www.tfid.org/RSSFeed.aspx?ModID=76&CID=All-0,"Twin Falls, ID - Pages",False,50
+ID,Twin Falls County,county,https://twinfallscounty.org/feed/,Twin Falls County,False,3
+ID,Washington County,county,https://www.co.washington.id.us/RSSFeed.aspx?ModID=76&CID=All-0,"Washington County, ID - Pages",False,50
+ID,Weippe,city,https://www.weippe.com/feed/,"Weippe, Idaho",False,1
+ID,Weippe,city,https://www.weippe.com/comments/feed/,"Comments for Weippe, Idaho",False,0
+IL,Elgin,city,https://elginil.gov/RSSFeed.aspx?ModID=76&CID=All-0,Elgin - Pages,False,50
+IL,Naperville,city,https://www.naperville.il.us/RSSFeed.aspx?ModID=76&CID=All-0,"Naperville, IL - Pages",False,50
+IL,Peoria,city,https://www.peoriagov.org/RSSFeed.aspx?ModID=76&CID=All-0,"Peoria, IL - Pages",False,50
+IL,Rockford,city,https://rockfordil.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Rockford, IL - Pages",False,50
+IN,Carmel,city,https://www.carmel.in.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Carmel, IN - Pages",False,50
+IN,Fishers,city,https://fishersin.gov/feed/,City of Fishers,False,10
+IN,Fishers,city,https://fishersin.gov/comments/feed/,Comments for City of Fishers,False,0
+IN,South Bend,city,https://southbendin.gov/feed/,"South Bend, Indiana",False,10
+IN,South Bend,city,https://southbendin.gov/comments/feed/,"Comments for South Bend, Indiana",False,0
+KS,Wichita,city,https://www.wichita.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Wichita, KS  - Pages",False,50
+LA,Baton Rouge,city,https://www.brla.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Baton Rouge, LA - Pages",False,50
+LA,Shreveport,city,https://www.shreveportla.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Shreveport, LA - Pages",False,50
+MA,Lowell,city,https://www.lowellma.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Lowell, MA - Pages",False,50
+MI,Sterling Heights,city,https://www.sterlingheights.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Sterling Heights, MI - Pages",False,50
+MO,Springfield,city,https://www.springfieldmo.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Springfield, MO - Pages",False,50
+MO,St. Louis,city,https://greaterstlinc.com/feed/,"Greater St. Louis, Inc.",False,10
+MO,St. Louis,city,https://greaterstlinc.com/comments/feed/,"Comments for Greater St. Louis, Inc.",False,0
+MS,Jackson,city,https://jacksonms.gov/feed/,City of Jackson,False,0
+MS,Jackson,city,https://jacksonms.gov/comments/feed/,Comments for City of Jackson,False,0
+MT,Billings,city,https://www.billingsmt.gov/RSSFeed.aspx?ModID=76&CID=All-0,Billings - Pages,False,50
+NC,Durham,city,https://www.durhamnc.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Durham, NC - Pages",False,50
+NC,High Point,city,https://www.highpointnc.gov/RSSFeed.aspx?ModID=76&CID=All-0,"High Point, NC - Pages",False,50
+NC,Winston-Salem,city,https://www.cityofws.org/RSSFeed.aspx?ModID=76&CID=All-0,"Winston-Salem, NC - Pages",False,50
+ND,Fargo,city,https://fargond.gov/news-rss,City News Room,False,1672
+NJ,Elizabeth,city,https://www.elizabethnj.org/RSSFeed.aspx?ModID=76&CID=All-0,"Elizabeth, NJ - Pages",False,50
+NJ,Jersey City,city,https://www.jerseycitynj.gov/syndication/rss.aspx?serverid=6189660&userid=5&feed=datasummary&key=aqZwImcwH9IifiMJm2hQ0%2fULLx1XwWzE%2fsoTjihDRQilaZOrt9J0SRGCzpMIu5RtUOKwPXEjdxyJB%2fv1Vjr%2fyNeV1y0%3d&target_object_id=6189754&portal_id=6189744&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,News News Summary,False,8
+NJ,Newark,city,https://www.newarknj.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Newark, NJ - Pages",False,50
+NM,Rio Rancho,city,https://www.rrnm.gov/RSSFeed.aspx?ModID=76&CID=All-0,Rio Rancho - Pages,False,50
+NY,Babylon,town,https://www.townofbabylonny.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Babylon, NY - Pages",False,50
+NY,Brookhaven,town,https://www.brookhavenny.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Brookhaven, NY - Pages",False,50
+NY,Buffalo,city,https://www.buffalony.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Buffalo, NY - Pages",False,50
+NY,Hempstead,town,https://hempsteadny.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Hempstead Town, NY - Pages",False,50
+NY,Oyster Bay,town,https://oysterbaytown.com/feed/,Town of Oyster Bay,False,10
+NY,Oyster Bay,town,https://oysterbaytown.com/comments/feed/,Comments for Town of Oyster Bay,False,0
+NY,Smithtown,town,https://www.smithtownny.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Smithtown, NY - Pages",False,50
+OH,Dayton,city,https://daytonohio.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Dayton, OH - Pages",False,50
+OR,Amity,city,https://www.amityoregon.gov/feed/,OR-City of Amity,False,0
+OR,Arlington,city,https://cityofarlingtonoregon.com/feed/,City of Arlington,False,0
+OR,Arlington,city,https://cityofarlingtonoregon.com/comments/feed/,Comments for City of Arlington,False,0
+OR,Ashland,city,https://ashlandoregon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Ashland, OR - Pages",False,50
+OR,Baker City,city,http://www.bakercity.com/RSSFeed.aspx?ModID=76&CID=All-0,"Baker City, OR - Pages",False,50
+OR,Bandon,city,https://www.bandon-or.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Bandon, OR - Pages",False,50
+OR,Benton County,county,https://www.bentoncountyor.gov/feed/,"Benton County, Oregon",False,3
+OR,Benton County,county,https://www.bentoncountyor.gov/comments/feed/,"Comments for Benton County, Oregon",False,0
+OR,Boardman,city,https://www.cityofboardman.com/RSSFeed.aspx?ModID=76&CID=All-0,"Boardman, OR - Pages",False,50
+OR,Brookings,city,https://www.brookings.or.us/RSSFeed.aspx?ModID=76&CID=All-0,"Brookings, OR - Pages",False,50
+OR,Central Point,city,https://www.centralpointoregon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Central Point, OR - Pages",False,50
+OR,Columbia City,city,https://columbia-city.org/feed/,City of Columbia City,False,1
+OR,Columbia City,city,https://columbia-city.org/comments/feed/,Comments for City of Columbia City,False,0
+OR,Condon,city,https://cityofcondon.com/feed/,City of Condon,False,0
+OR,Condon,city,https://cityofcondon.com/comments/feed/,Comments for City of Condon,False,0
+OR,Coquille,city,https://www.cityofcoquille.org/RSSFeed.aspx?ModID=76&CID=All-0,"Coquille, OR - Pages",False,50
+OR,Cornelius,city,https://www.corneliusor.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Cornelius, OR - Pages",False,50
+OR,Deschutes County,county,https://www.deschutescounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Deschutes County, OR - Pages",False,50
+OR,Detroit,city,https://detroitoregon.us/feed/,City Of Detroit,False,10
+OR,Detroit,city,https://detroitoregon.us/comments/feed/,Comments for City Of Detroit,False,10
+OR,Douglas County,county,https://www.douglascountyor.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Douglas County, OR - Pages",False,50
+OR,Eagle Point,city,http://www.cityofeaglepoint.org/RSSFeed.aspx?ModID=76&CID=All-0,"Eagle Point, OR - Pages",False,50
+OR,Elgin,city,https://cityofelginor.org/rss/news.xml,News | City of Elgin,False,73
+OR,Elkton,city,https://elkton-oregon.com/feed/,"City of Elkton – Elkton, Oregon",False,4
+OR,Elkton,city,https://elkton-oregon.com/comments/feed/,"Comments for City of Elkton – Elkton, Oregon",False,0
+OR,Estacada,city,https://www.cityofestacada.org/feed/,City of Estacada,False,0
+OR,Eugene,city,https://www.eugene-or.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Eugene, OR - Pages",False,50
+OR,Fairview,city,https://fairvieworegon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Fairview, OR - Pages",False,50
+OR,Florence,city,https://www.ci.florence.or.us/RSSFeed.aspx?ModID=76&CID=All-0,"Florence, OR - Pages",False,50
+OR,Forest Grove,city,https://www.forestgrove-or.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Forest Grove, OR - Pages",False,50
+OR,Glendale,city,https://cityofglendaleor.com/feed/,City of Glendale,False,0
+OR,Glendale,city,https://cityofglendaleor.com/comments/feed/,Comments for City of Glendale,False,0
+OR,Grant County,county,https://grantcountyoregon.net/RSSFeed.aspx?ModID=76&CID=All-0,"Grant County, OR - Pages",False,50
+OR,Grants Pass,city,https://www.grantspassoregon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Grants Pass, OR - Pages",False,50
+OR,Heppner,city,https://cityofheppner.org/feed/,City of Heppner,False,10
+OR,Heppner,city,https://cityofheppner.org/comments/feed/,Comments for City of Heppner,False,0
+OR,Hood River,city,https://cityofhoodriver.gov/feed/,City of Hood River,False,10
+OR,Hood River,city,https://cityofhoodriver.gov/comments/feed/,Comments for City of Hood River,False,0
+OR,Independence,city,https://www.ci.independence.or.us/feed/,City of Independence,False,10
+OR,Independence,city,https://www.ci.independence.or.us/comments/feed/,Comments for City of Independence,False,0
+OR,Jacksonville,city,https://www.jacksonvilleor.us/RSSFeed.aspx?ModID=76&CID=All-0,"Jacksonville, OR - Pages",False,50
+OR,Jordan Valley,city,https://www.cityofjordanvalley.com/feed/,City of Jordan Valley,False,1
+OR,Jordan Valley,city,https://www.cityofjordanvalley.com/comments/feed/,Comments for City of Jordan Valley,False,1
+OR,La Pine,city,https://www.lapineoregon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"La Pine, OR - Pages",False,50
+OR,Lane County,county,https://www.lanecounty.org/syndication/rss.aspx?serverid=3585797&userid=5&feed=datasummary&key=j2b%2bC%2b8r8pOrCwLhX%2b%2b5ZNV8DSIJOjJeCitkEVwlLSv02rLup%2blcxn%2bABX3CUmND963HOr9tAjUdUpl6HtrDlNzjSxw%3d&target_object_id=3585892&portal_id=3585881&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,What's New News Summary,False,8
+OR,Lebanon,city,https://www.lebanonoregon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Lebanon, OR - Pages",False,50
+OR,Lincoln County,county,https://www.co.lincoln.or.us/RSSFeed.aspx?ModID=76&CID=All-0,"Lincoln County, OR - Pages",False,50
+OR,Madras,city,https://www.madras.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Madras, OR - Pages",False,50
+OR,Manzanita,city,https://ci.manzanita.or.us/feed/,City Of Manzanita,False,0
+OR,Manzanita,city,https://ci.manzanita.or.us/comments/feed/,Comments for City Of Manzanita,False,0
+OR,Maupin,city,https://cityofmaupin.org/feed/,City of Maupin,False,10
+OR,Maupin,city,https://cityofmaupin.org/comments/feed/,Comments for City of Maupin,False,0
+OR,Nyssa,city,https://nyssacity.org/index.php/feed/,"City of Nyssa, OR",False,2
+OR,Nyssa,city,https://nyssacity.org/index.php/comments/feed/,"Comments for City of Nyssa, OR",False,0
+OR,Oregon City,city,https://www.orcity.org/RSSFeed.aspx?ModID=76&CID=All-0,"Oregon City, OR - Pages",False,50
+OR,Pendleton,city,https://www.pendletonor.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Pendleton, OR - Pages",False,50
+OR,Port Orford,city,https://portorford.org/feed/,City of Port Orford,False,0
+OR,Port Orford,city,https://portorford.org/comments/feed/,Comments for City of Port Orford,False,0
+OR,Prineville,city,https://www.cityofprineville.com/RSSFeed.aspx?ModID=76&CID=All-0,"Prineville, OR - Pages",False,50
+OR,Rainier,city,https://cityofrainier.com/feed/,City of Rainier,False,10
+OR,Rivergrove,city,https://www.cityofrivergrove.org/feed/,City of Rivergrove,False,0
+OR,Scotts Mills,city,http://www.scottsmills.org/feed/,City of Scotts Mills,False,0
+OR,Scotts Mills,city,http://www.scottsmills.org/comments/feed/,Comments for City of Scotts Mills,False,0
+OR,Seaside,city,https://www.cityofseaside.us/RSSFeed.aspx?ModID=76&CID=All-0,"Seaside, OR - Pages",False,50
+OR,Shady Cove,city,https://shadycove.org/feed/,"City of Shady Cove, Oregon",False,12
+OR,Shady Cove,city,https://shadycove.org/comments/feed/,"Comments for City of Shady Cove, Oregon",False,0
+OR,Shady Cove,city,https://shadycove.org/homepage/feed/,Comments on: Homepage,False,0
+OR,Sherwood,city,https://www.sherwoodoregon.gov/feed/,City of Sherwood,False,10
+OR,Sherwood,city,https://www.sherwoodoregon.gov/comments/feed/,Comments for City of Sherwood,False,0
+OR,Silverton,city,https://www.silvertonoregon.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Silverton, OR - Pages",False,50
+OR,Spray,city,https://sprayoregon.us/feed/,Spray Oregon,False,0
+OR,Spray,city,https://sprayoregon.us/comments/feed/,Comments for Spray Oregon,False,0
+OR,Sumpter,city,https://www.historicsumpter.com/feed/,Historic Sumpter,False,2
+OR,Sumpter,city,https://www.historicsumpter.com/comments/feed/,Comments for Historic Sumpter,False,0
+OR,Sweet Home,city,https://www.sweethomeor.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Sweet Home, OR - Pages",False,50
+OR,Talent,city,https://www.cityoftalent.org/RSSFeed.aspx?ModID=76&CID=All-0,"Talent, OR - Pages",False,50
+OR,Tangent,city,https://www.tangentor.gov/blog-feed.xml,City of Tangent,False,20
+OR,Tillamook County,county,https://www.tillamookcounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Tillamook County, OR - Pages",False,50
+OR,Toledo,city,https://www.cityoftoledo.org/RSSFeed.aspx?ModID=76&CID=All-0,"Toledo, OR - Pages",False,50
+OR,Ukiah,city,https://cityofukiahoregon.com/feed/,,False,7
+OR,Ukiah,city,https://cityofukiahoregon.com/comments/feed/,Comments for,False,0
+OR,Umatilla,city,https://www.umatilla.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Umatilla, OR - Pages",False,50
+OR,Union County,county,https://unioncountyor.gov/feed/,UNION COUNTY,False,12
+OR,Union County,county,https://unioncountyor.gov/comments/feed/,Comments for UNION COUNTY,False,0
+OR,Vale,city,https://www.cityofvale.com/feed/,"City of Vale, Oregon",False,10
+OR,Vale,city,https://www.cityofvale.com/comments/feed/,"Comments for City of Vale, Oregon",False,0
+OR,Wallowa County,county,https://www.wallowacounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Wallowa County, OR - Pages",False,50
+OR,Wasco,city,https://wascooregon.com/feed/,"City of Wasco, Oregon",False,0
+OR,Wasco,city,https://wascooregon.com/comments/feed/,"Comments for City of Wasco, Oregon",False,0
+OR,Weston,city,https://westonoregon.com/feed/,Weston Area Development Association,False,1
+OR,Weston,city,https://westonoregon.com/comments/feed/,Comments for Weston Area Development Association,False,1
+OR,Wheeler County,county,https://www.wheelercountyoregon.com/blog-feed.xml,Wheeler County,False,0
+OR,Winfield,city,https://www.winfieldcity.org/en/?format=feed&type=rss,"City of Winfield, Alabama",False,7
+OR,Winfield,city,https://www.winfieldcity.org/en/?format=feed&type=atom,"City of Winfield, Alabama",False,7
+OR,Winston,city,http://www.winstonoregon.net/feed/,Winston Oregon,False,2
+OR,Winston,city,http://www.winstonoregon.net/comments/feed/,Comments for Winston Oregon,False,0
+OR,Wood Village,city,https://www.woodvillageor.gov/feed/,City of Wood Village,False,0
+OR,Yachats,city,https://yachatsoregon.org/RSSFeed.aspx?ModID=76&CID=All-0,"Yachats, OR - Pages",False,50
+OR,Yamhill County,county,https://www.yamhillcounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Yamhill County, OR - Pages",False,50
+SC,Charleston,city,https://www.charleston-sc.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Charleston, SC - Pages",False,50
+SC,Columbia,city,https://columbiasc.gov/feed/,"City of Columbia, Columbia SC",False,10
+SC,Columbia,city,https://columbiasc.gov/comments/feed/,"Comments for City of Columbia, Columbia SC",False,0
+SC,Columbia,city,https://procurement.columbiasc.gov/feed/,Procurement & Contracts,True,0
+SC,Columbia,city,https://procurement.columbiasc.gov/comments/feed/,Comments for Procurement & Contracts,False,0
+TN,Clarksville,city,https://www.clarksvilletn.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Clarksville, TN - Pages",False,50
+TN,Knoxville,city,https://www.knoxvilletn.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Knoxville, TN - Pages",False,50
+TN,Memphis,city,https://memphistn.gov/feed/,The City of Memphis,False,10
+TN,Memphis,city,https://memphistn.gov/comments/feed/,Comments for The City of Memphis,False,0
+TN,Murfreesboro,city,https://www.murfreesborotn.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Murfreesboro, TN - Pages",False,50
+TX,Abilene,city,https://www.abilenetx.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Abilene, TX - Pages",False,50
+TX,Amarillo,city,https://www.amarillo.gov/feed/,City of Amarillo,False,10
+TX,Amarillo,city,https://www.amarillo.gov/comments/feed/,Comments for City of Amarillo,False,0
+TX,Austin,city,https://www.austintexas.gov/site/news/rss.xml,City of Austin News,False,10
+TX,Beaumont,city,https://www.beaumonttexas.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Beaumont, TX - Pages",False,50
+TX,Brownsville,city,https://www.brownsvilletx.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Brownsville, TX - Pages",False,50
+TX,Denton,city,https://www.cityofdenton.com/RSSFeed.aspx?ModID=76&CID=All-0,"Denton, TX - Pages",False,50
+TX,Frisco,city,https://www.friscotexas.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Frisco, TX - Pages",False,50
+TX,Garland,city,https://www.garlandtx.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Garland, TX - Pages",False,50
+TX,Laredo,city,https://visitlaredo.com/feed/,visitlaredo,False,10
+TX,Laredo,city,https://visitlaredo.com/comments/feed/,Comments for visitlaredo,False,0
+TX,League City,city,https://www.leaguecitytx.gov/RSSFeed.aspx?ModID=76&CID=All-0,League City - Pages,False,50
+TX,Lubbock,city,https://www.mylubbock.us/RSSFeed.aspx?ModID=76&CID=All-0,"Lubbock, TX - Pages",False,50
+TX,McKinney,city,https://www.mckinneytexas.org/RSSFeed.aspx?ModID=76&CID=All-0,"McKinney, TX - Pages",False,50
+TX,Mesquite,city,https://www.cityofmesquite.com/RSSFeed.aspx?ModID=76&CID=All-0,"Mesquite, TX - Pages",False,50
+TX,Midland,city,https://www.midlandtexas.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Midland, TX - Pages",False,50
+TX,Odessa,city,https://www.odessa-tx.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Odessa, TX - Pages",False,50
+TX,Pasadena,city,https://www.pasadenatx.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Pasadena, TX - Pages",False,50
+TX,Round Rock,city,https://www.roundrocktexas.gov/feed/,City of Round Rock,False,651
+TX,Sugar Land,city,https://www.sugarlandtx.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Sugar Land, TX - Pages",False,50
+TX,Wichita Falls,city,http://www.wichitafallstx.gov/RSSFeed.aspx?ModID=76&CID=All-0,Wichita Falls - Pages,False,50
+UT,Provo,city,https://www.provo.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Provo, UT - Pages",False,50
+UT,Salt Lake City,city,https://www.slc.gov/feed/,SLC.gov,False,10
+UT,Salt Lake City,city,https://www.slc.gov/Finance/feed/,Finance,False,1
+VA,Chesapeake,city,https://www.cityofchesapeake.net/RSSFeed.aspx?ModID=76&CID=All-0,"Chesapeake, VA - Pages",False,50
+VA,Hampton,city,https://www.hampton.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Hampton, VA - Pages",False,50
+VA,Newport News,city,https://www.nnva.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Newport News, VA - Pages",False,50
+VA,Norfolk,city,https://www.norfolk.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Norfolk, VA - Pages",False,50
+VA,Roanoke,city,https://www.roanokeva.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Roanoke, VA - Pages",False,50
+WA,Aberdeen,city,https://aberdeenwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Aberdeen, WA - Pages",False,50
+WA,Adams County,county,https://www.co.adams.wa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Adams County, WA - Pages",False,50
+WA,Airway Heights,city,https://cawh.org/feed/,City of Airway Heights,False,10
+WA,Airway Heights,city,https://cawh.org/comments/feed/,Comments for City of Airway Heights,False,0
+WA,Anacortes,city,https://www.anacorteswa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Anacortes, WA - Pages",False,50
+WA,Arlington,city,https://www.arlingtonwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Arlington, WA - Pages",False,50
+WA,Asotin,city,https://cityofasotin.org/feed/,"City of Asotin, WA",False,0
+WA,Asotin,city,https://cityofasotin.org/comments/feed/,"Comments for City of Asotin, WA",False,0
+WA,Asotin County,county,https://www.asotincountywa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Asotin County, WA - Pages",False,50
+WA,Auburn,city,https://www.auburnwa.gov/syndication/rss.aspx?serverid=11470554&userid=5&feed=datasummary&key=fsT1IVklRBaJdz5aL7n3yEobSdHbHGEYCz%2br%2f2sHW%2fapSWNMRKUULLPIlGA75kLP03nHh%2fvvyT8OcQK1MIEeRR%2bLOqI%3d&target_object_id=11470649&portal_id=11470638&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,What's New News Summary,False,7
+WA,Bainbridge Island,city,https://bainbridgewa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Bainbridge Island, WA - Pages",False,50
+WA,Battle Ground,city,https://www.cityofbg.org/RSSFeed.aspx?ModID=76&CID=All-0,"Battle Ground, WA - Pages",False,50
+WA,Bellingham,city,https://cob.org/feed,City of Bellingham,False,10
+WA,Blaine,city,https://www.cityofblaine.com/RSSFeed.aspx?ModID=76&CID=All-0,Blaine - Pages,False,50
+WA,Bonney Lake,city,https://www.bonneylake.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Bonney Lake, WA - Pages",False,50
+WA,Bothell,city,https://bothellwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,Bothell WA - Pages,False,50
+WA,Bremerton,city,https://bremertonwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Bremerton, WA - Pages",False,50
+WA,Bridgeport,city,https://bridgeportwashington.net/feed/,Bridgeport Washington,False,6
+WA,Burien,city,https://www.burienwa.gov/syndication/rss.aspx?serverid=11045935&userid=5&feed=datasummary&key=zZGBzTRliuuPiq6SO7UlyXhpEQhnIsMEEBIDPLOFRI3xIW%2bKUFm%2fvapB7U1TpAjGC42uyLK8QDfarlvE0b14W2MB2rI%3d&target_object_id=11046030&portal_id=11046019&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,News & Announcements News Summary,False,8
+WA,Burien,city,https://www.burienwa.gov/syndication/rss.aspx?serverid=11045935&userid=5&feed=datasummary&key=HO%2ft54wRghMWKw1xn4JdIN0mstw%2fVXNQbPA%2bFamlfKTixXpWViCFmRAjY1RbGaM273SSl6n1p5d6QXf8ioXmjB51maU%3d&target_object_id=11167278&portal_id=11046019&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,Featured Events News Summary,False,4
+WA,Burlington,city,https://burlingtonwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Burlington, WA - Pages",False,50
+WA,Centralia,city,https://cityofcentralia.com/RSSFeed.aspx?ModID=76&CID=All-0,"Centralia, WA - Pages",False,50
+WA,Chelan,city,https://www.cityofchelan.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Chelan, WA - Pages",False,50
+WA,Cheney,city,https://www.cityofcheney.org/RSSFeed.aspx?ModID=76&CID=All-0,"Cheney, WA - Pages",False,50
+WA,Clarkston,city,https://clarkston-wa.com/feed/,City of Clarkston,False,0
+WA,Cle Elum,city,https://cleelum.gov/feed/,City of Cle Elum,False,9
+WA,Cle Elum,city,https://cleelum.gov/comments/feed/,Comments for City of Cle Elum,False,3
+WA,Colton,town,https://www.coltonwashington.us/feed/,"Colton, Washington",False,10
+WA,Colton,town,https://www.coltonwashington.us/comments/feed/,"Comments for Colton, Washington",False,10
+WA,Columbia County,county,https://www.columbiaco.com/RSSFeed.aspx?ModID=76&CID=All-0,Columbia County - Pages,False,50
+WA,Concrete,town,https://www.townofconcrete.com/feed/,"Town of Concrete, Washington USA",False,10
+WA,Coupeville,town,https://townofcoupeville.org/feed/,,False,0
+WA,Coupeville,town,https://townofcoupeville.org/comments/feed/,Comments for,False,0
+WA,Cowlitz County,county,https://www.co.cowlitz.wa.us/RSSFeed.aspx?ModID=76&CID=All-0,"Cowlitz County, WA - Pages",False,50
+WA,Darrington,town,https://townofdarrington.com/feed/,Town of Darrington,False,10
+WA,Des Moines,city,https://www.desmoineswa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Des Moines, WA - Pages",False,50
+WA,Douglas County,county,https://www.douglascountywa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Douglas County, WA - Pages",False,50
+WA,DuPont,city,https://www.dupontwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"DuPont, WA - Pages",False,50
+WA,Duvall,city,https://www.duvallwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Duvall, WA - Pages",False,50
+WA,East Wenatchee,city,https://www.eastwenatcheewa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"East Wenatchee, WA - Pages",False,50
+WA,Edgewood,city,https://www.edgewoodwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Edgewood, WA - Pages",False,50
+WA,Edmonds,city,https://www.edmondswa.gov/syndication/rss.aspx?serverid=16494932&userid=5&feed=datasummary&key=1nptGdHxV%2fCmfYETX4hzusJ%2fXfjih1g4Xc9lN83%2fBFv7qg8DT76956x%2bIXhayEPGXlafDr4Wu7ncuGDwDEpA%2bL3Xw8A%3d&target_object_id=16495027&portal_id=16495016&v=2.0&item_name=portlet_xml_title&item_description=portlet_xml_summary&item_pubdate=portlet_last_modified&max_items=8,What's New News Summary,False,16
+WA,Ellensburg,city,https://ci.ellensburg.wa.us/RSSFeed.aspx?ModID=76&CID=All-0,City of Ellensburg - Pages,False,50
+WA,Endicott,town,https://endicottwa.wordpress.com/feed/,"Endicott, Washington",False,1
+WA,Endicott,town,https://endicottwa.wordpress.com/comments/feed/,"Comments for Endicott, Washington",False,1
+WA,Endicott,town,https://endicottwa.wordpress.com/news/feed/,Comments on: What’s Happening in Endicott?,False,1
+WA,Enumclaw,city,https://www.cityofenumclaw.net/RSSFeed.aspx?ModID=76&CID=All-0,"Enumclaw, WA - Pages",False,50
+WA,Ephrata,city,https://www.ephrata.org/RSSFeed.aspx?ModID=76&CID=All-0,"Ephrata, WA - Pages",False,50
+WA,Everett,city,https://www.everettwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Everett, WA - Pages",False,50
+WA,Fairfield,town,https://fairfieldwa.com/feed/,"Fairfield, WA",False,1
+WA,Fairfield,town,https://fairfieldwa.com/comments/feed/,"Comments for Fairfield, WA",False,10
+WA,Fairfield,town,https://fairfieldwa.com/home/feed/,"Comments on: Welcome to Fairfield, Washington",False,0
+WA,Farmington,town,https://farmingtonwa.com/feed/,"Town of Farmington, Washington",False,0
+WA,Farmington,town,https://farmingtonwa.com/comments/feed/,"Comments for Town of Farmington, Washington",False,0
+WA,Ferndale,city,https://www.cityofferndale.org/RSSFeed.aspx?ModID=76&CID=All-0,"Ferndale, WA - Pages",False,50
+WA,Fife,city,https://www.fifewa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Fife, WA - Pages",False,50
+WA,Fircrest,city,https://www.cityoffircrest.net/sample-page/feed/,Comments on: Home,False,0
+WA,Forks,city,https://forkswashington.org/feed/,City of Forks,False,1
+WA,Forks,city,https://forkswashington.org/comments/feed/,Comments for City of Forks,False,0
+WA,Franklin County,county,https://www.franklincountywa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Franklin County, WA - Pages",False,50
+WA,Friday Harbor,town,https://www.fridayharbor.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Friday Harbor, WA - Pages",False,50
+WA,Garfield,town,https://garfieldwa.com/feed/,Town Of Garfield,False,10
+WA,Garfield,town,https://garfieldwa.com/comments/feed/,Comments for Town Of Garfield,False,0
+WA,Gold Bar,city,https://cityofgoldbar.us/feed/,City of Gold Bar est. 1910,False,4
+WA,Gold Bar,city,https://cityofgoldbar.us/comments/feed/,Comments for City of Gold Bar est. 1910,False,0
+WA,Grandview,city,https://www.grandview.wa.us/feed/,"Grandview, Washington",False,0
+WA,Grandview,city,https://www.grandview.wa.us/comments/feed/,"Comments for Grandview, Washington",False,0
+WA,Grandview,city,https://www.grandview.wa.us/home/feed/,Comments on: Home,False,0
+WA,Granger,city,https://www.grangerwashington.org/RSSFeed.aspx?ModID=76&CID=All-0,"Granger, WA - Pages",False,50
+WA,Harrington,city,https://harringtonbiz.com/feed/,Harrington Chamber of Commerce,False,0
+WA,Harrington,city,https://harringtonbiz.com/comments/feed/,Comments for Harrington Chamber of Commerce,False,0
+WA,Island County,county,https://islandcountywa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Island County, WA - Pages",False,50
+WA,Issaquah,city,https://www.issaquahwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Issaquah, WA - Pages",False,50
+WA,Jefferson County,county,https://www.co.jefferson.wa.us/RSSFeed.aspx?ModID=76&CID=All-0,"Jefferson County, WA - Pages",False,50
+WA,Kelso,city,https://www.kelso.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Kelso, WA - Pages",False,50
+WA,Kennewick,city,https://www.go2kennewick.com/RSSFeed.aspx?ModID=76&CID=All-0,"Kennewick, WA - Pages",False,50
+WA,Kittitas,city,https://cityofkittitas.com/feed/,City of Kittitas,False,0
+WA,Kittitas,city,https://cityofkittitas.com/comments/feed/,Comments for City of Kittitas,False,0
+WA,Klickitat County,county,http://www.klickitatcounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Klickitat County, WA - Pages",False,50
+WA,La Center,city,https://ci.lacenter.wa.us/feed/,City of La Center,False,10
+WA,La Center,city,https://ci.lacenter.wa.us/comments/feed/,Comments for City of La Center,False,0
+WA,La Conner,town,https://www.townoflaconner.org/RSSFeed.aspx?ModID=76&CID=All-0,"La Conner, WA - Pages",False,50
+WA,Lacey,city,https://cityoflacey.org/feed/,City of Lacey,False,10
+WA,Lake Forest Park,city,https://cityoflfp.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Lake Forest Park, WA - Pages",False,50
+WA,Lake Stevens,city,https://www.lakestevenswa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Lake Stevens, WA - Pages",False,50
+WA,Lakewood,city,https://cityoflakewood.us/feed/,City of Lakewood,False,10
+WA,Lakewood,city,https://cityoflakewood.us/comments/feed/,Comments for City of Lakewood,False,0
+WA,Lakewood,city,https://cityoflakewood.us/category/rfp-rfq-bids/feed/,Public Notices/RFP/RFQ/Bids Archives - City of Lakewood,True,4
+WA,Leavenworth,city,https://cityofleavenworth.com/feed/,City of Leavenworth,False,2
+WA,Liberty Lake,city,https://www.libertylakewa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Liberty Lake, WA - Pages",False,50
+WA,Lincoln County,county,https://www.lincolncountywa.com/RSSFeed.aspx?ModID=76&CID=All-0,"Lincoln County, WA - Pages",False,50
+WA,Lind,town,https://lindwa.com/feed/,Home - Wonderings,False,10
+WA,Lind,town,https://lindwa.com/comments/feed/,Comments for Wonderings,False,0
+WA,Long Beach,city,https://www.longbeachwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Long Beach, WA, WA - Pages",False,50
+WA,Longview,city,https://www.mylongview.com/RSSFeed.aspx?ModID=76&CID=All-0,"Longview, WA - Pages",False,50
+WA,Lynden,city,https://www.lyndenwa.org/RSSFeed.aspx?ModID=76&CID=All-0,"Lynden, WA - Pages",False,50
+WA,Marcus,town,https://townofmarcus.com/feed/,Town of Marcus,False,10
+WA,Marysville,city,https://www.marysvillewa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Marysville, WA - Pages",False,50
+WA,Medical Lake,city,https://medical-lake.org/feed/,City of Medical Lake,False,10
+WA,Medical Lake,city,https://medical-lake.org/comments/feed/,Comments for City of Medical Lake,False,0
+WA,Milton,city,https://www.miltonwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Milton, WA - Pages",False,50
+WA,Monroe,city,https://www.monroewa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Monroe, WA - Pages",False,50
+WA,Morton,city,https://visitmorton.com/feed/,City of Morton WA,False,10
+WA,Morton,city,https://visitmorton.com/comments/feed/,Comments for City of Morton WA,False,0
+WA,Moses Lake,city,http://www.cityofml.com/RSSFeed.aspx?ModID=76&CID=All-0,"Moses Lake, WA - Pages",False,50
+WA,Mossyrock,city,https://www.cityofmossyrock.com/feed/,,False,0
+WA,Mossyrock,city,https://www.cityofmossyrock.com/comments/feed/,Comments for,False,10
+WA,Mount Vernon,city,https://mountvernonwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Mount Vernon, WA - Pages",False,50
+WA,Mountlake Terrace,city,https://www.cityofmlt.com/RSSFeed.aspx?ModID=76&CID=All-0,"Mountlake Terrace, WA - Pages",False,50
+WA,Naches,town,https://townofnaches.com/feed/,Town of Naches,False,10
+WA,Naches,town,https://townofnaches.com/comments/feed/,Comments for Town of Naches,False,0
+WA,Napavine,city,https://www.cityofnapavine.com/RSSFeed.aspx?ModID=76&CID=All-0,"Napavine, WA - Pages",False,50
+WA,Newcastle,city,https://newcastlewa.gov/feed/,"The City of Newcastle, WA",False,12
+WA,Newport,city,https://newport-wa.org/feed/,City of Newport,False,2
+WA,Newport,city,https://newport-wa.org/comments/feed/,Comments for City of Newport,False,0
+WA,North Bend,city,https://northbendwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,North Bend - Pages,False,50
+WA,North Bonneville,city,https://northbonneville.net/feed/,City of North Bonneville,False,0
+WA,North Bonneville,city,https://northbonneville.net/comments/feed/,Comments for City of North Bonneville,False,0
+WA,Northport,town,http://northportwa.us/index.php/feed/,Northport Washington,False,0
+WA,Northport,town,http://northportwa.us/index.php/comments/feed/,Comments for Northport Washington,False,0
+WA,Oak Harbor,city,https://oakharbor.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Oak Harbor, WA - Pages",False,50
+WA,Oakesdale,town,https://oakesdale.org/feed/,"Welcome to Oakesdale, WA",False,2
+WA,Oakesdale,town,https://oakesdale.org/comments/feed/,"Comments for Welcome to Oakesdale, WA",False,2
+WA,Okanogan County,county,https://www.okanogancounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Okanogan County, WA  - Pages",False,50
+WA,Oroville,city,https://oroville-wa.com/feed/,SITE,False,1
+WA,Oroville,city,https://oroville-wa.com/comments/feed/,Comments for SITE,False,0
+WA,Pasco,city,https://www.pasco-wa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Pasco, WA - Pages",False,50
+WA,Pe Ell,town,https://www.townofpeell.com/blog-feed.xml,Mysite,False,20
+WA,Pierce County,county,https://www.piercecountywa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Pierce County, WA - Pages",False,50
+WA,Port Angeles,city,https://www.cityofpa.us/RSSFeed.aspx?ModID=76&CID=All-0,"Port Angeles, WA - Pages",False,50
+WA,Port Orchard,city,https://www.portorchardwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Port Orchard, WA - Pages",False,50
+WA,Poulsbo,city,https://poulsbo.gov/feed/,City of Poulsbo,False,1
+WA,Prosser,city,https://cityofprosser.com/RSSFeed.aspx?ModID=76&CID=All-0,"Prosser, WA - Pages",False,50
+WA,Puyallup,city,https://www.puyallupwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Puyallup, WA - Pages",False,50
+WA,Quincy,city,https://www.quincywashington.us/RSSFeed.aspx?ModID=76&CID=All-0,"Quincy, WA - Pages",False,50
+WA,Raymond,city,https://cityofraymond.com/feed/,City of Raymond,False,0
+WA,Raymond,city,https://cityofraymond.com/comments/feed/,Comments for City of Raymond,False,0
+WA,Redmond,city,https://www.redmond.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Redmond, WA - Pages",False,50
+WA,Ridgefield,city,https://ridgefieldwa.us/RSSFeed.aspx?ModID=76&CID=All-0,"Ridgefield, WA - Pages",False,50
+WA,Roy,city,https://cityofroywa.us/feed/,"City of Roy, Washington",False,0
+WA,Roy,city,https://cityofroywa.us/comments/feed/,"Comments for City of Roy, Washington",False,0
+WA,San Juan County,county,https://www.sanjuancountywa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"San Juan County, WA - Pages",False,50
+WA,Selah,city,https://www.selahwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Selah, WA - Pages",False,50
+WA,Sequim,city,https://www.sequimwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Sequim, WA - Pages",False,50
+WA,Snohomish,city,https://www.snohomishwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Snohomish, WA - Pages",False,50
+WA,Snohomish County,county,https://snohomishcountywa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Snohomish County, WA - Pages",False,50
+WA,Snoqualmie,city,https://www.snoqualmiewa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Snoqualmie, WA - Pages",False,50
+WA,South Bend,city,https://southbend-wa.gov/feed/,City of South Bend,False,1
+WA,South Bend,city,https://southbend-wa.gov/comments/feed/,Comments for City of South Bend,False,2
+WA,Spokane County,county,https://www.spokanecounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Spokane County, WA - Pages",False,50
+WA,Spokane Valley,city,https://www.spokanevalleywa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Spokane Valley, WA - Pages",False,50
+WA,Stanwood,city,https://stanwoodwa.org/RSSFeed.aspx?ModID=76&CID=All-0,"Stanwood, WA - Pages",False,50
+WA,Steilacoom,town,https://townofsteilacoom.org/RSSFeed.aspx?ModID=76&CID=All-0,"Steilacoom, WA - Pages",False,50
+WA,Sultan,city,https://www.sultanwa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Sultan, WA - Pages",False,50
+WA,Sumas,city,https://www.cityofsumas.com/feed/,City of Sumas | Washington,False,1
+WA,Sumas,city,https://www.cityofsumas.com/comments/feed/,Comments for City of Sumas | Washington,False,0
+WA,Sunnyside,city,https://www.sunnyside-wa.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Sunnyside, WA - Pages",False,50
+WA,Union Gap,city,https://uniongapwa.gov/feed/,City of Union Gap,False,10
+WA,Union Gap,city,https://uniongapwa.gov/comments/feed/,Comments for City of Union Gap,False,0
+WA,University Place,city,https://www.cityofup.com/RSSFeed.aspx?ModID=76&CID=All-0,"University Place, WA - Pages",False,50
+WA,Vancouver,city,https://www.cityofvancouver.us/feed/,"The City of Vancouver, WA",False,10
+WA,Vancouver,city,https://www.cityofvancouver.us/comments/feed/,"Comments for The City of Vancouver, WA",False,0
+WA,Wahkiakum County,county,https://www.co.wahkiakum.wa.us/RSSFeed.aspx?ModID=76&CID=All-0,"Wahkiakum County, WA - Pages",False,50
+WA,Waitsburg,city,https://www.cityofwaitsburg.com/city-of-waitsburg?format=rss,City of Waitsburg,False,0
+WA,Washougal,city,https://www.cityofwashougal.us/RSSFeed.aspx?ModID=76&CID=All-0,"Washougal, WA - Pages",False,50
+WA,West Richland,city,http://www.westrichland.org/RSSFeed.aspx?ModID=76&CID=All-0,"West Richland, WA - Pages",False,50
+WA,Whatcom County,county,https://www.whatcomcounty.us/RSSFeed.aspx?ModID=76&CID=All-0,"Whatcom County, WA - Pages",False,50
+WA,Whitman County,county,https://www.whitmancounty.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Whitman County, WA - Pages",False,50
+WA,Wilkeson,town,https://www.townofwilkeson.com/blog-feed.xml,www.townofwilkeson.com,False,20
+WA,Wilson Creek,town,https://www.wilsoncreekwa.com/feed/,Town of Wilson Creek,False,10
+WA,Wilson Creek,town,https://www.wilsoncreekwa.com/comments/feed/,Comments for Town of Wilson Creek,False,1
+WA,Woodinville,city,https://www.woodinville.gov/RSSFeed.aspx?ModID=76&CID=All-0,"Woodinville, WA - Pages",False,50
+WA,Yakima County,county,https://www.yakimacounty.us/RSSFeed.aspx?ModID=76&CID=All-0,"Yakima County, WA  - Pages",False,50
+WA,Yarrow Point,town,https://yarrowpointwa.gov/feed/,Town of Yarrow Point,False,10
+WA,Yarrow Point,town,https://yarrowpointwa.gov/comments/feed/,Comments for Town of Yarrow Point,False,2
+WI,Milwaukee,city,https://city.milwaukee.gov/display/WhatsNew.rss,Titan Cms,False,0
