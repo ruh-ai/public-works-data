@@ -10,14 +10,16 @@
 - **API + viewer:** `pworks serve` provides a REST API and a simple web viewer. `pworks export` writes a static snapshot page.
 - **Scheduler:** `pworks run` checks hot sources (bids due within 14 days) every 30 minutes and the rest hourly, with backoff on failures.
 
-## First crawl (partial: OpenGov still running at time of writing)
+## First full crawl (2026-12-10)
 | | Count |
 |---|---|
-| Projects | 1,367 (853 construction, 158 open construction) |
-| Documents indexed | 5,381 |
-| Companies seen on projects | 5,399 |
-| Plan holder / bidder / award records | 9,566 |
-| Sources OK / enabled / not crawled | 226 / 337 / 138 |
+| Projects | 3,580 (1,968 construction, 327 open construction) |
+| By state (total / open) | CA 2,595 / 422 · WA 605 / 106 · OR 380 / 40 |
+| Projects found on more than one source (merged) | 16 |
+| Documents indexed | 17,460 |
+| Companies seen on projects | 22,636 (22,624 with a phone or email; 1,351 linked to a state license) |
+| Plan holder / bidder / award records | 68,362 |
+| Sources OK / enabled | 337 / 337 |
 
 ## Connectors
 | Connector | Sources | Notes |
